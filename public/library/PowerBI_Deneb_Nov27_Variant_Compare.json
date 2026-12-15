@@ -1,0 +1,152 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "name": "dataset"
+  },
+  "description": "Filter exactly two variants in Power BI. Position means route ordinal, not aligned activity. Median cycle independently calculated.",
+  "facet": {
+    "row": {
+      "field": "Variant",
+      "type": "nominal",
+      "header": {
+        "title": null,
+        "labelAngle": 0
+      }
+    }
+  },
+  "spec": {
+    "width": 480,
+    "height": 76,
+    "layer": [
+      {
+        "mark": {
+          "type": "line",
+          "color": "#9aaab8",
+          "strokeWidth": 2
+        },
+        "encoding": {
+          "x": {
+            "field": "Position",
+            "type": "quantitative",
+            "scale": {
+              "domain": [
+                0.5,
+                6.5
+              ]
+            },
+            "axis": {
+              "title": "Event ordinal",
+              "tickMinStep": 1
+            }
+          },
+          "y": {
+            "value": 36
+          },
+          "order": {
+            "field": "Position"
+          }
+        }
+      },
+      {
+        "mark": {
+          "type": "point",
+          "filled": true,
+          "size": 170
+        },
+        "encoding": {
+          "x": {
+            "field": "Position",
+            "type": "quantitative"
+          },
+          "y": {
+            "value": 36
+          },
+          "color": {
+            "field": "Repeat",
+            "type": "nominal",
+            "scale": {
+              "domain": [
+                0,
+                1
+              ],
+              "range": [
+                "#287f91",
+                "#bc6938"
+              ]
+            },
+            "legend": null
+          },
+          "tooltip": [
+            {
+              "field": "Variant"
+            },
+            {
+              "field": "Position"
+            },
+            {
+              "field": "Activity"
+            },
+            {
+              "field": "MedianGapHours"
+            },
+            {
+              "field": "Cases"
+            },
+            {
+              "field": "MedianCycleHours"
+            },
+            {
+              "field": "CoveragePct"
+            }
+          ]
+        }
+      },
+      {
+        "mark": {
+          "type": "text",
+          "dy": -15,
+          "fontSize": 11
+        },
+        "encoding": {
+          "x": {
+            "field": "Position",
+            "type": "quantitative"
+          },
+          "y": {
+            "value": 36
+          },
+          "text": {
+            "field": "Activity"
+          }
+        }
+      },
+      {
+        "mark": {
+          "type": "text",
+          "dy": 17,
+          "fontSize": 10,
+          "color": "#52687b"
+        },
+        "encoding": {
+          "x": {
+            "field": "Position",
+            "type": "quantitative"
+          },
+          "y": {
+            "value": 36
+          },
+          "text": {
+            "field": "MedianGapHours",
+            "type": "quantitative",
+            "format": ".1f"
+          }
+        }
+      }
+    ]
+  },
+  "config": {
+    "view": {
+      "stroke": null
+    }
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Single-cohort grid; independently peak-normalized smoothed shapes, not conditional probability. Exact counts in tooltips. Filter cohort to exactly one.",
+  "data": {
+    "name": "dataset"
+  },
+  "width": 360,
+  "height": 230,
+  "title": {
+    "text": "All runs (gray) / failures (orange)",
+    "subtitle": "Each layer normalized to its own peak; compare shape only"
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "rect",
+        "color": "#64748b"
+      },
+      "encoding": {
+        "x": {
+          "field": "X0",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              100
+            ]
+          },
+          "title": "Duration (min)"
+        },
+        "x2": {
+          "field": "X1"
+        },
+        "y": {
+          "field": "Y0",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              60
+            ]
+          },
+          "title": "CU-seconds (synthetic)"
+        },
+        "y2": {
+          "field": "Y1"
+        },
+        "opacity": {
+          "field": "AllShape",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              1
+            ],
+            "range": [
+              0,
+              0.9
+            ]
+          },
+          "legend": null
+        },
+        "tooltip": [
+          {
+            "field": "X0",
+            "type": "quantitative"
+          },
+          {
+            "field": "X1",
+            "type": "quantitative"
+          },
+          {
+            "field": "Y0",
+            "type": "quantitative"
+          },
+          {
+            "field": "Y1",
+            "type": "quantitative"
+          },
+          {
+            "field": "Runs",
+            "type": "quantitative",
+            "format": "d"
+          },
+          {
+            "field": "Failures",
+            "type": "quantitative",
+            "format": "d"
+          },
+          {
+            "field": "Rate",
+            "type": "quantitative",
+            "format": ".1%"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "rect",
+        "color": "#c85e24"
+      },
+      "encoding": {
+        "x": {
+          "field": "X0",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              100
+            ]
+          },
+          "title": "Duration (min)"
+        },
+        "x2": {
+          "field": "X1"
+        },
+        "y": {
+          "field": "Y0",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              60
+            ]
+          },
+          "title": "CU-seconds (synthetic)"
+        },
+        "y2": {
+          "field": "Y1"
+        },
+        "opacity": {
+          "field": "FailShape",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              1
+            ],
+            "range": [
+              0,
+              0.9
+            ]
+          },
+          "legend": null
+        },
+        "tooltip": [
+          {
+            "field": "X0",
+            "type": "quantitative"
+          },
+          {
+            "field": "X1",
+            "type": "quantitative"
+          },
+          {
+            "field": "Y0",
+            "type": "quantitative"
+          },
+          {
+            "field": "Y1",
+            "type": "quantitative"
+          },
+          {
+            "field": "Runs",
+            "type": "quantitative",
+            "format": "d"
+          },
+          {
+            "field": "Failures",
+            "type": "quantitative",
+            "format": "d"
+          },
+          {
+            "field": "Rate",
+            "type": "quantitative",
+            "format": ".1%"
+          }
+        ]
+      }
+    }
+  ],
+  "config": {
+    "view": {
+      "stroke": null
+    }
+  }
+}

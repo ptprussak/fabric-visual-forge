@@ -1,0 +1,2 @@
+# December 4 cumulative toolbox
+Prior December 2 archive retained in full except updated catalog JSON/CSV/HTML and renderer. New: 114th pattern, four techniques, one creator. Start with PowerBI_UX_Dec04_Compare_Demo.html and PowerBI_UX_Dec04_Recipe.md. All new data is fictional. Local data reconciliation, JSON parsing, and Chromium set_content interaction checks passed; direct file URL blocked by environment policy. Power BI Desktop/Service/Embedded and license review for upstream assets not performed. No upstream artwork or workbook redistributed.

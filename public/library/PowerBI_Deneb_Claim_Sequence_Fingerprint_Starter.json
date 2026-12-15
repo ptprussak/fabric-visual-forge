@@ -1,0 +1,283 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Independent 2026 Week43 inspired process-sequence fingerprint: each case is aligned across stage presence, event chronology and backward-step review markers. Requires Deneb field well with named fields from synthetic CSV.",
+  "data": {
+    "name": "dataset"
+  },
+  "spacing": 12,
+  "bounds": "flush",
+  "hconcat": [
+    {
+      "title": "Canonical stages (1–10)",
+      "width": 350,
+      "height": 350,
+      "transform": [
+        {
+          "filter": "datum.Panel === 'Domain'"
+        }
+      ],
+      "mark": {
+        "type": "circle",
+        "size": 135,
+        "stroke": "#ffffff",
+        "strokeWidth": 0.7
+      },
+      "encoding": {
+        "x": {
+          "field": "Slot",
+          "type": "ordinal",
+          "sort": "ascending",
+          "axis": {
+            "title": "Canonical stage",
+            "labelAngle": 0,
+            "labelFontSize": 10
+          }
+        },
+        "y": {
+          "field": "CaseID",
+          "type": "ordinal",
+          "sort": "ascending",
+          "axis": {
+            "title": "Synthetic case",
+            "labelLimit": 94,
+            "labelFontSize": 10
+          }
+        },
+        "color": {
+          "field": "DisplayGroup",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "Not visited",
+              "Intake",
+              "Review",
+              "Resolution",
+              "No event"
+            ],
+            "range": [
+              "#d9e4ec",
+              "#237fa1",
+              "#d39945",
+              "#548d74",
+              "#e5e9ed"
+            ]
+          },
+          "legend": {
+            "orient": "bottom",
+            "title": null,
+            "columns": 4
+          }
+        },
+        "tooltip": [
+          {
+            "field": "CaseID",
+            "type": "nominal",
+            "title": "Case"
+          },
+          {
+            "field": "StageNo",
+            "type": "quantitative",
+            "title": "Stage"
+          },
+          {
+            "field": "Present",
+            "type": "quantitative",
+            "title": "Visited"
+          },
+          {
+            "field": "Backward",
+            "type": "quantitative",
+            "title": "Backward transition"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Event order (not stage order)",
+      "width": 270,
+      "height": 350,
+      "transform": [
+        {
+          "filter": "datum.Panel === 'Trace' && datum.Present === 1"
+        }
+      ],
+      "layer": [
+        {
+          "mark": {
+            "type": "circle",
+            "size": 250,
+            "stroke": "#ffffff",
+            "strokeWidth": 0.5
+          },
+          "encoding": {
+            "x": {
+              "field": "Slot",
+              "type": "ordinal",
+              "sort": "ascending",
+              "axis": {
+                "title": "Event sequence",
+                "labelAngle": 0,
+                "labelFontSize": 10
+              }
+            },
+            "y": {
+              "field": "CaseID",
+              "type": "ordinal",
+              "sort": "ascending",
+              "axis": null
+            },
+            "color": {
+              "field": "DisplayGroup",
+              "type": "nominal",
+              "scale": {
+                "domain": [
+                  "Not visited",
+                  "Intake",
+                  "Review",
+                  "Resolution",
+                  "No event"
+                ],
+                "range": [
+                  "#d9e4ec",
+                  "#237fa1",
+                  "#d39945",
+                  "#548d74",
+                  "#e5e9ed"
+                ]
+              },
+              "legend": null
+            },
+            "tooltip": [
+              {
+                "field": "CaseID",
+                "type": "nominal",
+                "title": "Case"
+              },
+              {
+                "field": "StageNo",
+                "type": "quantitative",
+                "title": "Stage"
+              },
+              {
+                "field": "Present",
+                "type": "quantitative",
+                "title": "Visited"
+              },
+              {
+                "field": "Backward",
+                "type": "quantitative",
+                "title": "Backward transition"
+              }
+            ]
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "fontSize": 9,
+            "fontWeight": "bold",
+            "color": "#ffffff"
+          },
+          "encoding": {
+            "x": {
+              "field": "Slot",
+              "type": "ordinal",
+              "sort": "ascending"
+            },
+            "y": {
+              "field": "CaseID",
+              "type": "ordinal",
+              "sort": "ascending"
+            },
+            "text": {
+              "field": "StageLabel",
+              "type": "nominal"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "Backward steps · review only",
+      "width": 180,
+      "height": 350,
+      "transform": [
+        {
+          "filter": "datum.Panel === 'Flag' && datum.Backward === 1"
+        }
+      ],
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "shape": "diamond",
+        "size": 165,
+        "color": "#b4533e"
+      },
+      "encoding": {
+        "x": {
+          "field": "Slot",
+          "type": "ordinal",
+          "sort": "ascending",
+          "axis": {
+            "title": "Event sequence",
+            "labelAngle": 0,
+            "labelFontSize": 10
+          }
+        },
+        "y": {
+          "field": "CaseID",
+          "type": "ordinal",
+          "sort": "ascending",
+          "axis": null
+        },
+        "tooltip": [
+          {
+            "field": "CaseID",
+            "type": "nominal",
+            "title": "Case"
+          },
+          {
+            "field": "StageNo",
+            "type": "quantitative",
+            "title": "Stage"
+          },
+          {
+            "field": "Present",
+            "type": "quantitative",
+            "title": "Visited"
+          },
+          {
+            "field": "Backward",
+            "type": "quantitative",
+            "title": "Backward transition"
+          }
+        ]
+      }
+    }
+  ],
+  "resolve": {
+    "scale": {
+      "y": "shared"
+    }
+  },
+  "config": {
+    "background": "transparent",
+    "font": "Segoe UI",
+    "title": {
+      "fontSize": 12,
+      "fontWeight": "bold",
+      "color": "#29465a"
+    },
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "domain": false,
+      "grid": false,
+      "tickSize": 0,
+      "labelColor": "#506a7e",
+      "titleColor": "#29465a",
+      "titleFontSize": 10
+    }
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Independent Deneb reproduction of native Value+Detail per bar. Synthetic data uses current-year month, payer. Place fields in Deneb Values; use report slicer to filter Payer; this spec is not crossfilter-enabled.",
+  "data": {
+    "name": "dataset"
+  },
+  "width": "container",
+  "height": 310,
+  "params": [
+    {
+      "name": "metric",
+      "value": "Collections"
+    }
+  ],
+  "transform": [
+    {
+      "calculate": "datum.CollectionsCY",
+      "as": "MetricValue"
+    },
+    {
+      "calculate": "datum.YoYLabel",
+      "as": "DetailLabel"
+    },
+    {
+      "calculate": "datum.YoYColor",
+      "as": "DetailColor"
+    }
+  ],
+  "encoding": {
+    "x": {
+      "field": "MonthName",
+      "type": "ordinal",
+      "sort": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct"
+      ],
+      "axis": {
+        "title": null,
+        "labelAngle": 0
+      }
+    },
+    "y": {
+      "field": "MetricValue",
+      "type": "quantitative",
+      "scale": {
+        "zero": true
+      },
+      "axis": {
+        "title": "Collections (USD)",
+        "format": "$~s"
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "color": "#347b92",
+        "cornerRadiusTopLeft": 4,
+        "cornerRadiusTopRight": 4
+      },
+      "encoding": {
+        "tooltip": [
+          {
+            "field": "Payer",
+            "type": "nominal"
+          },
+          {
+            "field": "MonthName",
+            "type": "nominal"
+          },
+          {
+            "field": "CollectionsCY",
+            "type": "quantitative",
+            "format": "$,d"
+          },
+          {
+            "field": "CollectionsPY",
+            "type": "quantitative",
+            "format": "$,d"
+          },
+          {
+            "field": "YoYLabel",
+            "type": "nominal"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "baseline": "bottom",
+        "dy": -23,
+        "fontSize": 11,
+        "fontWeight": "bold",
+        "color": "#26364a"
+      },
+      "encoding": {
+        "text": {
+          "field": "MetricValue",
+          "type": "quantitative",
+          "format": "$.2s"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "baseline": "bottom",
+        "dy": -7,
+        "fontSize": 10,
+        "fontWeight": "bold"
+      },
+      "encoding": {
+        "text": {
+          "field": "DetailLabel",
+          "type": "nominal"
+        },
+        "color": {
+          "field": "DetailColor",
+          "type": "nominal",
+          "scale": null
+        }
+      }
+    }
+  ],
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "grid": false,
+      "labelColor": "#64748b",
+      "titleColor": "#64748b"
+    },
+    "background": "#ffffff"
+  }
+}

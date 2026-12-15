@@ -1,0 +1,41 @@
+Payer,MonthNo,MonthName,MonthStart,CollectionsCY,CollectionsPY,YoYPercent,YoYLabel,YoYColor,ClaimCountCY,DeniedCountCY,DenialRateCY,DenialRatePY,DenialDeltaPP,DenialYoYLabel,DenialYoYColor,HasComparablePeriod
+Northstar Health,1,Jan,2026-01-01,445900,430000,0.036977,▲ +3.7% vs PY,#087a58,1939,163,0.084064,0.077673,0.639,▲ +0.64 pp vs PY,#af4b39,True
+Northstar Health,2,Feb,2026-02-01,492200,453600,0.085097,▲ +8.5% vs PY,#087a58,2140,189,0.088318,0.081608,0.671,▲ +0.67 pp vs PY,#af4b39,True
+Northstar Health,3,Mar,2026-03-01,459600,481300,-0.045086,▼ -4.5% vs PY,#af4b39,1998,181,0.090591,0.084184,0.641,▲ +0.64 pp vs PY,#af4b39,True
+Northstar Health,4,Apr,2026-04-01,475900,477300,-0.002933,▬ steady (±1%),#697789,2069,188,0.090865,0.084995,0.587,▲ +0.59 pp vs PY,#af4b39,True
+Northstar Health,5,May,2026-05-01,517600,471000,0.098938,▲ +9.9% vs PY,#087a58,2250,198,0.088,0.083912,0.409,▲ +0.41 pp vs PY,#af4b39,True
+Northstar Health,6,Jun,2026-06-01,430600,464000,-0.071983,▼ -7.2% vs PY,#af4b39,1872,157,0.083868,0.081106,0.276,▲ +0.28 pp vs PY,#af4b39,True
+Northstar Health,7,Jul,2026-07-01,433000,430000,0.006977,▬ steady (±1%),#697789,1883,148,0.078598,0.07702,0.158,▲ +0.16 pp vs PY,#af4b39,True
+Northstar Health,8,Aug,2026-08-01,456300,406400,0.122785,▲ +12.3% vs PY,#087a58,1984,145,0.073085,0.0723,0.079,▬ steady (±0.15 pp),#697789,True
+Northstar Health,9,Sep,2026-09-01,391000,399400,-0.021032,▼ -2.1% vs PY,#af4b39,1700,118,0.069412,0.06769,0.172,▲ +0.17 pp vs PY,#af4b39,True
+Northstar Health,10,Oct,2026-10-01,404100,382700,0.055918,▲ +5.6% vs PY,#087a58,1757,118,0.06716,0.063918,0.324,▲ +0.32 pp vs PY,#af4b39,True
+MetroCare PPO,1,Jan,2026-01-01,294500,315000,-0.065079,▼ -6.5% vs PY,#af4b39,1169,151,0.12917,0.119825,0.934,▲ +0.93 pp vs PY,#af4b39,True
+MetroCare PPO,2,Feb,2026-02-01,324700,332300,-0.022871,▼ -2.3% vs PY,#af4b39,1288,165,0.128106,0.119686,0.842,▲ +0.84 pp vs PY,#af4b39,True
+MetroCare PPO,3,Mar,2026-03-01,380400,352600,0.078843,▲ +7.9% vs PY,#087a58,1510,189,0.125166,0.117702,0.746,▲ +0.75 pp vs PY,#af4b39,True
+MetroCare PPO,4,Apr,2026-04-01,317500,349700,-0.092079,▼ -9.2% vs PY,#af4b39,1260,152,0.120635,0.114186,0.645,▲ +0.64 pp vs PY,#af4b39,True
+MetroCare PPO,5,May,2026-05-01,340500,345000,-0.013043,▼ -1.3% vs PY,#af4b39,1351,156,0.11547,0.109693,0.578,▲ +0.58 pp vs PY,#af4b39,True
+MetroCare PPO,6,Jun,2026-06-01,374900,339900,0.102971,▲ +10.3% vs PY,#087a58,1488,164,0.110215,0.104934,0.528,▲ +0.53 pp vs PY,#af4b39,True
+MetroCare PPO,7,Jul,2026-07-01,302100,315000,-0.040952,▼ -4.1% vs PY,#af4b39,1199,128,0.106756,0.100658,0.61,▲ +0.61 pp vs PY,#af4b39,True
+MetroCare PPO,8,Aug,2026-08-01,308400,297700,0.035942,▲ +3.6% vs PY,#087a58,1224,129,0.105392,0.097541,0.785,▲ +0.79 pp vs PY,#af4b39,True
+MetroCare PPO,9,Sep,2026-09-01,297500,292600,0.016746,▲ +1.7% vs PY,#087a58,1181,125,0.105843,0.096076,0.977,▲ +0.98 pp vs PY,#af4b39,True
+MetroCare PPO,10,Oct,2026-10-01,298600,280400,0.064907,▲ +6.5% vs PY,#087a58,1185,129,0.108861,0.096493,1.237,▲ +1.24 pp vs PY,#af4b39,True
+Pacific Regional,1,Jan,2026-01-01,277300,248000,0.118145,▲ +11.8% vs PY,#087a58,1012,92,0.090909,0.097106,-0.62,▼ -0.62 pp vs PY,#087a58,True
+Pacific Regional,2,Feb,2026-02-01,247800,261600,-0.052752,▼ -5.3% vs PY,#af4b39,904,78,0.086283,0.09302,-0.674,▼ -0.67 pp vs PY,#087a58,True
+Pacific Regional,3,Mar,2026-03-01,284800,277600,0.025937,▲ +2.6% vs PY,#087a58,1039,83,0.079885,0.0883,-0.842,▼ -0.84 pp vs PY,#087a58,True
+Pacific Regional,4,Apr,2026-04-01,314400,275300,0.142027,▲ +14.2% vs PY,#087a58,1147,87,0.07585,0.08369,-0.784,▼ -0.78 pp vs PY,#087a58,True
+Pacific Regional,5,May,2026-05-01,271100,271600,-0.001841,▬ steady (±1%),#697789,989,71,0.07179,0.079918,-0.813,▼ -0.81 pp vs PY,#087a58,True
+Pacific Regional,6,Jun,2026-06-01,287700,267600,0.075112,▲ +7.5% vs PY,#087a58,1050,75,0.071429,0.077581,-0.615,▼ -0.62 pp vs PY,#087a58,True
+Pacific Regional,7,Jul,2026-07-01,261900,248000,0.056048,▲ +5.6% vs PY,#087a58,956,69,0.072176,0.077046,-0.487,▼ -0.49 pp vs PY,#087a58,True
+Pacific Regional,8,Aug,2026-08-01,258700,234400,0.103669,▲ +10.4% vs PY,#087a58,944,72,0.076271,0.078399,-0.213,▼ -0.21 pp vs PY,#087a58,True
+Pacific Regional,9,Sep,2026-09-01,224300,230300,-0.026053,▼ -2.6% vs PY,#af4b39,819,66,0.080586,0.081425,-0.084,▬ steady (±0.15 pp),#697789,True
+Pacific Regional,10,Oct,2026-10-01,224300,220700,0.016312,▲ +1.6% vs PY,#087a58,819,71,0.086691,0.085647,0.104,▬ steady (±0.15 pp),#697789,True
+Summit New Plan,1,Jan,2026-01-01,180700,,,first season,#697789,610,39,0.063934,,,first season,#697789,False
+Summit New Plan,2,Feb,2026-02-01,212700,,,first season,#697789,719,43,0.059805,,,first season,#697789,False
+Summit New Plan,3,Mar,2026-03-01,196600,,,first season,#697789,664,38,0.057229,,,first season,#697789,False
+Summit New Plan,4,Apr,2026-04-01,210400,,,first season,#697789,711,40,0.056259,,,first season,#697789,False
+Summit New Plan,5,May,2026-05-01,203900,,,first season,#697789,689,40,0.058055,,,first season,#697789,False
+Summit New Plan,6,Jun,2026-06-01,210100,,,first season,#697789,710,44,0.061972,,,first season,#697789,False
+Summit New Plan,7,Jul,2026-07-01,171400,,,first season,#697789,579,39,0.067358,,,first season,#697789,False
+Summit New Plan,8,Aug,2026-08-01,169100,,,first season,#697789,571,41,0.071804,,,first season,#697789,False
+Summit New Plan,9,Sep,2026-09-01,183200,,,first season,#697789,619,47,0.075929,,,first season,#697789,False
+Summit New Plan,10,Oct,2026-10-01,148200,,,first season,#697789,501,40,0.07984,,,first season,#697789,False

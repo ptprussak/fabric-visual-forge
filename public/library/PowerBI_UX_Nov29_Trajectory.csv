@@ -1,0 +1,17 @@
+Workload,Month,Seq,CUHoursPer100,MedianMinutes
+Ingestion,2026-01,1,48,42
+Ingestion,2026-02,2,44,39
+Ingestion,2026-03,3,37,39
+Ingestion,2026-04,4,30,35
+Ingestion,2026-05,5,25,27
+Ingestion,2026-06,6,31,22
+Ingestion,2026-07,7,35,24
+Ingestion,2026-08,8,32,20
+Refresh,2026-01,1,28,28
+Refresh,2026-02,2,26,32
+Refresh,2026-03,3,34,38
+Refresh,2026-04,4,41,36
+Refresh,2026-05,5,39,30
+Refresh,2026-06,6,34,27
+Refresh,2026-07,7,30,24
+Refresh,2026-08,8,27,22

@@ -1,0 +1,5 @@
+hierarchy drill/back/reset pass
+allocation fixed-budget, reset and view-switch pass
+browser visual screenshot saved
+catalog search/filter and JS runtime pass
+mobile responsive open pass

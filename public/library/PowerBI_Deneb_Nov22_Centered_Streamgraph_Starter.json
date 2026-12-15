@@ -1,0 +1,85 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Independent centered streamgraph; zero baseline moves with total volume. Use a stacked area baseline for precise trend review.",
+  "data": {
+    "name": "dataset"
+  },
+  "width": "container",
+  "height": 320,
+  "background": "white",
+  "mark": {
+    "type": "area",
+    "interpolate": "monotone",
+    "opacity": 0.92
+  },
+  "encoding": {
+    "x": {
+      "field": "MonthStart",
+      "type": "temporal",
+      "timeUnit": "yearmonth",
+      "axis": {
+        "format": "%b",
+        "title": "2026 month"
+      }
+    },
+    "y": {
+      "field": "Bookings",
+      "aggregate": "sum",
+      "type": "quantitative",
+      "stack": "center",
+      "axis": {
+        "title": "Centered thickness encodes bookings; axis offset is not volume"
+      }
+    },
+    "color": {
+      "field": "Channel",
+      "type": "nominal",
+      "legend": {
+        "title": "Booking channel"
+      },
+      "scale": {
+        "range": [
+          "#187e95",
+          "#6a9caf",
+          "#e9a55b",
+          "#ad77a7",
+          "#85a37b"
+        ]
+      }
+    },
+    "order": {
+      "field": "ChannelOrder",
+      "type": "quantitative"
+    },
+    "tooltip": [
+      {
+        "field": "MonthStart",
+        "timeUnit": "yearmonth",
+        "type": "temporal",
+        "title": "Month",
+        "format": "%b %Y"
+      },
+      {
+        "field": "Channel",
+        "type": "nominal"
+      },
+      {
+        "field": "Bookings",
+        "aggregate": "sum",
+        "type": "quantitative",
+        "format": ",",
+        "title": "Bookings"
+      }
+    ]
+  },
+  "config": {
+    "axis": {
+      "labelColor": "#495c6b",
+      "titleColor": "#2b4659",
+      "gridColor": "#e5edf3"
+    },
+    "view": {
+      "stroke": null
+    }
+  }
+}

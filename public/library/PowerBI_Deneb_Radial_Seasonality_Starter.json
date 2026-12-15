@@ -1,0 +1,118 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Independent Power BI Deneb starter \u2013 monthly denial rate as a circular year-by-month seasonality heatmap. Synthetic data only.",
+  "data": {
+    "name": "dataset"
+  },
+  "width": 340,
+  "height": 340,
+  "view": {
+    "stroke": null
+  },
+  "config": {
+    "background": "transparent",
+    "arc": {
+      "stroke": "#ffffff",
+      "strokeWidth": 1
+    }
+  },
+  "transform": [
+    {
+      "calculate": "datum.Month >= 1 && datum.Month <= 12 ? datum.Month : null",
+      "as": "MonthValid"
+    }
+  ],
+  "layer": [
+    {
+      "mark": {
+        "type": "arc",
+        "innerRadius": 55,
+        "padAngle": 0.006
+      },
+      "encoding": {
+        "theta": {
+          "field": "MonthValid",
+          "type": "ordinal",
+          "sort": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "scale": {
+            "domain": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          }
+        },
+        "radius": {
+          "field": "Year",
+          "type": "ordinal",
+          "sort": "ascending",
+          "scale": {
+            "rangeMin": 65
+          }
+        },
+        "color": {
+          "field": "DenialRate",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0.03,
+              0.075,
+              0.12
+            ],
+            "range": [
+              "#247b70",
+              "#ebba55",
+              "#b84f50"
+            ]
+          },
+          "legend": {
+            "title": "Denial rate",
+            "format": ".0%"
+          }
+        },
+        "tooltip": [
+          {
+            "field": "Year",
+            "type": "ordinal"
+          },
+          {
+            "field": "Month",
+            "type": "ordinal"
+          },
+          {
+            "field": "DenialRate",
+            "type": "quantitative",
+            "format": ".1%"
+          },
+          {
+            "field": "ClaimCount",
+            "type": "quantitative",
+            "format": ","
+          }
+        ]
+      }
+    }
+  ]
+}

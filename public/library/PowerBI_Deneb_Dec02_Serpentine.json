@@ -1,0 +1,132 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "name": "dataset"
+  },
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "font": "Segoe UI"
+  },
+  "description": "Sequence layout, NOT a time axis. One project, fixed 4 columns and 12 rows of input maximum in this starter; extend Y domain for longer sequences.",
+  "width": 650,
+  "height": 300,
+  "encoding": {
+    "x": {
+      "field": "X",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          -0.45,
+          3.45
+        ]
+      },
+      "axis": null
+    },
+    "y": {
+      "field": "Y",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          -0.35,
+          2.55
+        ],
+        "reverse": true
+      },
+      "axis": null
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "line",
+        "color": "#9aadb9",
+        "strokeWidth": 3
+      },
+      "encoding": {
+        "order": {
+          "field": "Seq",
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "circle",
+        "size": 430,
+        "opacity": 1
+      },
+      "encoding": {
+        "color": {
+          "field": "Status",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "Done",
+              "Active",
+              "Planned"
+            ],
+            "range": [
+              "#167d85",
+              "#b65d3f",
+              "#758a9a"
+            ]
+          }
+        },
+        "tooltip": [
+          {
+            "field": "Seq"
+          },
+          {
+            "field": "Milestone"
+          },
+          {
+            "field": "DateLabel"
+          },
+          {
+            "field": "Status"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "color": "white",
+        "fontWeight": "bold",
+        "fontSize": 10
+      },
+      "encoding": {
+        "text": {
+          "field": "Seq"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "dy": 23,
+        "fontSize": 11
+      },
+      "encoding": {
+        "text": {
+          "field": "Milestone"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "dy": 38,
+        "fontSize": 10,
+        "color": "#556577"
+      },
+      "encoding": {
+        "text": {
+          "field": "DateLabel"
+        }
+      }
+    }
+  ]
+}

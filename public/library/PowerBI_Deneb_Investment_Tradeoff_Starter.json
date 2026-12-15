@@ -1,0 +1,96 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Independent portfolio choice bubble chart of synthetic initiatives. Add native what-if budget and DAX scenario enumeration or upstream solver for optimization.",
+  "data": {
+    "name": "dataset"
+  },
+  "width": "container",
+  "height": 320,
+  "layer": [
+    {
+      "mark": {
+        "type": "circle",
+        "opacity": 0.75,
+        "stroke": "white",
+        "strokeWidth": 1.5
+      },
+      "encoding": {
+        "x": {
+          "field": "cost",
+          "type": "quantitative",
+          "title": "Estimated five-year investment (fictional $M)"
+        },
+        "y": {
+          "field": "value",
+          "type": "quantitative",
+          "title": "Estimated five-year value (fictional $M)"
+        },
+        "size": {
+          "field": "risk",
+          "type": "quantitative",
+          "title": "Failure / underdelivery risk",
+          "scale": {
+            "range": [
+              110,
+              650
+            ]
+          }
+        },
+        "color": {
+          "field": "area",
+          "type": "nominal"
+        },
+        "tooltip": [
+          {
+            "field": "name"
+          },
+          {
+            "field": "cost"
+          },
+          {
+            "field": "value"
+          },
+          {
+            "field": "risk",
+            "format": ".0%"
+          },
+          {
+            "field": "growth"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "dx": 0,
+        "dy": -14,
+        "fontSize": 12,
+        "fontWeight": "bold"
+      },
+      "encoding": {
+        "x": {
+          "field": "cost",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "value",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "id",
+          "type": "nominal"
+        },
+        "color": {
+          "value": "#1f3d55"
+        }
+      }
+    }
+  ],
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "font": "Segoe UI"
+  }
+}

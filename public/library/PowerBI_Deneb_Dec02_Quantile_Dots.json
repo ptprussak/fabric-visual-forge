@@ -1,0 +1,115 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "name": "dataset"
+  },
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "font": "Segoe UI"
+  },
+  "description": "Filter to exactly one Scenario and Threshold; each dot represents 5% predictive mass. ExactRisk is separately calculated.",
+  "width": 560,
+  "height": 200,
+  "layer": [
+    {
+      "mark": {
+        "type": "rule",
+        "strokeDash": [
+          5,
+          4
+        ],
+        "color": "#a75d38"
+      },
+      "encoding": {
+        "x": {
+          "aggregate": "max",
+          "field": "Threshold",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              5,
+              75
+            ]
+          }
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "circle",
+        "size": 160,
+        "opacity": 1
+      },
+      "encoding": {
+        "x": {
+          "field": "Duration",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              5,
+              75
+            ]
+          },
+          "axis": {
+            "title": "Predicted minutes",
+            "values": [
+              10,
+              20,
+              30,
+              40,
+              50,
+              60,
+              70
+            ]
+          }
+        },
+        "y": {
+          "field": "Stack",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              7
+            ]
+          },
+          "axis": null
+        },
+        "color": {
+          "field": "Outcome",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "Within SLA",
+              "Over SLA"
+            ],
+            "range": [
+              "#167d85",
+              "#b65d3f"
+            ]
+          },
+          "legend": {
+            "title": null
+          }
+        },
+        "tooltip": [
+          {
+            "field": "Duration",
+            "type": "quantitative"
+          },
+          {
+            "field": "ProbabilityWeight",
+            "type": "quantitative",
+            "format": ".0%"
+          },
+          {
+            "field": "ExactRisk",
+            "type": "quantitative",
+            "format": ".0%"
+          }
+        ]
+      }
+    }
+  ]
+}

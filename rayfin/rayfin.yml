@@ -1,0 +1,20 @@
+id: visualforge
+name: VisualForge
+version: 0.1.0
+services:
+  auth:
+    enabled: true
+    fabric:
+      enabled: true
+  data:
+    enabled: false
+  staticHosting:
+    enabled: true
+    folder: dist
+    buildCommand: npm run build
+    indexDocument: index.html
+    assetAccess: protected
+  functions:
+    enabled: false
+  storage:
+    enabled: false

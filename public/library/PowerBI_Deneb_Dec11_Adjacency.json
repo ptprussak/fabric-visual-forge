@@ -1,0 +1,134 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "name": "dataset"
+  },
+  "width": {
+    "step": 35
+  },
+  "height": {
+    "step": 32
+  },
+  "encoding": {
+    "x": {
+      "field": "Target",
+      "type": "nominal",
+      "sort": [
+        "CRM",
+        "ERP",
+        "Ingest",
+        "Lake",
+        "Gold",
+        "Sales model",
+        "Finance model",
+        "Sales report",
+        "Finance report",
+        "Audit report"
+      ],
+      "axis": {
+        "title": "Downstream target",
+        "labelAngle": -45
+      }
+    },
+    "y": {
+      "field": "Source",
+      "type": "nominal",
+      "sort": [
+        "CRM",
+        "ERP",
+        "Ingest",
+        "Lake",
+        "Gold",
+        "Sales model",
+        "Finance model",
+        "Sales report",
+        "Finance report",
+        "Audit report"
+      ],
+      "axis": {
+        "title": "Upstream source"
+      }
+    },
+    "tooltip": [
+      {
+        "field": "Source",
+        "type": "nominal"
+      },
+      {
+        "field": "Target",
+        "type": "nominal"
+      },
+      {
+        "field": "SourceDomain",
+        "type": "nominal"
+      },
+      {
+        "field": "TargetDomain",
+        "type": "nominal"
+      },
+      {
+        "field": "State",
+        "type": "nominal"
+      }
+    ]
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "rect",
+        "stroke": "white",
+        "strokeWidth": 1
+      },
+      "encoding": {
+        "color": {
+          "field": "State",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "Direct edge",
+              "No direct edge",
+              "Unknown",
+              "Not applicable"
+            ],
+            "range": [
+              "#137c80",
+              "#e8eef2",
+              "#f0c575",
+              "#c6d1d9"
+            ]
+          },
+          "legend": {
+            "orient": "bottom",
+            "columns": 2
+          }
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "fontSize": 13
+      },
+      "encoding": {
+        "text": {
+          "field": "Mark"
+        },
+        "color": {
+          "condition": {
+            "test": "datum.State === 'Direct edge'",
+            "value": "white"
+          },
+          "value": "#264454"
+        }
+      }
+    }
+  ],
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelLimit": 120
+    }
+  }
+}

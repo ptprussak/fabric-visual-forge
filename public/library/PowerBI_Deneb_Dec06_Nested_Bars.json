@@ -1,0 +1,96 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "name": "dataset"
+  },
+  "width": 360,
+  "height": {
+    "step": 25
+  },
+  "encoding": {
+    "y": {
+      "field": "Month",
+      "type": "nominal",
+      "sort": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "title": null
+    },
+    "tooltip": [
+      {
+        "field": "Month",
+        "type": "nominal"
+      },
+      {
+        "field": "Actual",
+        "type": "quantitative"
+      },
+      {
+        "field": "Plan",
+        "type": "quantitative"
+      },
+      {
+        "field": "Gap",
+        "type": "quantitative"
+      }
+    ]
+  },
+  "transform": [
+    {
+      "calculate": "datum.Actual-datum.Plan",
+      "as": "Gap"
+    }
+  ],
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "size": 19,
+        "color": "#bdcbd3"
+      },
+      "encoding": {
+        "x": {
+          "field": "Plan",
+          "type": "quantitative",
+          "title": "Bookings",
+          "scale": {
+            "zero": true
+          }
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "bar",
+        "size": 9,
+        "color": "#176d83"
+      },
+      "encoding": {
+        "x": {
+          "field": "Actual",
+          "type": "quantitative",
+          "title": "Bookings",
+          "scale": {
+            "zero": true
+          }
+        }
+      }
+    }
+  ],
+  "config": {
+    "view": {
+      "stroke": null
+    }
+  }
+}

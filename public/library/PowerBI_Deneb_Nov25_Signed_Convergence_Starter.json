@@ -1,0 +1,210 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Independent signed-contribution adaptation. Bind EntryID, Unit, AmountK at signed-entry grain; Region/Status may be slicers. AmountK in one currency, thousands.",
+  "data": {
+    "name": "dataset"
+  },
+  "transform": [
+    {
+      "calculate": "max(datum.AmountK,0)",
+      "as": "Pos"
+    },
+    {
+      "calculate": "max(-datum.AmountK,0)",
+      "as": "Neg"
+    },
+    {
+      "aggregate": [
+        {
+          "op": "sum",
+          "field": "Pos",
+          "as": "Gains"
+        },
+        {
+          "op": "sum",
+          "field": "Neg",
+          "as": "Loss"
+        }
+      ],
+      "groupby": [
+        "Unit"
+      ]
+    },
+    {
+      "calculate": "datum.Gains-datum.Loss",
+      "as": "Net"
+    },
+    {
+      "calculate": "min(datum.Gains,datum.Loss)",
+      "as": "Cancel"
+    }
+  ],
+  "facet": {
+    "row": {
+      "field": "Unit",
+      "type": "nominal",
+      "header": {
+        "title": null,
+        "labelAngle": 0
+      }
+    }
+  },
+  "spec": {
+    "width": 300,
+    "height": 108,
+    "layer": [
+      {
+        "transform": [
+          {
+            "fold": [
+              "Gains",
+              "Loss"
+            ],
+            "as": [
+              "Side",
+              "Gross"
+            ]
+          },
+          {
+            "calculate": "[0,0.125,0.25,0.375,0.5,0.625,0.75,0.875,1]",
+            "as": "Stages"
+          },
+          {
+            "flatten": [
+              "Stages"
+            ],
+            "as": [
+              "Stage"
+            ]
+          },
+          {
+            "calculate": "datum.Stage*datum.Stage*(3-2*datum.Stage)",
+            "as": "Ease"
+          },
+          {
+            "calculate": "(datum.Side === \"Gains\" ? 1 : -1)*(datum.Gross-datum.Cancel*datum.Ease)",
+            "as": "Band"
+          }
+        ],
+        "mark": {
+          "type": "area",
+          "opacity": 0.85,
+          "interpolate": "linear"
+        },
+        "encoding": {
+          "x": {
+            "field": "Stage",
+            "type": "quantitative",
+            "scale": {
+              "domain": [
+                0,
+                1
+              ]
+            },
+            "axis": {
+              "title": null,
+              "values": [
+                0,
+                1
+              ],
+              "labelExpr": "datum.value === 0 ? 'Gross' : 'Net'"
+            }
+          },
+          "y": {
+            "field": "Band",
+            "type": "quantitative",
+            "stack": null,
+            "axis": {
+              "title": "Amount ($k)"
+            },
+            "scale": {
+              "zero": true
+            }
+          },
+          "y2": {
+            "datum": 0
+          },
+          "color": {
+            "field": "Side",
+            "type": "nominal",
+            "scale": {
+              "domain": [
+                "Gains",
+                "Loss"
+              ],
+              "range": [
+                "#267b85",
+                "#bf7951"
+              ]
+            },
+            "legend": {
+              "title": "Contribution"
+            }
+          },
+          "tooltip": [
+            {
+              "field": "Unit"
+            },
+            {
+              "field": "Gains",
+              "format": ",.0f"
+            },
+            {
+              "field": "Loss",
+              "format": ",.0f"
+            },
+            {
+              "field": "Net",
+              "format": ",.0f"
+            }
+          ]
+        }
+      },
+      {
+        "mark": {
+          "type": "rule",
+          "color": "#536779"
+        },
+        "encoding": {
+          "y": {
+            "datum": 0
+          }
+        }
+      },
+      {
+        "mark": {
+          "type": "text",
+          "align": "right",
+          "dx": -4,
+          "dy": -5,
+          "fontWeight": "bold",
+          "color": "#19334a"
+        },
+        "encoding": {
+          "x": {
+            "datum": 1
+          },
+          "y": {
+            "field": "Net",
+            "type": "quantitative"
+          },
+          "text": {
+            "field": "Net",
+            "type": "quantitative",
+            "format": "+,.0f"
+          }
+        }
+      }
+    ]
+  },
+  "resolve": {
+    "scale": {
+      "y": "shared"
+    }
+  },
+  "config": {
+    "view": {
+      "stroke": null
+    }
+  }
+}

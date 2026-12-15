@@ -1,0 +1,31 @@
+Question,QuestionSort,Response,SegmentStart,SegmentEnd,ResponsePercent,ResponseCount,RespondentsN,Group
+QA confidence,1,Strongly disagree,-42.46575,-32.87671,9.589,14,146,Fabric readiness
+QA confidence,1,Disagree,-32.87671,-10.9589,21.9178,32,146,Fabric readiness
+QA confidence,1,Neutral,-10.9589,0,21.9178,32,146,Fabric readiness
+QA confidence,1,Neutral,0,10.9589,21.9178,32,146,Fabric readiness
+QA confidence,1,Agree,10.9589,41.09589,30.137,44,146,Fabric readiness
+QA confidence,1,Strongly agree,41.09589,57.53425,16.4384,24,146,Fabric readiness
+Cutover readiness,2,Strongly disagree,-35.61151,-29.13669,6.4748,9,139,Fabric readiness
+Cutover readiness,2,Disagree,-29.13669,-12.58993,16.5468,23,139,Fabric readiness
+Cutover readiness,2,Neutral,-12.58993,0,25.1799,35,139,Fabric readiness
+Cutover readiness,2,Neutral,0,12.58993,25.1799,35,139,Fabric readiness
+Cutover readiness,2,Agree,12.58993,47.1223,34.5324,48,139,Fabric readiness
+Cutover readiness,2,Strongly agree,47.1223,64.38849,17.2662,24,139,Fabric readiness
+Self-service adoption,3,Strongly disagree,-37.78626,-29.38931,8.3969,11,131,Fabric readiness
+Self-service adoption,3,Disagree,-29.38931,-8.01527,21.374,28,131,Fabric readiness
+Self-service adoption,3,Neutral,-8.01527,0,16.0305,21,131,Fabric readiness
+Self-service adoption,3,Neutral,0,8.01527,16.0305,21,131,Fabric readiness
+Self-service adoption,3,Agree,8.01527,43.12977,35.1145,46,131,Fabric readiness
+Self-service adoption,3,Strongly agree,43.12977,62.21374,19.084,25,131,Fabric readiness
+Ownership clarity,4,Strongly disagree,-54.42177,-38.09524,16.3265,24,147,Fabric readiness
+Ownership clarity,4,Disagree,-38.09524,-14.96599,23.1293,34,147,Fabric readiness
+Ownership clarity,4,Neutral,-14.96599,0,29.932,44,147,Fabric readiness
+Ownership clarity,4,Neutral,0,14.96599,29.932,44,147,Fabric readiness
+Ownership clarity,4,Agree,14.96599,37.41497,22.449,33,147,Fabric readiness
+Ownership clarity,4,Strongly agree,37.41497,45.57823,8.1633,12,147,Fabric readiness
+Training preparedness,5,Strongly disagree,-37.58621,-25.17241,12.4138,18,145,Fabric readiness
+Training preparedness,5,Disagree,-25.17241,-10.0,15.1724,22,145,Fabric readiness
+Training preparedness,5,Neutral,-10.0,0,20.0,29,145,Fabric readiness
+Training preparedness,5,Neutral,0,10.0,20.0,29,145,Fabric readiness
+Training preparedness,5,Agree,10.0,44.48276,34.4828,50,145,Fabric readiness
+Training preparedness,5,Strongly agree,44.48276,62.41379,17.931,26,145,Fabric readiness

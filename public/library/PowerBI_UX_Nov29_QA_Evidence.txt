@@ -1,0 +1,6 @@
+2026-11-29 local validation
+- Preserved prior 109 pattern IDs and 127 technique IDs; new totals 111 / 132; 62 creator/team references.
+- Synthetic 56 unique job rows, 28 per workload; reproduced offsets with independent standalone Python script; all within configured domain and pairwise minimum center clearance of 10 px (floating-point tolerance 1e-5). 16 paired monthly observations across two workloads.
+- Deneb JSON files parsed and named dataset verified. No Vega-Lite schema compiler or Power BI runtime validation performed.
+- Chromium rendered both HTML documents from their content; workload switching, counts, path toggle, catalog search and technique search, small-screen fixed-width plot scroll, and no JavaScript page errors verified. File URL opening was blocked by local browser policy, so local HTML document navigation itself was not tested via file URL. Browser preview reviewed visually.
+- Power BI Desktop, Service, Embedded, RLS, export, theme/high contrast and real Deneb interaction remain untested. No third-party PBIX/code/screenshots redistributed.

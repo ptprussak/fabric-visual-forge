@@ -1,0 +1,84 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Right-censor aware Kaplan-Meier survival: proportion without FIRST positive payer payment by days since submission. Rows are precomputed at event days, including Day=0 baseline. Not percent of balance outstanding.",
+  "data": {
+    "name": "dataset"
+  },
+  "width": "container",
+  "height": 310,
+  "mark": {
+    "type": "line",
+    "interpolate": "step-after",
+    "strokeWidth": 3,
+    "point": false
+  },
+  "encoding": {
+    "x": {
+      "field": "Day",
+      "type": "quantitative",
+      "title": "Days since claim submission",
+      "scale": {
+        "zero": true
+      }
+    },
+    "y": {
+      "field": "UnpaidProbability",
+      "type": "quantitative",
+      "title": "Share without first payment",
+      "axis": {
+        "format": ".0%"
+      },
+      "scale": {
+        "domain": [
+          0,
+          1
+        ]
+      }
+    },
+    "color": {
+      "field": "Payer",
+      "type": "nominal",
+      "title": "Payer"
+    },
+    "order": {
+      "field": "Day",
+      "type": "quantitative"
+    },
+    "tooltip": [
+      {
+        "field": "Payer"
+      },
+      {
+        "field": "Day",
+        "type": "quantitative"
+      },
+      {
+        "field": "UnpaidProbability",
+        "type": "quantitative",
+        "format": ".1%"
+      },
+      {
+        "field": "AtRisk",
+        "type": "quantitative"
+      },
+      {
+        "field": "Events",
+        "type": "quantitative"
+      },
+      {
+        "field": "Censored",
+        "type": "quantitative"
+      }
+    ]
+  },
+  "config": {
+    "background": "transparent",
+    "view": {
+      "stroke": null
+    },
+    "font": "Segoe UI",
+    "axis": {
+      "labelColor": "#405a6b"
+    }
+  }
+}

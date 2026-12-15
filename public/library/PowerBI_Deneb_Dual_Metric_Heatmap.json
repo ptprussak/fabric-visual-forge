@@ -1,0 +1,163 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Independent Deneb example: denial-rate status (<=5% green; >5–10% amber; >10% red) and eligible-claim volume (label). Original synthetic dataset provided.",
+  "background": "transparent",
+  "data": {
+    "name": "dataset"
+  },
+  "width": "container",
+  "height": "container",
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  },
+  "transform": [
+    {
+      "filter": "isValid(datum.DenialRate) && datum.EligibleClaims > 0"
+    },
+    {
+      "calculate": "datum.DenialRate <= 0.05 ? 'On target' : datum.DenialRate <= 0.10 ? 'Watch' : 'Critical'",
+      "as": "DenialStatus"
+    }
+  ],
+  "encoding": {
+    "x": {
+      "field": "Month",
+      "type": "ordinal",
+      "sort": {
+        "field": "MonthNo",
+        "op": "min",
+        "order": "ascending"
+      },
+      "axis": {
+        "title": null,
+        "labelAngle": 0,
+        "labelFontSize": 10
+      }
+    },
+    "y": {
+      "field": "Payer",
+      "type": "nominal",
+      "sort": [
+        "Northstar",
+        "Cedar",
+        "Mosaic",
+        "Juniper",
+        "Summit",
+        "Harbor"
+      ],
+      "axis": {
+        "title": null,
+        "labelFontSize": 11
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "rect",
+        "cornerRadius": 3,
+        "stroke": "#f8fafc",
+        "strokeWidth": 2,
+        "tooltip": true
+      },
+      "encoding": {
+        "color": {
+          "field": "DenialStatus",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "On target",
+              "Watch",
+              "Critical"
+            ],
+            "range": [
+              "#d5efe7",
+              "#fff0b7",
+              "#f0b9bd"
+            ]
+          },
+          "legend": {
+            "title": "Denial-rate status",
+            "orient": "bottom"
+          }
+        },
+        "opacity": {
+          "condition": {
+            "test": {
+              "field": "__selected__",
+              "equal": "off"
+            },
+            "value": 0.27
+          },
+          "value": 1
+        },
+        "tooltip": [
+          {
+            "field": "Payer",
+            "title": "Payer"
+          },
+          {
+            "field": "Month",
+            "title": "Month"
+          },
+          {
+            "field": "EligibleClaims",
+            "type": "quantitative",
+            "title": "Eligible claims",
+            "format": ",.0f"
+          },
+          {
+            "field": "DeniedClaims",
+            "type": "quantitative",
+            "title": "Denied claims",
+            "format": ",.0f"
+          },
+          {
+            "field": "DenialRate",
+            "type": "quantitative",
+            "title": "Denial rate",
+            "format": ".1%"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "fontSize": 10,
+        "fontWeight": 600,
+        "color": "#243448"
+      },
+      "encoding": {
+        "text": {
+          "field": "EligibleClaims",
+          "type": "quantitative",
+          "format": ",.0f"
+        },
+        "opacity": {
+          "condition": {
+            "test": {
+              "field": "__selected__",
+              "equal": "off"
+            },
+            "value": 0.27
+          },
+          "value": 1
+        }
+      }
+    }
+  ],
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "grid": false,
+      "domain": false,
+      "ticks": false,
+      "labelColor": "#334155"
+    },
+    "font": "Segoe UI"
+  }
+}

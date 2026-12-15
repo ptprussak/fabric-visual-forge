@@ -1,0 +1,394 @@
+{
+  "PBI-UX-029": [
+    "PowerBI_RCM_Metric_Navigator_Prototype.html"
+  ],
+  "PBI-UX-036": [
+    "PowerBI_Deneb_Barcode_Starter.json"
+  ],
+  "PBI-UX-038": [
+    "PowerBI_Deneb_Dual_Metric_Heatmap.json",
+    "PowerBI_RCM_Dual_Heatmap_Synthetic.csv",
+    "PowerBI_RCM_UX_Compare_Prototype.html"
+  ],
+  "PBI-UX-039": [
+    "PowerBI_RCM_UX_Compare_Prototype.html"
+  ],
+  "PBI-UX-041": [
+    "PowerBI_RCM_UX_Compare_Prototype.html"
+  ],
+  "PBI-UX-042": [
+    "PowerBI_RCM_UX_Compare_Prototype.html"
+  ],
+  "PBI-UX-047": [
+    "PowerBI_Deneb_Peer_Diverging_Bars.json",
+    "PowerBI_Peer_Benchmark_Synthetic.csv",
+    "PowerBI_Peer_Comparison_DAX.md"
+  ],
+  "PBI-UX-050": [
+    "PowerBI_HTML_Content2_Secure_Tile_Recipe.md"
+  ],
+  "PBI-UX-063": [
+    "PowerBI_UX_Oct18_Native_Reproduction_Recipes.md"
+  ],
+  "PBI-UX-064": [
+    "PowerBI_UX_Oct18_Native_Reproduction_Recipes.md"
+  ],
+  "PBI-UX-065": [
+    "PowerBI_UX_Oct18_Native_Reproduction_Recipes.md"
+  ],
+  "PBI-UX-066": [
+    "PowerBI_UX_Oct18_Native_Reproduction_Recipes.md"
+  ],
+  "PBI-UX-068": [
+    "PowerBI_Deneb_Milestone_Swimlane_Starter.json",
+    "PowerBI_Milestone_Swimlane_Synthetic.csv"
+  ],
+  "PBI-UX-072": [
+    "PowerBI_UX_Oct23_Native_SVG_and_BoxPlot_Recipes.md"
+  ],
+  "PBI-UX-073": [
+    "PowerBI_UX_Oct23_Native_SVG_and_BoxPlot_Recipes.md"
+  ],
+  "PBI-UX-074": [
+    "PowerBI_Deneb_Radial_Seasonality_Starter.json",
+    "PowerBI_RCM_Seasonality_Synthetic.csv"
+  ],
+  "PBI-UX-076": [
+    "PowerBI_Deneb_Workpack_Skyline_Starter.json",
+    "PowerBI_Fabric_Workpack_Skyline_Synthetic.csv"
+  ],
+  "PBI-UX-079": [
+    "PowerBI_UX_Oct28_Native_SVG_Rail_Recipe.md",
+    "PowerBI_UX_Oct28_Research_Brief.md",
+    "PowerBI_UX_Oct28_Synthetic_Payer_Status.csv",
+    "PowerBI_UX_Oct28_Visual_Compare_Demo.html"
+  ],
+  "PBI-UX-080": [
+    "PowerBI_UX_Oct28_Native_SVG_Rail_Recipe.md",
+    "PowerBI_UX_Oct28_Research_Brief.md",
+    "PowerBI_UX_Oct28_Synthetic_Payer_Status.csv",
+    "PowerBI_UX_Oct28_Visual_Compare_Demo.html"
+  ],
+  "PBI-UX-081": [
+    "PowerBI_UX_Oct28_Native_SVG_Rail_Recipe.md",
+    "PowerBI_UX_Oct28_Research_Brief.md",
+    "PowerBI_UX_Oct28_Synthetic_Payer_Status.csv",
+    "PowerBI_UX_Oct28_Visual_Compare_Demo.html"
+  ],
+  "PBI-UX-082": [
+    "PowerBI_UX_Oct28_Native_SVG_Rail_Recipe.md",
+    "PowerBI_UX_Oct28_Research_Brief.md",
+    "PowerBI_UX_Oct28_Synthetic_Payer_Status.csv",
+    "PowerBI_UX_Oct28_Visual_Compare_Demo.html"
+  ],
+  "PBI-UX-083": [
+    "PowerBI_Deneb_Claim_Sequence_Fingerprint_Starter.json",
+    "PowerBI_RCM_Claim_Sequence_Synthetic.csv",
+    "PowerBI_UX_Oct30_Compare_Demo.html",
+    "PowerBI_UX_Oct30_Research_and_Implementation.md"
+  ],
+  "PBI-UX-084": [
+    "PowerBI_Deneb_Hover_Spotlight_Starter.json",
+    "PowerBI_Hover_Spotlight_Synthetic.csv",
+    "PowerBI_UX_Nov01_Research_and_Reproduction.md"
+  ],
+  "PBI-UX-086": [
+    "PowerBI_Deneb_Binned_Density_Starter.json",
+    "PowerBI_RCM_Density_Bins_Synthetic.csv",
+    "PowerBI_UX_Nov04_Density_Compare_Demo.html",
+    "PowerBI_UX_Nov04_Research_and_Reproduction.md"
+  ],
+  "PBI-UX-087": [
+    "PowerBI_Deneb_Likert_Readiness_Starter.json",
+    "PowerBI_Fabric_Readiness_Likert_Synthetic.csv"
+  ],
+  "PBI-UX-089": [
+    "PowerBI_Deneb_Exact_Intersections_Starter.json",
+    "PowerBI_RCM_Intersection_Claims_Synthetic.csv",
+    "PowerBI_RCM_Upset_Intersections_Synthetic.csv",
+    "PowerBI_UX_Nov06_Visual_Compare_Demo.html",
+    "PowerBI_UX_Nov06_Visual_Compare_Preview.png"
+  ],
+  "PBI-UX-090": [
+    "PowerBI_Deneb_Censored_Payment_Curve_Starter.json",
+    "PowerBI_RCM_Payment_Survival_Claims_Synthetic.csv",
+    "PowerBI_RCM_Payment_Survival_KM_Synthetic.csv",
+    "PowerBI_UX_Nov06_Visual_Compare_Demo.html",
+    "PowerBI_UX_Nov06_Visual_Compare_Preview.png"
+  ],
+  "PBI-UX-091": [
+    "PowerBI_Deneb_Investment_Tradeoff_Starter.json",
+    "PowerBI_Investment_Portfolio_Synthetic.csv",
+    "PowerBI_UX_Nov06_Visual_Compare_Demo.html",
+    "PowerBI_UX_Nov06_Visual_Compare_Preview.png"
+  ],
+  "PBI-UX-092": [
+    "PowerBI_Deneb_Collection_Forecast_Fan_Starter.json",
+    "PowerBI_RCM_Collections_Forecast_Synthetic.csv",
+    "PowerBI_UX_Nov08_Visual_Compare_Demo.html"
+  ],
+  "PBI-UX-093": [
+    "PowerBI_Deneb_Reconciled_Statement_Starter.json",
+    "PowerBI_RCM_Reconciled_Statement_Synthetic.csv",
+    "PowerBI_UX_Nov08_Visual_Compare_Demo.html"
+  ],
+  "PBI-UX-094": [
+    "PowerBI_Deneb_Aligned_Cumulative_Gap_Starter.json",
+    "PowerBI_RCM_Aligned_Cumulative_Synthetic.csv",
+    "PowerBI_RCM_Aligned_KPI_Summary.csv",
+    "PowerBI_UX_Nov11_Comparative_KPI_Demo.html",
+    "PowerBI_UX_Nov11_DAX_Measures.md",
+    "PowerBI_UX_Nov11_Research_and_Reproduction.md"
+  ],
+  "PBI-UX-095": [
+    "PowerBI_Deneb_Aligned_Cumulative_Gap_Starter.json",
+    "PowerBI_RCM_Aligned_Cumulative_Synthetic.csv",
+    "PowerBI_RCM_Aligned_KPI_Summary.csv",
+    "PowerBI_UX_Nov11_Comparative_KPI_Demo.html",
+    "PowerBI_UX_Nov11_DAX_Measures.md",
+    "PowerBI_UX_Nov11_Research_and_Reproduction.md"
+  ],
+  "PBI-UX-096": [
+    "PowerBI_Deneb_Cohort_Correlation_Matrix_Starter.json",
+    "PowerBI_RCM_Correlation_Pairs_Synthetic.csv",
+    "PowerBI_UX_Nov13_Comparison_Demo.html"
+  ],
+  "PBI-UX-097": [
+    "PowerBI_Travel_Source_TourStyle_Synthetic.csv",
+    "PowerBI_UX_Nov13_Comparison_Demo.html"
+  ],
+  "PBI-UX-098": [
+    "PowerBI_Deneb_Hierarchical_Drill_Vega_Starter.json",
+    "PowerBI_UX_Nov15_Allocation_Synthetic.csv",
+    "PowerBI_UX_Nov15_Hierarchical_Denial_Synthetic.csv",
+    "PowerBI_UX_Nov15_Interaction_Compare_Demo.html",
+    "PowerBI_UX_Nov15_Interaction_Compare_Preview.png",
+    "PowerBI_UX_Nov15_Research_and_Reproduction.md",
+    "PowerBI_UX_Nov15_Test_Evidence.txt"
+  ],
+  "PBI-UX-099": [
+    "PowerBI_Deneb_Allocation_Comparison_Starter.json",
+    "PowerBI_UX_Nov15_Allocation_Synthetic.csv",
+    "PowerBI_UX_Nov15_Hierarchical_Denial_Synthetic.csv",
+    "PowerBI_UX_Nov15_Interaction_Compare_Demo.html",
+    "PowerBI_UX_Nov15_Interaction_Compare_Preview.png",
+    "PowerBI_UX_Nov15_Research_and_Reproduction.md",
+    "PowerBI_UX_Nov15_Test_Evidence.txt"
+  ],
+  "PBI-UX-100": [
+    "PowerBI_UX_Nov18_Manifest.json",
+    "PowerBI_UX_Nov18_Research_and_Reproduction.md",
+    "PowerBI_UX_Nov18_Style_Presets_Example.json",
+    "PowerBI_UX_Nov18_Visual_Compare_Demo.html",
+    "PowerBI_UX_Nov18_Visual_Compare_Preview.png",
+    "PowerBI_UX_Nov18_Weekly_Payer_Synthetic.csv"
+  ],
+  "PBI-UX-101": [
+    "PowerBI_Deneb_Dual_Context_Bars_Starter.json",
+    "PowerBI_UX_Nov20_Dual_Context_RCM_Synthetic.csv",
+    "PowerBI_UX_Nov20_Manifest.json",
+    "PowerBI_UX_Nov20_Native_Dual_Label_Recipe.md",
+    "PowerBI_UX_Nov20_QA_Evidence.txt",
+    "PowerBI_UX_Nov20_Research_and_Reproduction.md",
+    "PowerBI_UX_Nov20_Visual_Compare_Demo.html",
+    "PowerBI_UX_Nov20_Visual_Compare_Preview.png"
+  ],
+  "PBI-UX-102": [
+    "PowerBI_UX_Nov18_Manifest.json",
+    "PowerBI_UX_Nov18_Research_and_Reproduction.md",
+    "PowerBI_UX_Nov18_Style_Presets_Example.json",
+    "PowerBI_UX_Nov18_Visual_Compare_Demo.html",
+    "PowerBI_UX_Nov18_Visual_Compare_Preview.png",
+    "PowerBI_UX_Nov18_Weekly_Payer_Synthetic.csv",
+    "PowerBI_UX_Nov20_Dual_Context_RCM_Synthetic.csv",
+    "PowerBI_UX_Nov20_Manifest.json",
+    "PowerBI_UX_Nov20_Native_Dual_Label_Recipe.md",
+    "PowerBI_UX_Nov20_QA_Evidence.txt",
+    "PowerBI_UX_Nov20_Research_and_Reproduction.md",
+    "PowerBI_UX_Nov20_Visual_Compare_Demo.html",
+    "PowerBI_UX_Nov20_Visual_Compare_Preview.png"
+  ],
+  "PBI-UX-103": [
+    "PowerBI_Deneb_Nov22_Dynamic_Risk_Quadrant_Starter.json",
+    "PowerBI_UX_Nov22_Butterfly_Preview.png",
+    "PowerBI_UX_Nov22_Catalog_Preview.png",
+    "PowerBI_UX_Nov22_Travel_Butterfly_Synthetic.csv",
+    "PowerBI_UX_Nov22_Travel_Streamgraph_Synthetic.csv",
+    "PowerBI_UX_Nov22_Manifest.json",
+    "PowerBI_UX_Nov22_Native_Design_Recipes.md",
+    "PowerBI_UX_Nov22_QA_Evidence.txt",
+    "PowerBI_UX_Nov22_Quadrant_Preview.png",
+    "PowerBI_UX_Nov22_RCM_Quadrant_Synthetic.csv",
+    "PowerBI_UX_Nov22_Research_and_Priorities.md",
+    "PowerBI_UX_Nov22_Stream_Preview.png",
+    "PowerBI_UX_Nov22_Three_Style_Compare_Demo.html"
+  ],
+  "PBI-UX-104": [
+    "PowerBI_Deneb_Nov22_Travel_Butterfly_Starter.json",
+    "PowerBI_UX_Nov22_Butterfly_Preview.png",
+    "PowerBI_UX_Nov22_Catalog_Preview.png",
+    "PowerBI_UX_Nov22_Travel_Butterfly_Synthetic.csv",
+    "PowerBI_UX_Nov22_Travel_Streamgraph_Synthetic.csv",
+    "PowerBI_UX_Nov22_Manifest.json",
+    "PowerBI_UX_Nov22_Native_Design_Recipes.md",
+    "PowerBI_UX_Nov22_QA_Evidence.txt",
+    "PowerBI_UX_Nov22_Quadrant_Preview.png",
+    "PowerBI_UX_Nov22_RCM_Quadrant_Synthetic.csv",
+    "PowerBI_UX_Nov22_Research_and_Priorities.md",
+    "PowerBI_UX_Nov22_Stream_Preview.png",
+    "PowerBI_UX_Nov22_Three_Style_Compare_Demo.html"
+  ],
+  "PBI-UX-105": [
+    "PowerBI_Deneb_Nov22_Centered_Streamgraph_Starter.json",
+    "PowerBI_UX_Nov22_Butterfly_Preview.png",
+    "PowerBI_UX_Nov22_Catalog_Preview.png",
+    "PowerBI_UX_Nov22_Travel_Butterfly_Synthetic.csv",
+    "PowerBI_UX_Nov22_Travel_Streamgraph_Synthetic.csv",
+    "PowerBI_UX_Nov22_Manifest.json",
+    "PowerBI_UX_Nov22_Native_Design_Recipes.md",
+    "PowerBI_UX_Nov22_QA_Evidence.txt",
+    "PowerBI_UX_Nov22_Quadrant_Preview.png",
+    "PowerBI_UX_Nov22_RCM_Quadrant_Synthetic.csv",
+    "PowerBI_UX_Nov22_Research_and_Priorities.md",
+    "PowerBI_UX_Nov22_Stream_Preview.png",
+    "PowerBI_UX_Nov22_Three_Style_Compare_Demo.html"
+  ],
+  "PBI-UX-106": [
+    "PowerBI_Deneb_Nov25_Signed_Convergence_Starter.json",
+    "PowerBI_UX_Nov25_Compare_Demo.html",
+    "PowerBI_UX_Nov25_Demo_Preview.png",
+    "PowerBI_UX_Nov25_Entries.csv",
+    "PowerBI_UX_Nov25_QA_Evidence.txt",
+    "PowerBI_UX_Nov25_Recipe.md"
+  ],
+  "PBI-UX-107": [
+    "PowerBI_Deneb_Nov25_Signed_Convergence_Starter.json",
+    "PowerBI_UX_Nov25_Compare_Demo.html",
+    "PowerBI_UX_Nov25_Demo_Preview.png",
+    "PowerBI_UX_Nov25_Entries.csv",
+    "PowerBI_UX_Nov25_QA_Evidence.txt",
+    "PowerBI_UX_Nov25_Recipe.md"
+  ],
+  "PBI-UX-108": [
+    "PowerBI_Deneb_Nov27_Segment_Bridge.json",
+    "PowerBI_UX_Nov27_Bridge.csv",
+    "PowerBI_UX_Nov27_Compare_Demo.html",
+    "PowerBI_UX_Nov27_Events.csv",
+    "PowerBI_UX_Nov27_Recipe.md",
+    "PowerBI_UX_Nov27_Variants.csv"
+  ],
+  "PBI-UX-109": [
+    "PowerBI_Deneb_Nov27_Variant_Compare.json",
+    "PowerBI_UX_Nov27_Bridge.csv",
+    "PowerBI_UX_Nov27_Compare_Demo.html",
+    "PowerBI_UX_Nov27_Events.csv",
+    "PowerBI_UX_Nov27_Recipe.md",
+    "PowerBI_UX_Nov27_Variants.csv"
+  ],
+  "PBI-UX-110": [
+    "PowerBI_Deneb_Nov29_Beeswarm.json",
+    "PowerBI_UX_Nov29_Compare_Demo.html",
+    "PowerBI_UX_Nov29_Demo_Preview.png",
+    "PowerBI_UX_Nov29_Pack.py",
+    "PowerBI_UX_Nov29_QA_Evidence.txt",
+    "PowerBI_UX_Nov29_Recipe.md",
+    "PowerBI_UX_Nov29_Swarm.csv",
+    "PowerBI_UX_Nov29_Trajectory.csv"
+  ],
+  "PBI-UX-111": [
+    "PowerBI_Deneb_Nov29_Connected_Scatter.json",
+    "PowerBI_UX_Nov29_Compare_Demo.html",
+    "PowerBI_UX_Nov29_Demo_Preview.png",
+    "PowerBI_UX_Nov29_Pack.py",
+    "PowerBI_UX_Nov29_QA_Evidence.txt",
+    "PowerBI_UX_Nov29_Recipe.md",
+    "PowerBI_UX_Nov29_Swarm.csv",
+    "PowerBI_UX_Nov29_Trajectory.csv"
+  ],
+  "PBI-UX-112": [
+    "PowerBI_Deneb_Dec02_Quantile_Dots.json",
+    "PowerBI_UX_Dec02_Compare_Demo.html",
+    "PowerBI_UX_Dec02_Demo_Preview.png",
+    "PowerBI_UX_Dec02_Distribution.csv",
+    "PowerBI_UX_Dec02_Milestones.csv",
+    "PowerBI_UX_Dec02_Quantile_Dots.csv",
+    "PowerBI_UX_Dec02_Recipe.md"
+  ],
+  "PBI-UX-113": [
+    "PowerBI_Deneb_Dec02_Serpentine.json",
+    "PowerBI_UX_Dec02_Compare_Demo.html",
+    "PowerBI_UX_Dec02_Demo_Preview.png",
+    "PowerBI_UX_Dec02_Distribution.csv",
+    "PowerBI_UX_Dec02_Milestones.csv",
+    "PowerBI_UX_Dec02_Quantile_Dots.csv",
+    "PowerBI_UX_Dec02_Recipe.md"
+  ],
+  "PBI-UX-114": [
+    "PowerBI_Deneb_Dec04_Binned_Risk.json",
+    "PowerBI_Deneb_Dec04_Layered_Density.json",
+    "PowerBI_UX_Dec04_Compare_Demo.html",
+    "PowerBI_UX_Dec04_Demo_Preview.png",
+    "PowerBI_UX_Dec04_Density_Grid.csv",
+    "PowerBI_UX_Dec04_Events.csv",
+    "PowerBI_UX_Dec04_Generate.py",
+    "PowerBI_UX_Dec04_Recipe.md",
+    "PowerBI_UX_Dec04_Workflows.csv"
+  ],
+  "PBI-UX-115": [
+    "PowerBI_Deneb_Dec06_Cycle.json",
+    "PowerBI_UX_Dec06_Bookings.csv",
+    "PowerBI_UX_Dec06_Compare_Demo.html",
+    "PowerBI_UX_Dec06_Demo_Preview.png",
+    "PowerBI_UX_Dec06_Recipe.md"
+  ],
+  "PBI-UX-116": [
+    "PowerBI_Deneb_Dec06_Nested_Bars.json",
+    "PowerBI_UX_Dec06_Bookings.csv",
+    "PowerBI_UX_Dec06_Compare_Demo.html",
+    "PowerBI_UX_Dec06_Demo_Preview.png",
+    "PowerBI_UX_Dec06_Recipe.md"
+  ],
+  "PBI-UX-117": [
+    "PowerBI_UX_Dec09_Compare_Demo.html",
+    "PowerBI_UX_Dec09_DAX.md",
+    "PowerBI_UX_Dec09_Demo_Preview.png",
+    "PowerBI_UX_Dec09_Recipe.md",
+    "PowerBI_UX_Dec09_Tasks.csv"
+  ],
+  "PBI-UX-118": [
+    "PowerBI_Deneb_Dec11_Adjacency.json",
+    "PowerBI_UX_Dec11_Calendar.csv",
+    "PowerBI_UX_Dec11_Compare_Demo.html",
+    "PowerBI_UX_Dec11_Demo_Preview.png",
+    "PowerBI_UX_Dec11_Dependency_Cells.csv",
+    "PowerBI_UX_Dec11_Recipe.md",
+    "PowerBI_UX_Dec11_Test_Results.txt"
+  ],
+  "PBI-UX-004": [
+    "PowerBI_UX_Dec11_Calendar.csv",
+    "PowerBI_UX_Dec11_Compare_Demo.html",
+    "PowerBI_UX_Dec11_Recipe.md"
+  ],
+  "PBI-UX-119": [
+    "PowerBI_Deneb_Dec13_ECDF.json",
+    "PowerBI_UX_Dec13_CDF.csv",
+    "PowerBI_UX_Dec13_Compare_Demo.html",
+    "PowerBI_UX_Dec13_Demo_Preview.png",
+    "PowerBI_UX_Dec13_Recipe.md",
+    "PowerBI_UX_Dec13_Runs.csv",
+    "PowerBI_UX_Dec13_Test_Results.txt"
+  ],
+  "PBI-UX-011": [
+    "PowerBI_Theme_Dec13_Style_Presets.json",
+    "PowerBI_UX_Dec13_Recipe.md",
+    "PowerBI_UX_Nov18_Style_Presets_Example.json"
+  ],
+  "PBI-UX-061": [
+    "PowerBI_Theme_Dec13_Style_Presets.json",
+    "PowerBI_UX_Dec13_Recipe.md",
+    "PowerBI_UX_Nov18_Style_Presets_Example.json"
+  ],
+  "PBI-UX-053": [
+    "PowerBI_UX_Dec13_Recipe.md"
+  ]
+}

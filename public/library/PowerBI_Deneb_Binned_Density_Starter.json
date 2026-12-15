@@ -1,0 +1,110 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Independent Power BI Deneb chart for preaggregated synthetic 2D claim count bins. Put fields into Deneb Values; do not plot individual claims in this visual.",
+  "data": {
+    "name": "dataset"
+  },
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  },
+  "width": "container",
+  "height": 270,
+  "layer": [
+    {
+      "mark": {
+        "type": "rect",
+        "stroke": "#ffffff",
+        "strokeWidth": 0.35
+      },
+      "encoding": {
+        "x": {
+          "field": "DaysFrom",
+          "type": "quantitative",
+          "title": "Days to payment (10-day bins)",
+          "scale": {
+            "domain": [
+              0,
+              180
+            ]
+          }
+        },
+        "x2": {
+          "field": "DaysTo"
+        },
+        "y": {
+          "field": "AmountFrom",
+          "type": "quantitative",
+          "title": "Charge amount ($2K bins)",
+          "scale": {
+            "domain": [
+              0,
+              60000
+            ]
+          }
+        },
+        "y2": {
+          "field": "AmountTo"
+        },
+        "color": {
+          "field": "ClaimCount",
+          "type": "quantitative",
+          "scale": {
+            "type": "sqrt",
+            "range": [
+              "#e7f2f8",
+              "#9cc8d8",
+              "#3b819b",
+              "#123a62"
+            ]
+          },
+          "title": "Claim count"
+        },
+        "tooltip": [
+          {
+            "field": "DaysFrom",
+            "type": "quantitative",
+            "title": "Lag, from days"
+          },
+          {
+            "field": "DaysTo",
+            "type": "quantitative",
+            "title": "Lag, to days"
+          },
+          {
+            "field": "AmountFrom",
+            "type": "quantitative",
+            "title": "Charge from ($)",
+            "format": ",.0f"
+          },
+          {
+            "field": "AmountTo",
+            "type": "quantitative",
+            "title": "Charge to ($)",
+            "format": ",.0f"
+          },
+          {
+            "field": "ClaimCount",
+            "type": "quantitative",
+            "title": "Claims",
+            "format": ",.0f"
+          }
+        ]
+      }
+    }
+  ],
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelFont": "Segoe UI",
+      "titleFont": "Segoe UI",
+      "gridColor": "#e7edf4"
+    },
+    "legend": {
+      "labelFont": "Segoe UI",
+      "titleFont": "Segoe UI"
+    }
+  }
+}

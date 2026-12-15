@@ -1,0 +1,55 @@
+{
+  "name": "Linksoft - Native comparison presets (starter)",
+  "dataColors": [
+    "#176D83",
+    "#B15C35",
+    "#758999",
+    "#547B68"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#213749",
+  "tableAccent": "#176D83",
+  "visualStyles": {
+    "columnChart": {
+      "*": {
+        "stylePreset": [
+          {
+            "name": "Executive compact v1"
+          }
+        ]
+      },
+      "Executive compact v1": {
+        "legend": [
+          {
+            "position": "BottomCenter"
+          }
+        ],
+        "valueAxis": [
+          {
+            "gridlineColor": {
+              "solid": {
+                "color": "#E4EBF0"
+              }
+            }
+          }
+        ]
+      },
+      "Analyst detail v1": {
+        "legend": [
+          {
+            "position": "Right"
+          }
+        ],
+        "valueAxis": [
+          {
+            "gridlineColor": {
+              "solid": {
+                "color": "#BACBD6"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

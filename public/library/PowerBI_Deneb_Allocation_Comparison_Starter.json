@@ -1,0 +1,93 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Independent read-only baseline-vs-proposed capacity allocation comparator. Not an editor: use native what-if/slicer or external app for modification.",
+  "data": {
+    "name": "dataset"
+  },
+  "width": 450,
+  "height": 210,
+  "mark": {
+    "type": "bar",
+    "cornerRadiusEnd": 4
+  },
+  "encoding": {
+    "y": {
+      "field": "QueueLabel",
+      "type": "nominal",
+      "sort": [
+        "Eligibility",
+        "Authorization",
+        "Coding",
+        "Timely filing"
+      ],
+      "title": null,
+      "axis": {
+        "labelLimit": 130
+      }
+    },
+    "x": {
+      "field": "CapacityUnits",
+      "type": "quantitative",
+      "title": "Assigned capacity units",
+      "scale": {
+        "domain": [
+          0,
+          5
+        ]
+      }
+    },
+    "color": {
+      "field": "Scenario",
+      "type": "nominal",
+      "scale": {
+        "domain": [
+          "baseline",
+          "proposed"
+        ],
+        "range": [
+          "#9aafbf",
+          "#167f9d"
+        ]
+      }
+    },
+    "yOffset": {
+      "field": "Scenario",
+      "sort": [
+        "baseline",
+        "proposed"
+      ]
+    },
+    "tooltip": [
+      {
+        "field": "QueueLabel",
+        "type": "nominal"
+      },
+      {
+        "field": "Scenario",
+        "type": "nominal"
+      },
+      {
+        "field": "CapacityUnits",
+        "type": "quantitative"
+      },
+      {
+        "field": "ProjectedClearedClaims",
+        "type": "quantitative",
+        "format": ".1f"
+      }
+    ]
+  },
+  "usermeta": {
+    "category": "independent-starter",
+    "version": "2026-11-15",
+    "source_inspiration": "https://github.com/Giammaria/Vega-Visuals",
+    "dataRoles": [
+      "QueueLabel",
+      "Scenario",
+      "CapacityUnits",
+      "ProjectedClearedClaims"
+    ],
+    "powerbi_tested": false,
+    "license_note": "Independent spec; original inspiration MIT"
+  }
+}

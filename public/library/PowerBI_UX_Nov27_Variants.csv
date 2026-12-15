@@ -1,0 +1,16 @@
+Variant,Position,Activity,MedianGapHours,Cases,MedianCycleHours,CoveragePct,Repeat
+Straight through,1,Receive,,60,4.25,60,0
+Straight through,2,Validate,1.0,60,4.25,60,0
+Straight through,3,Post,2.0,60,4.25,60,0
+Straight through,4,Close,1.0,60,4.25,60,0
+Rework loop,1,Receive,,25,16.5,25,0
+Rework loop,2,Validate,1,25,16.5,25,0
+Rework loop,3,Correct,7,25,16.5,25,0
+Rework loop,4,Validate,4,25,16.5,25,1
+Rework loop,5,Post,3,25,16.5,25,0
+Rework loop,6,Close,1,25,16.5,25,0
+Manual review,1,Receive,,15,9.5,15,0
+Manual review,2,Validate,1,15,9.5,15,0
+Manual review,3,Review,5,15,9.5,15,0
+Manual review,4,Post,3,15,9.5,15,0
+Manual review,5,Close,1,15,9.5,15,0

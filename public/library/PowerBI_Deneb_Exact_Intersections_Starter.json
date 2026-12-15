@@ -1,0 +1,162 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Independent UpSet-like exact combination view. Dataset has one row per ComboKey x Reason. Bar aggregates max(ComboCount), not sum, to avoid duplicate counting.",
+  "data": {
+    "name": "dataset"
+  },
+  "spacing": 3,
+  "vconcat": [
+    {
+      "height": 142,
+      "mark": {
+        "type": "bar",
+        "cornerRadiusTopLeft": 3,
+        "cornerRadiusTopRight": 3,
+        "color": "#256c86",
+        "tooltip": true
+      },
+      "encoding": {
+        "x": {
+          "field": "ComboKey",
+          "type": "ordinal",
+          "sort": "ascending",
+          "axis": {
+            "labels": false,
+            "ticks": false,
+            "title": null
+          }
+        },
+        "y": {
+          "aggregate": "max",
+          "field": "ComboCount",
+          "type": "quantitative",
+          "title": "Claims (exact set)"
+        },
+        "tooltip": [
+          {
+            "field": "ComboLabel",
+            "type": "nominal",
+            "title": "Exact reasons"
+          },
+          {
+            "aggregate": "max",
+            "field": "ComboCount",
+            "type": "quantitative",
+            "title": "Claims"
+          }
+        ]
+      }
+    },
+    {
+      "height": 155,
+      "layer": [
+        {
+          "transform": [
+            {
+              "filter": "datum.Primary == 1"
+            }
+          ],
+          "mark": {
+            "type": "rule",
+            "color": "#a6c1cb",
+            "strokeWidth": 2
+          },
+          "encoding": {
+            "x": {
+              "field": "ComboKey",
+              "type": "ordinal",
+              "sort": "ascending",
+              "axis": {
+                "labels": true,
+                "title": "Intersection rank"
+              }
+            },
+            "y": {
+              "field": "FirstMember",
+              "type": "nominal",
+              "sort": [
+                "Eligibility",
+                "Authorization",
+                "Coding",
+                "Timely filing",
+                "Duplicate"
+              ],
+              "title": "Reason"
+            },
+            "y2": {
+              "field": "LastMember"
+            }
+          }
+        },
+        {
+          "mark": {
+            "type": "circle",
+            "size": 72
+          },
+          "encoding": {
+            "x": {
+              "field": "ComboKey",
+              "type": "ordinal",
+              "sort": "ascending"
+            },
+            "y": {
+              "field": "Reason",
+              "type": "nominal",
+              "sort": [
+                "Eligibility",
+                "Authorization",
+                "Coding",
+                "Timely filing",
+                "Duplicate"
+              ]
+            },
+            "color": {
+              "condition": {
+                "test": "datum.Member === 1",
+                "value": "#1c7489"
+              },
+              "value": "#d8e3e9"
+            },
+            "tooltip": [
+              {
+                "field": "ComboLabel",
+                "type": "nominal",
+                "title": "Exact reasons"
+              },
+              {
+                "field": "Reason",
+                "type": "nominal"
+              },
+              {
+                "field": "Member",
+                "type": "quantitative",
+                "title": "In intersection"
+              },
+              {
+                "field": "ComboCount",
+                "type": "quantitative",
+                "title": "Claim count"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "resolve": {
+    "scale": {
+      "x": "shared"
+    }
+  },
+  "config": {
+    "background": "transparent",
+    "view": {
+      "stroke": null
+    },
+    "font": "Segoe UI",
+    "axis": {
+      "labelColor": "#405a6b",
+      "titleColor": "#405a6b"
+    }
+  }
+}

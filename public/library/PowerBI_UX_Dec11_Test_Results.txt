@@ -1,0 +1,3 @@
+PASS data grain, direct-edge direction and totals, calendar state/coverage, catalog IDs/counts, JSON parse and dataset binding.
+PASS Chromium matrix ordering, focus, calendar toggle, desktop screenshot, mobile page width, catalog search and no page errors.
+NOT RUN: Deneb Vega-Lite render, native DAX, Power BI Desktop/Service/Embedded, RLS, performance, exports. No cloud deployment.

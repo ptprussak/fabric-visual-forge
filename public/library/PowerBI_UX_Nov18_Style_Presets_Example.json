@@ -1,0 +1,61 @@
+{
+  "name": "UX Toolbox | Native KPI and Charts | Experimental 2026-11",
+  "dataColors": [
+    "#147C92",
+    "#7BABC1",
+    "#C18445",
+    "#5A709D",
+    "#B2767E",
+    "#5F9E81"
+  ],
+  "good": "#167A58",
+  "neutral": "#B77A16",
+  "bad": "#B54C59",
+  "firstLevelElements": "#21364C",
+  "secondLevelElements": "#617488",
+  "thirdLevelElements": "#E5ECF2",
+  "background": "#FFFFFF",
+  "visualStyles": {
+    "columnChart": {
+      "*": {
+        "stylePreset": [
+          {
+            "name": "Executive Compact"
+          }
+        ]
+      },
+      "Executive Compact": {
+        "legend": [
+          {
+            "position": "BottomCenter"
+          }
+        ],
+        "valueAxis": [
+          {
+            "gridlineColor": {
+              "solid": {
+                "color": "#D5E1EA"
+              }
+            }
+          }
+        ]
+      },
+      "Analyst Detail": {
+        "legend": [
+          {
+            "position": "Right"
+          }
+        ],
+        "valueAxis": [
+          {
+            "gridlineColor": {
+              "solid": {
+                "color": "#D4DCE7"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

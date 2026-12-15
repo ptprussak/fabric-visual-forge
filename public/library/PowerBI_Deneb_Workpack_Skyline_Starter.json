@@ -1,0 +1,180 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Independent Deneb Vega-Lite starter: one workpack rectangle per week, color by workstream and opacity by status. Fictional Fabric migration data.",
+  "usermeta": {
+    "source_note": "Independent educational specification inspired by Workout Wednesday 2025 Week 18; no original source copied.",
+    "deneb": {
+      "version": "1.0.0",
+      "metaVersion": 1,
+      "provider": "vegaLite",
+      "providerVersion": "5.x"
+    }
+  },
+  "data": {
+    "name": "dataset"
+  },
+  "width": "container",
+  "height": 300,
+  "transform": [
+    {
+      "window": [
+        {
+          "op": "row_number",
+          "as": "RowInWeek"
+        }
+      ],
+      "groupby": [
+        "WeekStart"
+      ],
+      "sort": [
+        {
+          "field": "Workstream",
+          "order": "ascending"
+        },
+        {
+          "field": "WorkpackID",
+          "order": "ascending"
+        }
+      ]
+    },
+    {
+      "calculate": "datum.RowInWeek - 1",
+      "as": "LowerLane"
+    },
+    {
+      "calculate": "datum.RowInWeek - 0.5",
+      "as": "CenterLane"
+    },
+    {
+      "calculate": "datum.Status === 'Complete' ? 0.42 : 1",
+      "as": "TileOpacity"
+    }
+  ],
+  "layer": [
+    {
+      "mark": {
+        "type": "rect",
+        "cornerRadius": 2,
+        "stroke": "#ffffff",
+        "strokeWidth": 1
+      },
+      "encoding": {
+        "x": {
+          "field": "WeekStart",
+          "type": "ordinal",
+          "sort": "ascending",
+          "axis": {
+            "title": "Week starting",
+            "labelAngle": -35
+          }
+        },
+        "y": {
+          "field": "LowerLane",
+          "type": "quantitative",
+          "axis": {
+            "title": "Workpacks scheduled",
+            "tickMinStep": 1
+          }
+        },
+        "y2": {
+          "field": "RowInWeek"
+        },
+        "color": {
+          "field": "Workstream",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "Ingestion",
+              "Model",
+              "QA",
+              "Deployment"
+            ],
+            "range": [
+              "#2b79a2",
+              "#bd8655",
+              "#4d9784",
+              "#8e77a7"
+            ]
+          },
+          "legend": {
+            "orient": "top"
+          }
+        },
+        "opacity": {
+          "field": "TileOpacity",
+          "type": "quantitative",
+          "scale": null,
+          "legend": null
+        },
+        "tooltip": [
+          {
+            "field": "WorkpackID",
+            "title": "Workpack"
+          },
+          {
+            "field": "Title",
+            "title": "Task"
+          },
+          {
+            "field": "WeekStart",
+            "title": "Week"
+          },
+          {
+            "field": "Workstream",
+            "title": "Workstream"
+          },
+          {
+            "field": "Owner",
+            "title": "Owner"
+          },
+          {
+            "field": "Status",
+            "title": "Status"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "fontSize": 9,
+        "fontWeight": "bold",
+        "color": "white",
+        "baseline": "middle",
+        "limit": 76
+      },
+      "encoding": {
+        "x": {
+          "field": "WeekStart",
+          "type": "ordinal",
+          "sort": "ascending"
+        },
+        "y": {
+          "field": "CenterLane",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "WorkpackID",
+          "type": "nominal"
+        }
+      }
+    }
+  ],
+  "resolve": {
+    "scale": {
+      "y": "shared",
+      "x": "shared"
+    }
+  },
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelFont": "Segoe UI",
+      "titleFont": "Segoe UI",
+      "grid": false
+    },
+    "font": "Segoe UI"
+  }
+}

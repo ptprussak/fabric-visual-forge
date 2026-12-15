@@ -1,0 +1,13 @@
+Project,Seq,Milestone,DateLabel,Status,X,Y,Label,Day
+BC cutover,1,Inventory,Nov 01,Done,0,0,01 · Inventory,0
+BC cutover,2,Map entities,Nov 03,Done,1,0,02 · Map entities,2
+BC cutover,3,Profile data,Nov 07,Done,2,0,03 · Profile data,6
+BC cutover,4,Agree mapping,Nov 13,Done,3,0,04 · Agree mapping,12
+BC cutover,5,Build loads,Nov 21,Done,3,1,05 · Build loads,20
+BC cutover,6,Reconcile,Nov 22,Done,2,1,06 · Reconcile,21
+BC cutover,7,Test roles,Nov 27,Done,1,1,07 · Test roles,26
+BC cutover,8,Dry run,Dec 08,Active,0,1,08 · Dry run,37
+BC cutover,9,Freeze,Dec 09,Planned,0,2,09 · Freeze,38
+BC cutover,10,Migrate,Dec 10,Planned,1,2,10 · Migrate,39
+BC cutover,11,Verify,Dec 11,Planned,2,2,11 · Verify,40
+BC cutover,12,Sign off,Dec 16,Planned,3,2,12 · Sign off,45

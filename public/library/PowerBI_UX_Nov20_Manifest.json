@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-20",
+  "base_package": "PowerBI_UX_Toolbox_2026-11-18.zip",
+  "counts": {
+    "patterns": 102,
+    "technique_atoms": 111,
+    "creators": 54
+  },
+  "files_added": [
+    "PowerBI_Deneb_Dual_Context_Bars_Starter.json",
+    "PowerBI_UX_Nov20_Dual_Context_RCM_Synthetic.csv",
+    "PowerBI_UX_Nov20_Native_Dual_Label_Recipe.md",
+    "PowerBI_UX_Nov20_Research_and_Reproduction.md",
+    "PowerBI_UX_Nov20_Visual_Compare_Demo.html"
+  ],
+  "validation_status": "Local static checks; no Power BI Desktop/Service import"
+}

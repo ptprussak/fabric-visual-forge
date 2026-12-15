@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-18",
+  "baseline": "2026-11-15",
+  "patterns": 100,
+  "technique_atoms": 106,
+  "creator_count": 54,
+  "new_patterns": [
+    "PBI-UX-100"
+  ],
+  "enriched_patterns": [
+    "PBI-UX-002"
+  ],
+  "new_tips": [
+    "PBI-TIP-102",
+    "PBI-TIP-103",
+    "PBI-TIP-104",
+    "PBI-TIP-105",
+    "PBI-TIP-106"
+  ],
+  "validation": "Local structural checks only; Power BI Desktop/Service untested",
+  "reproduction_files": [
+    "PowerBI_UX_Nov18_Style_Presets_Example.json",
+    "PowerBI_UX_Nov18_Weekly_Payer_Synthetic.csv",
+    "PowerBI_UX_Nov18_Research_and_Reproduction.md",
+    "PowerBI_UX_Nov18_Visual_Compare_Demo.html"
+  ]
+}

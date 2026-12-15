@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.png binary
+# Snapshot bytes must match the SHA-256 manifest on every platform.
+public/library/** -text

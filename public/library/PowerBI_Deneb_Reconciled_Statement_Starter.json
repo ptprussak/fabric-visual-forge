@@ -1,0 +1,142 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Independent compact 7-row RCM financial statement. Filter Cohort to a single value in Power BI. Negative amounts mean deductions from AR; status is synthetic and not a financial audit.",
+  "data": {
+    "name": "dataset"
+  },
+  "width": "container",
+  "height": 265,
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "opacity": 0.2,
+        "color": "#95b5c4",
+        "size": 23
+      },
+      "encoding": {
+        "x": {
+          "field": "BarShare",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              1
+            ]
+          },
+          "axis": {
+            "format": ".0%",
+            "title": "Magnitude relative to cohort max"
+          }
+        },
+        "y": {
+          "field": "Label",
+          "type": "ordinal",
+          "sort": {
+            "field": "RowOrder",
+            "op": "min",
+            "order": "ascending"
+          },
+          "title": null
+        },
+        "tooltip": [
+          {
+            "field": "Cohort"
+          },
+          {
+            "field": "Label"
+          },
+          {
+            "field": "Value",
+            "type": "quantitative",
+            "format": ",.0f"
+          },
+          {
+            "field": "Target",
+            "type": "quantitative",
+            "format": ",.0f"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "size": 75
+      },
+      "encoding": {
+        "x": {
+          "field": "BarShare",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "Label",
+          "type": "ordinal",
+          "sort": {
+            "field": "RowOrder",
+            "op": "min",
+            "order": "ascending"
+          }
+        },
+        "color": {
+          "field": "Status",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "On plan",
+              "Review"
+            ],
+            "range": [
+              "#27877a",
+              "#bb6e4e"
+            ]
+          },
+          "legend": {
+            "title": "Status"
+          }
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 8,
+        "fontSize": 11,
+        "fontWeight": 600,
+        "color": "#304d60"
+      },
+      "encoding": {
+        "x": {
+          "field": "BarShare",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "Label",
+          "type": "ordinal",
+          "sort": {
+            "field": "RowOrder",
+            "op": "min",
+            "order": "ascending"
+          }
+        },
+        "text": {
+          "field": "Value",
+          "type": "quantitative",
+          "format": "+,.0f"
+        }
+      }
+    }
+  ],
+  "config": {
+    "background": "transparent",
+    "view": {
+      "stroke": null
+    },
+    "font": "Segoe UI",
+    "axis": {
+      "labelColor": "#3f5a6c"
+    }
+  }
+}

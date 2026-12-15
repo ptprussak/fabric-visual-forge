@@ -1,0 +1,13 @@
+Payer,Cohort,Claims,Denials,DenialRate,DaysInAR,ThresholdDenial,ThresholdAR
+Meridian,Commercial,18500,1462,0.079027,31,0.1,40
+Ridgeway,Commercial,13200,1637,0.124015,52,0.1,40
+Capstone,Commercial,9100,956,0.105055,33,0.1,40
+HarborCare,Commercial,20600,1401,0.06801,29,0.1,40
+Northstar,Commercial,7200,1116,0.155,58,0.1,40
+Juniper,Commercial,11600,1056,0.091034,46,0.1,40
+Cedar Health,Government,23300,2004,0.086009,38,0.1,40
+Monarch Gov,Government,28000,3808,0.136,55,0.1,40
+Beacon Gov,Government,16400,1820,0.110976,63,0.1,40
+Delta Gov,Government,12300,898,0.073008,44,0.1,40
+Orchard Gov,Government,14700,2337,0.15898,48,0.1,40
+Metro Public,Government,19500,1892,0.097026,35,0.1,40

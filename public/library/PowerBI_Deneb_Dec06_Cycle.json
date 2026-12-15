@@ -1,0 +1,108 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "name": "dataset"
+  },
+  "facet": {
+    "field": "Month",
+    "type": "nominal",
+    "sort": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "header": {
+      "title": null
+    }
+  },
+  "columns": 4,
+  "spec": {
+    "width": 120,
+    "height": 94,
+    "layer": [
+      {
+        "mark": {
+          "type": "rule",
+          "strokeDash": [
+            4,
+            3
+          ],
+          "color": "#a1744a"
+        },
+        "encoding": {
+          "y": {
+            "aggregate": "mean",
+            "field": "Actual",
+            "type": "quantitative",
+            "scale": {
+              "zero": true
+            },
+            "title": "Bookings"
+          }
+        }
+      },
+      {
+        "mark": {
+          "type": "line",
+          "point": true,
+          "color": "#176d83"
+        },
+        "encoding": {
+          "x": {
+            "field": "Year",
+            "type": "ordinal",
+            "title": null,
+            "axis": {
+              "labelAngle": 0
+            }
+          },
+          "y": {
+            "field": "Actual",
+            "type": "quantitative",
+            "title": "Bookings",
+            "scale": {
+              "zero": true
+            }
+          },
+          "tooltip": [
+            {
+              "field": "Year",
+              "type": "ordinal"
+            },
+            {
+              "field": "Month",
+              "type": "nominal"
+            },
+            {
+              "field": "Actual",
+              "type": "quantitative"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "resolve": {
+    "scale": {
+      "y": "shared",
+      "x": "shared"
+    }
+  },
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelFontSize": 10
+    }
+  }
+}

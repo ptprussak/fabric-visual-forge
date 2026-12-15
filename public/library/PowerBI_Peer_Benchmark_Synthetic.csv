@@ -1,0 +1,11 @@
+Payer,Claims,Denied Claims,Denial Rate,Delta pp,Reference Payer,Low Volume
+Payer A,4380,219,0.05,-1.4,Payer E,No
+Payer B,7950,679,0.08541,2.14,Payer E,No
+Payer C,3820,145,0.03796,-2.6,Payer E,No
+Payer D,5750,690,0.12,5.6,Payer E,No
+Payer E,5000,320,0.064,0.0,Payer E,No
+Payer F,6600,376,0.05697,-0.7,Payer E,No
+Payer G,3250,260,0.08,1.6,Payer E,No
+Payer H,2850,120,0.04211,-2.19,Payer E,No
+Payer I,390,45,0.11538,5.14,Payer E,Yes
+Payer J,7150,615,0.08601,2.2,Payer E,No

@@ -1,0 +1,173 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Independent mirrored cohort stage profile; negative values are positioning ONLY; labels/tooltip use original positive percentage.",
+  "data": {
+    "name": "dataset"
+  },
+  "width": "container",
+  "height": 280,
+  "background": "white",
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "color": "#2d809b",
+        "height": 23,
+        "cornerRadiusEnd": 3
+      },
+      "encoding": {
+        "x": {
+          "field": "LeftPlot",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              -110,
+              110
+            ]
+          },
+          "axis": {
+            "title": "% of original inquiries (left and right; absolute magnitudes)",
+            "labelExpr": "abs(datum.value) + \"%\""
+          }
+        },
+        "x2": {
+          "datum": 0
+        },
+        "y": {
+          "field": "Stage",
+          "type": "ordinal",
+          "sort": [
+            "Inquiry",
+            "Qualified",
+            "Quote sent",
+            "Booked",
+            "Departed"
+          ],
+          "axis": {
+            "title": null
+          }
+        },
+        "tooltip": [
+          {
+            "field": "Stage",
+            "type": "nominal"
+          },
+          {
+            "field": "NA_PctOfStart",
+            "type": "quantitative",
+            "title": "North America %",
+            "format": ".1f"
+          },
+          {
+            "field": "ANZ_PctOfStart",
+            "type": "quantitative",
+            "title": "AU/NZ %",
+            "format": ".1f"
+          },
+          {
+            "field": "NA_Count",
+            "type": "quantitative",
+            "format": ","
+          },
+          {
+            "field": "ANZ_Count",
+            "type": "quantitative",
+            "format": ","
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "bar",
+        "color": "#e4a264",
+        "height": 23,
+        "cornerRadiusEnd": 3
+      },
+      "encoding": {
+        "x": {
+          "field": "RightPlot",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              -110,
+              110
+            ]
+          },
+          "axis": {
+            "title": "% of original inquiries (left and right; absolute magnitudes)",
+            "labelExpr": "abs(datum.value) + \"%\""
+          }
+        },
+        "x2": {
+          "datum": 0
+        },
+        "y": {
+          "field": "Stage",
+          "type": "ordinal",
+          "sort": [
+            "Inquiry",
+            "Qualified",
+            "Quote sent",
+            "Booked",
+            "Departed"
+          ],
+          "axis": {
+            "title": null
+          }
+        },
+        "tooltip": [
+          {
+            "field": "Stage",
+            "type": "nominal"
+          },
+          {
+            "field": "NA_PctOfStart",
+            "type": "quantitative",
+            "title": "North America %",
+            "format": ".1f"
+          },
+          {
+            "field": "ANZ_PctOfStart",
+            "type": "quantitative",
+            "title": "AU/NZ %",
+            "format": ".1f"
+          },
+          {
+            "field": "NA_Count",
+            "type": "quantitative",
+            "format": ","
+          },
+          {
+            "field": "ANZ_Count",
+            "type": "quantitative",
+            "format": ","
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "rule",
+        "stroke": "#365061",
+        "strokeWidth": 2
+      },
+      "encoding": {
+        "x": {
+          "datum": 0,
+          "type": "quantitative"
+        }
+      }
+    }
+  ],
+  "config": {
+    "axis": {
+      "labelColor": "#495c6b",
+      "titleColor": "#2b4659",
+      "gridColor": "#e5edf3"
+    },
+    "view": {
+      "stroke": null
+    }
+  }
+}

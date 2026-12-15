@@ -1,0 +1,192 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Original Vega-Lite forecast fan starter. Filter Scenario to one value using a Power BI slicer. Future P05-P95 and P25-P75 are SYNTHETIC predictive percentiles, not estimated confidence intervals.",
+  "data": {
+    "name": "dataset"
+  },
+  "width": "container",
+  "height": 310,
+  "layer": [
+    {
+      "transform": [
+        {
+          "filter": "isValid(datum.P05) && isValid(datum.P95)"
+        }
+      ],
+      "mark": {
+        "type": "area",
+        "interpolate": "monotone",
+        "color": "#87b9c2",
+        "opacity": 0.3
+      },
+      "encoding": {
+        "x": {
+          "field": "Month",
+          "type": "temporal",
+          "title": "Month"
+        },
+        "y": {
+          "field": "P95",
+          "type": "quantitative",
+          "title": "Monthly collections ($)"
+        },
+        "y2": {
+          "field": "P05"
+        },
+        "tooltip": [
+          {
+            "field": "Scenario"
+          },
+          {
+            "field": "Month",
+            "type": "temporal"
+          },
+          {
+            "field": "P05",
+            "type": "quantitative",
+            "format": ",.0f"
+          },
+          {
+            "field": "P95",
+            "type": "quantitative",
+            "format": ",.0f"
+          }
+        ]
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "isValid(datum.P25) && isValid(datum.P75)"
+        }
+      ],
+      "mark": {
+        "type": "area",
+        "interpolate": "monotone",
+        "color": "#2e8292",
+        "opacity": 0.32
+      },
+      "encoding": {
+        "x": {
+          "field": "Month",
+          "type": "temporal"
+        },
+        "y": {
+          "field": "P75",
+          "type": "quantitative"
+        },
+        "y2": {
+          "field": "P25"
+        },
+        "tooltip": [
+          {
+            "field": "Scenario"
+          },
+          {
+            "field": "Month",
+            "type": "temporal"
+          },
+          {
+            "field": "P25",
+            "type": "quantitative",
+            "format": ",.0f"
+          },
+          {
+            "field": "P75",
+            "type": "quantitative",
+            "format": ",.0f"
+          }
+        ]
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "isValid(datum.Median)"
+        }
+      ],
+      "mark": {
+        "type": "line",
+        "color": "#145d78",
+        "strokeWidth": 3,
+        "strokeDash": [
+          6,
+          3
+        ],
+        "point": true
+      },
+      "encoding": {
+        "x": {
+          "field": "Month",
+          "type": "temporal"
+        },
+        "y": {
+          "field": "Median",
+          "type": "quantitative"
+        },
+        "tooltip": [
+          {
+            "field": "Month",
+            "type": "temporal"
+          },
+          {
+            "field": "Median",
+            "type": "quantitative",
+            "format": ",.0f"
+          }
+        ]
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "isValid(datum.Actual)"
+        }
+      ],
+      "mark": {
+        "type": "line",
+        "color": "#263b51",
+        "strokeWidth": 3,
+        "point": true
+      },
+      "encoding": {
+        "x": {
+          "field": "Month",
+          "type": "temporal"
+        },
+        "y": {
+          "field": "Actual",
+          "type": "quantitative"
+        },
+        "tooltip": [
+          {
+            "field": "Month",
+            "type": "temporal"
+          },
+          {
+            "field": "Actual",
+            "type": "quantitative",
+            "format": ",.0f"
+          }
+        ]
+      }
+    }
+  ],
+  "resolve": {
+    "scale": {
+      "y": "shared"
+    }
+  },
+  "config": {
+    "background": "transparent",
+    "view": {
+      "stroke": null
+    },
+    "font": "Segoe UI",
+    "axis": {
+      "labelColor": "#435a6f",
+      "titleColor": "#435a6f",
+      "gridColor": "#d9e5eb"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+SourceGroup,TargetGroup,BookingCount
+North America,Discovery,420
+North America,Escorted,210
+North America,Adventure,155
+North America,Premium,108
+United Kingdom,Discovery,280
+United Kingdom,Escorted,310
+United Kingdom,Adventure,80
+United Kingdom,Premium,145
+Australia/NZ,Discovery,145
+Australia/NZ,Escorted,175
+Australia/NZ,Adventure,245
+Australia/NZ,Premium,62
+Latin America,Discovery,95
+Latin America,Escorted,115
+Latin America,Adventure,165
+Latin America,Premium,55

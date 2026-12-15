@@ -1,0 +1,1 @@
+PASS: 40 unique runs; 42 unique threshold rows; all exact counts and monotonicity; means and nearest-rank P90; 119 unique pattern IDs, 153 unique atom IDs, 69 creator entries; JSON parse; Chromium chart mode, threshold 0/4/8/20, 375px layout and catalog search. Power BI/Deneb/theme runtime not tested.

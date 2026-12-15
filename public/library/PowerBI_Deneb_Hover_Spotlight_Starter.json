@@ -1,0 +1,160 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Independent Deneb Vega-Lite hover-focus scatter prototype for fictional RCM payer metrics.",
+  "data": {
+    "name": "dataset"
+  },
+  "width": "container",
+  "height": "container",
+  "padding": {
+    "top": 15,
+    "right": 35,
+    "bottom": 10,
+    "left": 10
+  },
+  "params": [
+    {
+      "name": "hoverPayer",
+      "select": {
+        "type": "point",
+        "fields": [
+          "Payer"
+        ],
+        "on": "mouseover",
+        "clear": "mouseout"
+      }
+    }
+  ],
+  "layer": [
+    {
+      "mark": {
+        "type": "circle",
+        "filled": true,
+        "stroke": "white",
+        "strokeWidth": 1.3
+      },
+      "encoding": {
+        "x": {
+          "field": "AvgDaysAR",
+          "type": "quantitative",
+          "title": "Average days in AR",
+          "scale": {
+            "zero": false
+          }
+        },
+        "y": {
+          "field": "DenialRatePct",
+          "type": "quantitative",
+          "title": "Denial rate (%)",
+          "scale": {
+            "zero": false
+          }
+        },
+        "size": {
+          "field": "ClaimVolume",
+          "type": "quantitative",
+          "title": "Claim volume",
+          "scale": {
+            "range": [
+              80,
+              900
+            ]
+          }
+        },
+        "color": {
+          "condition": {
+            "param": "hoverPayer",
+            "value": "#d87352"
+          },
+          "value": "#287f9b"
+        },
+        "opacity": {
+          "condition": {
+            "param": "hoverPayer",
+            "value": 1
+          },
+          "value": 0.21
+        },
+        "tooltip": [
+          {
+            "field": "Payer",
+            "type": "nominal",
+            "title": "Payer"
+          },
+          {
+            "field": "DenialRatePct",
+            "type": "quantitative",
+            "title": "Denial rate (%)",
+            "format": ".1f"
+          },
+          {
+            "field": "AvgDaysAR",
+            "type": "quantitative",
+            "title": "Average days in AR",
+            "format": ".1f"
+          },
+          {
+            "field": "ClaimVolume",
+            "type": "quantitative",
+            "title": "Claims",
+            "format": ",.0f"
+          },
+          {
+            "field": "DeniedClaims",
+            "type": "quantitative",
+            "title": "Denied claims",
+            "format": ",.0f"
+          }
+        ]
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": {
+            "param": "hoverPayer",
+            "empty": false
+          }
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "fontSize": 12,
+        "fontWeight": "bold",
+        "dy": -18,
+        "color": "#1d3b56"
+      },
+      "encoding": {
+        "x": {
+          "field": "AvgDaysAR",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "DenialRatePct",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "Payer",
+          "type": "nominal"
+        }
+      }
+    }
+  ],
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelFont": "Segoe UI",
+      "titleFont": "Segoe UI",
+      "labelColor": "#51677a",
+      "titleColor": "#304e64",
+      "gridColor": "#dbe5ed",
+      "tickColor": "#b6c9d7"
+    },
+    "legend": {
+      "labelFont": "Segoe UI",
+      "titleFont": "Segoe UI"
+    }
+  }
+}

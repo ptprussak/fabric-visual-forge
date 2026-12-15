@@ -1,0 +1,18 @@
+{
+  "name": "visualforge-rayfin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13.0" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs",
+    "dev:local": "npm run build && npm run preview",
+    "dev": "npm run dev:local",
+    "test": "node --test tests/registry.test.mjs"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "@microsoft/rayfin-cli": "2.1.0"
+  }
+}

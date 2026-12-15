@@ -1,0 +1,1081 @@
+ClaimID,Payer,SubmittedDate,AsOfDate,DurationDays,FirstPayerPayment,Outcome
+SYNP-1-0001,Horizon,2026-06-14,2026-11-06,9,1,First positive payment
+SYNP-1-0002,Horizon,2026-09-09,2026-11-06,11,1,First positive payment
+SYNP-1-0003,Horizon,2026-08-24,2026-11-06,14,1,First positive payment
+SYNP-1-0004,Horizon,2026-05-22,2026-11-06,4,1,First positive payment
+SYNP-1-0005,Horizon,2026-08-09,2026-11-06,41,1,First positive payment
+SYNP-1-0006,Horizon,2026-04-25,2026-11-06,195,0,Right-censored
+SYNP-1-0007,Horizon,2026-07-17,2026-11-06,8,1,First positive payment
+SYNP-1-0008,Horizon,2026-07-09,2026-11-06,27,1,First positive payment
+SYNP-1-0009,Horizon,2026-07-02,2026-11-06,12,1,First positive payment
+SYNP-1-0010,Horizon,2026-09-26,2026-11-06,14,1,First positive payment
+SYNP-1-0011,Horizon,2026-05-28,2026-11-06,12,1,First positive payment
+SYNP-1-0012,Horizon,2026-08-29,2026-11-06,5,1,First positive payment
+SYNP-1-0013,Horizon,2026-10-06,2026-11-06,10,1,First positive payment
+SYNP-1-0014,Horizon,2026-08-31,2026-11-06,15,1,First positive payment
+SYNP-1-0015,Horizon,2026-07-22,2026-11-06,17,1,First positive payment
+SYNP-1-0016,Horizon,2026-07-04,2026-11-06,56,1,First positive payment
+SYNP-1-0017,Horizon,2026-08-01,2026-11-06,11,1,First positive payment
+SYNP-1-0018,Horizon,2026-08-22,2026-11-06,17,1,First positive payment
+SYNP-1-0019,Horizon,2026-06-27,2026-11-06,11,1,First positive payment
+SYNP-1-0020,Horizon,2026-08-18,2026-11-06,22,1,First positive payment
+SYNP-1-0021,Horizon,2026-06-30,2026-11-06,13,1,First positive payment
+SYNP-1-0022,Horizon,2026-10-15,2026-11-06,3,1,First positive payment
+SYNP-1-0023,Horizon,2026-10-24,2026-11-06,13,0,Right-censored
+SYNP-1-0024,Horizon,2026-09-24,2026-11-06,5,1,First positive payment
+SYNP-1-0025,Horizon,2026-09-27,2026-11-06,9,1,First positive payment
+SYNP-1-0026,Horizon,2026-08-25,2026-11-06,24,1,First positive payment
+SYNP-1-0027,Horizon,2026-07-10,2026-11-06,7,1,First positive payment
+SYNP-1-0028,Horizon,2026-07-23,2026-11-06,8,1,First positive payment
+SYNP-1-0029,Horizon,2026-06-15,2026-11-06,15,1,First positive payment
+SYNP-1-0030,Horizon,2026-06-19,2026-11-06,9,1,First positive payment
+SYNP-1-0031,Horizon,2026-05-25,2026-11-06,22,1,First positive payment
+SYNP-1-0032,Horizon,2026-05-16,2026-11-06,2,1,First positive payment
+SYNP-1-0033,Horizon,2026-04-23,2026-11-06,18,1,First positive payment
+SYNP-1-0034,Horizon,2026-05-07,2026-11-06,183,0,Right-censored
+SYNP-1-0035,Horizon,2026-10-20,2026-11-06,16,1,First positive payment
+SYNP-1-0036,Horizon,2026-05-22,2026-11-06,168,0,Right-censored
+SYNP-1-0037,Horizon,2026-10-27,2026-11-06,7,1,First positive payment
+SYNP-1-0038,Horizon,2026-07-31,2026-11-06,13,1,First positive payment
+SYNP-1-0039,Horizon,2026-05-14,2026-11-06,8,1,First positive payment
+SYNP-1-0040,Horizon,2026-05-25,2026-11-06,1,1,First positive payment
+SYNP-1-0041,Horizon,2026-05-23,2026-11-06,5,1,First positive payment
+SYNP-1-0042,Horizon,2026-06-11,2026-11-06,8,1,First positive payment
+SYNP-1-0043,Horizon,2026-07-17,2026-11-06,21,1,First positive payment
+SYNP-1-0044,Horizon,2026-05-09,2026-11-06,14,1,First positive payment
+SYNP-1-0045,Horizon,2026-06-22,2026-11-06,5,1,First positive payment
+SYNP-1-0046,Horizon,2026-08-01,2026-11-06,97,0,Right-censored
+SYNP-1-0047,Horizon,2026-08-28,2026-11-06,31,1,First positive payment
+SYNP-1-0048,Horizon,2026-05-07,2026-11-06,25,1,First positive payment
+SYNP-1-0049,Horizon,2026-06-08,2026-11-06,12,1,First positive payment
+SYNP-1-0050,Horizon,2026-08-03,2026-11-06,5,1,First positive payment
+SYNP-1-0051,Horizon,2026-10-22,2026-11-06,11,1,First positive payment
+SYNP-1-0052,Horizon,2026-05-15,2026-11-06,6,1,First positive payment
+SYNP-1-0053,Horizon,2026-10-12,2026-11-06,25,0,Right-censored
+SYNP-1-0054,Horizon,2026-06-06,2026-11-06,8,1,First positive payment
+SYNP-1-0055,Horizon,2026-07-17,2026-11-06,112,0,Right-censored
+SYNP-1-0056,Horizon,2026-10-07,2026-11-06,30,0,Right-censored
+SYNP-1-0057,Horizon,2026-09-13,2026-11-06,11,1,First positive payment
+SYNP-1-0058,Horizon,2026-08-24,2026-11-06,21,1,First positive payment
+SYNP-1-0059,Horizon,2026-09-12,2026-11-06,9,1,First positive payment
+SYNP-1-0060,Horizon,2026-09-20,2026-11-06,14,1,First positive payment
+SYNP-1-0061,Horizon,2026-09-13,2026-11-06,54,0,Right-censored
+SYNP-1-0062,Horizon,2026-06-08,2026-11-06,12,1,First positive payment
+SYNP-1-0063,Horizon,2026-09-27,2026-11-06,26,1,First positive payment
+SYNP-1-0064,Horizon,2026-09-11,2026-11-06,4,1,First positive payment
+SYNP-1-0065,Horizon,2026-08-07,2026-11-06,22,1,First positive payment
+SYNP-1-0066,Horizon,2026-05-09,2026-11-06,17,1,First positive payment
+SYNP-1-0067,Horizon,2026-07-24,2026-11-06,14,1,First positive payment
+SYNP-1-0068,Horizon,2026-09-12,2026-11-06,18,1,First positive payment
+SYNP-1-0069,Horizon,2026-10-11,2026-11-06,10,1,First positive payment
+SYNP-1-0070,Horizon,2026-06-13,2026-11-06,1,1,First positive payment
+SYNP-1-0071,Horizon,2026-05-29,2026-11-06,10,1,First positive payment
+SYNP-1-0072,Horizon,2026-05-28,2026-11-06,22,1,First positive payment
+SYNP-1-0073,Horizon,2026-07-09,2026-11-06,13,1,First positive payment
+SYNP-1-0074,Horizon,2026-05-21,2026-11-06,6,1,First positive payment
+SYNP-1-0075,Horizon,2026-09-23,2026-11-06,8,1,First positive payment
+SYNP-1-0076,Horizon,2026-10-09,2026-11-06,14,1,First positive payment
+SYNP-1-0077,Horizon,2026-06-09,2026-11-06,5,1,First positive payment
+SYNP-1-0078,Horizon,2026-06-12,2026-11-06,5,1,First positive payment
+SYNP-1-0079,Horizon,2026-08-23,2026-11-06,75,0,Right-censored
+SYNP-1-0080,Horizon,2026-06-17,2026-11-06,18,1,First positive payment
+SYNP-1-0081,Horizon,2026-06-05,2026-11-06,25,1,First positive payment
+SYNP-1-0082,Horizon,2026-05-09,2026-11-06,17,1,First positive payment
+SYNP-1-0083,Horizon,2026-07-21,2026-11-06,11,1,First positive payment
+SYNP-1-0084,Horizon,2026-07-23,2026-11-06,16,1,First positive payment
+SYNP-1-0085,Horizon,2026-08-27,2026-11-06,20,1,First positive payment
+SYNP-1-0086,Horizon,2026-07-29,2026-11-06,100,0,Right-censored
+SYNP-1-0087,Horizon,2026-05-06,2026-11-06,31,1,First positive payment
+SYNP-1-0088,Horizon,2026-08-18,2026-11-06,23,1,First positive payment
+SYNP-1-0089,Horizon,2026-07-16,2026-11-06,17,1,First positive payment
+SYNP-1-0090,Horizon,2026-10-12,2026-11-06,1,1,First positive payment
+SYNP-1-0091,Horizon,2026-06-12,2026-11-06,22,1,First positive payment
+SYNP-1-0092,Horizon,2026-09-27,2026-11-06,14,1,First positive payment
+SYNP-1-0093,Horizon,2026-08-28,2026-11-06,12,1,First positive payment
+SYNP-1-0094,Horizon,2026-10-27,2026-11-06,10,0,Right-censored
+SYNP-1-0095,Horizon,2026-04-27,2026-11-06,4,1,First positive payment
+SYNP-1-0096,Horizon,2026-07-27,2026-11-06,12,1,First positive payment
+SYNP-1-0097,Horizon,2026-05-23,2026-11-06,167,0,Right-censored
+SYNP-1-0098,Horizon,2026-05-26,2026-11-06,2,1,First positive payment
+SYNP-1-0099,Horizon,2026-05-22,2026-11-06,23,1,First positive payment
+SYNP-1-0100,Horizon,2026-10-10,2026-11-06,27,0,Right-censored
+SYNP-1-0101,Horizon,2026-09-23,2026-11-06,2,1,First positive payment
+SYNP-1-0102,Horizon,2026-07-30,2026-11-06,2,1,First positive payment
+SYNP-1-0103,Horizon,2026-06-05,2026-11-06,9,1,First positive payment
+SYNP-1-0104,Horizon,2026-08-09,2026-11-06,27,1,First positive payment
+SYNP-1-0105,Horizon,2026-05-03,2026-11-06,16,1,First positive payment
+SYNP-1-0106,Horizon,2026-10-27,2026-11-06,10,0,Right-censored
+SYNP-1-0107,Horizon,2026-08-06,2026-11-06,92,0,Right-censored
+SYNP-1-0108,Horizon,2026-10-04,2026-11-06,2,1,First positive payment
+SYNP-1-0109,Horizon,2026-08-27,2026-11-06,18,1,First positive payment
+SYNP-1-0110,Horizon,2026-07-10,2026-11-06,2,1,First positive payment
+SYNP-1-0111,Horizon,2026-08-04,2026-11-06,16,1,First positive payment
+SYNP-1-0112,Horizon,2026-08-17,2026-11-06,81,0,Right-censored
+SYNP-1-0113,Horizon,2026-05-19,2026-11-06,19,1,First positive payment
+SYNP-1-0114,Horizon,2026-08-11,2026-11-06,10,1,First positive payment
+SYNP-1-0115,Horizon,2026-08-07,2026-11-06,17,1,First positive payment
+SYNP-1-0116,Horizon,2026-05-28,2026-11-06,162,0,Right-censored
+SYNP-1-0117,Horizon,2026-06-12,2026-11-06,18,1,First positive payment
+SYNP-1-0118,Horizon,2026-06-30,2026-11-06,6,1,First positive payment
+SYNP-1-0119,Horizon,2026-05-08,2026-11-06,33,1,First positive payment
+SYNP-1-0120,Horizon,2026-06-12,2026-11-06,147,0,Right-censored
+SYNP-1-0121,Horizon,2026-06-04,2026-11-06,155,0,Right-censored
+SYNP-1-0122,Horizon,2026-04-26,2026-11-06,17,1,First positive payment
+SYNP-1-0123,Horizon,2026-07-26,2026-11-06,12,1,First positive payment
+SYNP-1-0124,Horizon,2026-06-18,2026-11-06,5,1,First positive payment
+SYNP-1-0125,Horizon,2026-08-12,2026-11-06,86,0,Right-censored
+SYNP-1-0126,Horizon,2026-09-10,2026-11-06,12,1,First positive payment
+SYNP-1-0127,Horizon,2026-07-29,2026-11-06,7,1,First positive payment
+SYNP-1-0128,Horizon,2026-05-11,2026-11-06,17,1,First positive payment
+SYNP-1-0129,Horizon,2026-09-09,2026-11-06,14,1,First positive payment
+SYNP-1-0130,Horizon,2026-06-30,2026-11-06,26,1,First positive payment
+SYNP-1-0131,Horizon,2026-09-15,2026-11-06,3,1,First positive payment
+SYNP-1-0132,Horizon,2026-05-21,2026-11-06,26,1,First positive payment
+SYNP-1-0133,Horizon,2026-09-30,2026-11-06,32,1,First positive payment
+SYNP-1-0134,Horizon,2026-04-30,2026-11-06,15,1,First positive payment
+SYNP-1-0135,Horizon,2026-05-10,2026-11-06,26,1,First positive payment
+SYNP-1-0136,Horizon,2026-09-23,2026-11-06,2,1,First positive payment
+SYNP-1-0137,Horizon,2026-07-16,2026-11-06,14,1,First positive payment
+SYNP-1-0138,Horizon,2026-06-26,2026-11-06,45,1,First positive payment
+SYNP-1-0139,Horizon,2026-10-24,2026-11-06,13,0,Right-censored
+SYNP-1-0140,Horizon,2026-06-08,2026-11-06,151,0,Right-censored
+SYNP-1-0141,Horizon,2026-10-30,2026-11-06,7,0,Right-censored
+SYNP-1-0142,Horizon,2026-09-12,2026-11-06,22,1,First positive payment
+SYNP-1-0143,Horizon,2026-10-28,2026-11-06,9,0,Right-censored
+SYNP-1-0144,Horizon,2026-04-27,2026-11-06,5,1,First positive payment
+SYNP-1-0145,Horizon,2026-10-11,2026-11-06,8,1,First positive payment
+SYNP-1-0146,Horizon,2026-06-20,2026-11-06,1,1,First positive payment
+SYNP-1-0147,Horizon,2026-06-04,2026-11-06,16,1,First positive payment
+SYNP-1-0148,Horizon,2026-10-22,2026-11-06,15,0,Right-censored
+SYNP-1-0149,Horizon,2026-05-27,2026-11-06,5,1,First positive payment
+SYNP-1-0150,Horizon,2026-09-04,2026-11-06,22,1,First positive payment
+SYNP-1-0151,Horizon,2026-05-24,2026-11-06,1,1,First positive payment
+SYNP-1-0152,Horizon,2026-04-23,2026-11-06,25,1,First positive payment
+SYNP-1-0153,Horizon,2026-07-05,2026-11-06,2,1,First positive payment
+SYNP-1-0154,Horizon,2026-05-29,2026-11-06,2,1,First positive payment
+SYNP-1-0155,Horizon,2026-08-11,2026-11-06,2,1,First positive payment
+SYNP-1-0156,Horizon,2026-09-29,2026-11-06,27,1,First positive payment
+SYNP-1-0157,Horizon,2026-10-15,2026-11-06,6,1,First positive payment
+SYNP-1-0158,Horizon,2026-10-29,2026-11-06,8,0,Right-censored
+SYNP-1-0159,Horizon,2026-07-03,2026-11-06,14,1,First positive payment
+SYNP-1-0160,Horizon,2026-10-17,2026-11-06,8,1,First positive payment
+SYNP-1-0161,Horizon,2026-07-25,2026-11-06,20,1,First positive payment
+SYNP-1-0162,Horizon,2026-08-03,2026-11-06,4,1,First positive payment
+SYNP-1-0163,Horizon,2026-06-03,2026-11-06,7,1,First positive payment
+SYNP-1-0164,Horizon,2026-07-19,2026-11-06,20,1,First positive payment
+SYNP-1-0165,Horizon,2026-09-17,2026-11-06,6,1,First positive payment
+SYNP-1-0166,Horizon,2026-05-20,2026-11-06,16,1,First positive payment
+SYNP-1-0167,Horizon,2026-09-28,2026-11-06,30,1,First positive payment
+SYNP-1-0168,Horizon,2026-06-17,2026-11-06,6,1,First positive payment
+SYNP-1-0169,Horizon,2026-07-23,2026-11-06,8,1,First positive payment
+SYNP-1-0170,Horizon,2026-10-29,2026-11-06,8,0,Right-censored
+SYNP-1-0171,Horizon,2026-08-27,2026-11-06,57,1,First positive payment
+SYNP-1-0172,Horizon,2026-06-15,2026-11-06,144,0,Right-censored
+SYNP-1-0173,Horizon,2026-09-28,2026-11-06,5,1,First positive payment
+SYNP-1-0174,Horizon,2026-10-19,2026-11-06,13,1,First positive payment
+SYNP-1-0175,Horizon,2026-08-20,2026-11-06,22,1,First positive payment
+SYNP-1-0176,Horizon,2026-05-06,2026-11-06,25,1,First positive payment
+SYNP-1-0177,Horizon,2026-10-20,2026-11-06,17,0,Right-censored
+SYNP-1-0178,Horizon,2026-05-04,2026-11-06,9,1,First positive payment
+SYNP-1-0179,Horizon,2026-08-11,2026-11-06,87,0,Right-censored
+SYNP-1-0180,Horizon,2026-09-03,2026-11-06,32,1,First positive payment
+SYNP-1-0181,Horizon,2026-07-21,2026-11-06,10,1,First positive payment
+SYNP-1-0182,Horizon,2026-10-04,2026-11-06,12,1,First positive payment
+SYNP-1-0183,Horizon,2026-04-28,2026-11-06,10,1,First positive payment
+SYNP-1-0184,Horizon,2026-05-22,2026-11-06,26,1,First positive payment
+SYNP-1-0185,Horizon,2026-08-21,2026-11-06,15,1,First positive payment
+SYNP-1-0186,Horizon,2026-08-26,2026-11-06,5,1,First positive payment
+SYNP-1-0187,Horizon,2026-06-19,2026-11-06,8,1,First positive payment
+SYNP-1-0188,Horizon,2026-06-01,2026-11-06,6,1,First positive payment
+SYNP-1-0189,Horizon,2026-09-01,2026-11-06,18,1,First positive payment
+SYNP-1-0190,Horizon,2026-10-25,2026-11-06,12,0,Right-censored
+SYNP-1-0191,Horizon,2026-04-24,2026-11-06,20,1,First positive payment
+SYNP-1-0192,Horizon,2026-09-23,2026-11-06,27,1,First positive payment
+SYNP-1-0193,Horizon,2026-05-14,2026-11-06,16,1,First positive payment
+SYNP-1-0194,Horizon,2026-08-21,2026-11-06,2,1,First positive payment
+SYNP-1-0195,Horizon,2026-06-04,2026-11-06,4,1,First positive payment
+SYNP-1-0196,Horizon,2026-07-11,2026-11-06,34,1,First positive payment
+SYNP-1-0197,Horizon,2026-06-16,2026-11-06,4,1,First positive payment
+SYNP-1-0198,Horizon,2026-10-29,2026-11-06,8,0,Right-censored
+SYNP-1-0199,Horizon,2026-10-31,2026-11-06,6,0,Right-censored
+SYNP-1-0200,Horizon,2026-05-17,2026-11-06,30,1,First positive payment
+SYNP-1-0201,Horizon,2026-06-29,2026-11-06,130,0,Right-censored
+SYNP-1-0202,Horizon,2026-05-22,2026-11-06,9,1,First positive payment
+SYNP-1-0203,Horizon,2026-10-25,2026-11-06,12,0,Right-censored
+SYNP-1-0204,Horizon,2026-06-08,2026-11-06,5,1,First positive payment
+SYNP-1-0205,Horizon,2026-07-26,2026-11-06,15,1,First positive payment
+SYNP-1-0206,Horizon,2026-09-15,2026-11-06,19,1,First positive payment
+SYNP-1-0207,Horizon,2026-05-05,2026-11-06,32,1,First positive payment
+SYNP-1-0208,Horizon,2026-07-29,2026-11-06,8,1,First positive payment
+SYNP-1-0209,Horizon,2026-07-08,2026-11-06,11,1,First positive payment
+SYNP-1-0210,Horizon,2026-05-06,2026-11-06,18,1,First positive payment
+SYNP-1-0211,Horizon,2026-04-25,2026-11-06,14,1,First positive payment
+SYNP-1-0212,Horizon,2026-07-21,2026-11-06,21,1,First positive payment
+SYNP-1-0213,Horizon,2026-10-21,2026-11-06,16,0,Right-censored
+SYNP-1-0214,Horizon,2026-09-09,2026-11-06,23,1,First positive payment
+SYNP-1-0215,Horizon,2026-10-16,2026-11-06,7,1,First positive payment
+SYNP-1-0216,Horizon,2026-07-27,2026-11-06,17,1,First positive payment
+SYNP-1-0217,Horizon,2026-05-21,2026-11-06,7,1,First positive payment
+SYNP-1-0218,Horizon,2026-08-23,2026-11-06,30,1,First positive payment
+SYNP-1-0219,Horizon,2026-05-18,2026-11-06,18,1,First positive payment
+SYNP-1-0220,Horizon,2026-06-04,2026-11-06,7,1,First positive payment
+SYNP-1-0221,Horizon,2026-06-21,2026-11-06,19,1,First positive payment
+SYNP-1-0222,Horizon,2026-04-27,2026-11-06,34,1,First positive payment
+SYNP-1-0223,Horizon,2026-09-14,2026-11-06,26,1,First positive payment
+SYNP-1-0224,Horizon,2026-05-05,2026-11-06,18,1,First positive payment
+SYNP-1-0225,Horizon,2026-08-17,2026-11-06,28,1,First positive payment
+SYNP-1-0226,Horizon,2026-06-26,2026-11-06,16,1,First positive payment
+SYNP-1-0227,Horizon,2026-08-12,2026-11-06,8,1,First positive payment
+SYNP-1-0228,Horizon,2026-08-09,2026-11-06,4,1,First positive payment
+SYNP-1-0229,Horizon,2026-05-22,2026-11-06,18,1,First positive payment
+SYNP-1-0230,Horizon,2026-07-25,2026-11-06,104,0,Right-censored
+SYNP-1-0231,Horizon,2026-10-21,2026-11-06,16,0,Right-censored
+SYNP-1-0232,Horizon,2026-08-09,2026-11-06,4,1,First positive payment
+SYNP-1-0233,Horizon,2026-05-14,2026-11-06,4,1,First positive payment
+SYNP-1-0234,Horizon,2026-09-09,2026-11-06,23,1,First positive payment
+SYNP-1-0235,Horizon,2026-06-05,2026-11-06,9,1,First positive payment
+SYNP-1-0236,Horizon,2026-05-15,2026-11-06,5,1,First positive payment
+SYNP-1-0237,Horizon,2026-07-20,2026-11-06,17,1,First positive payment
+SYNP-1-0238,Horizon,2026-08-24,2026-11-06,74,0,Right-censored
+SYNP-1-0239,Horizon,2026-06-27,2026-11-06,6,1,First positive payment
+SYNP-1-0240,Horizon,2026-10-10,2026-11-06,24,1,First positive payment
+SYNP-1-0241,Horizon,2026-06-15,2026-11-06,31,1,First positive payment
+SYNP-1-0242,Horizon,2026-07-02,2026-11-06,11,1,First positive payment
+SYNP-1-0243,Horizon,2026-10-11,2026-11-06,26,0,Right-censored
+SYNP-1-0244,Horizon,2026-07-12,2026-11-06,4,1,First positive payment
+SYNP-1-0245,Horizon,2026-06-24,2026-11-06,21,1,First positive payment
+SYNP-1-0246,Horizon,2026-04-27,2026-11-06,7,1,First positive payment
+SYNP-1-0247,Horizon,2026-10-01,2026-11-06,3,1,First positive payment
+SYNP-1-0248,Horizon,2026-09-04,2026-11-06,10,1,First positive payment
+SYNP-1-0249,Horizon,2026-06-21,2026-11-06,11,1,First positive payment
+SYNP-1-0250,Horizon,2026-07-11,2026-11-06,64,1,First positive payment
+SYNP-1-0251,Horizon,2026-10-04,2026-11-06,33,0,Right-censored
+SYNP-1-0252,Horizon,2026-10-24,2026-11-06,9,1,First positive payment
+SYNP-1-0253,Horizon,2026-10-12,2026-11-06,9,1,First positive payment
+SYNP-1-0254,Horizon,2026-08-13,2026-11-06,85,0,Right-censored
+SYNP-1-0255,Horizon,2026-07-14,2026-11-06,19,1,First positive payment
+SYNP-1-0256,Horizon,2026-09-10,2026-11-06,35,1,First positive payment
+SYNP-1-0257,Horizon,2026-10-14,2026-11-06,1,1,First positive payment
+SYNP-1-0258,Horizon,2026-09-22,2026-11-06,27,1,First positive payment
+SYNP-1-0259,Horizon,2026-09-16,2026-11-06,4,1,First positive payment
+SYNP-1-0260,Horizon,2026-06-10,2026-11-06,10,1,First positive payment
+SYNP-1-0261,Horizon,2026-08-28,2026-11-06,10,1,First positive payment
+SYNP-1-0262,Horizon,2026-09-01,2026-11-06,66,0,Right-censored
+SYNP-1-0263,Horizon,2026-10-07,2026-11-06,30,1,First positive payment
+SYNP-1-0264,Horizon,2026-09-11,2026-11-06,10,1,First positive payment
+SYNP-1-0265,Horizon,2026-09-16,2026-11-06,5,1,First positive payment
+SYNP-1-0266,Horizon,2026-05-16,2026-11-06,45,1,First positive payment
+SYNP-1-0267,Horizon,2026-06-25,2026-11-06,6,1,First positive payment
+SYNP-1-0268,Horizon,2026-09-22,2026-11-06,8,1,First positive payment
+SYNP-1-0269,Horizon,2026-04-28,2026-11-06,28,1,First positive payment
+SYNP-1-0270,Horizon,2026-10-02,2026-11-06,23,1,First positive payment
+SYNP-1-0271,Horizon,2026-06-24,2026-11-06,135,0,Right-censored
+SYNP-1-0272,Horizon,2026-06-15,2026-11-06,12,1,First positive payment
+SYNP-1-0273,Horizon,2026-07-07,2026-11-06,4,1,First positive payment
+SYNP-1-0274,Horizon,2026-05-20,2026-11-06,1,1,First positive payment
+SYNP-1-0275,Horizon,2026-09-21,2026-11-06,24,1,First positive payment
+SYNP-1-0276,Horizon,2026-10-19,2026-11-06,18,0,Right-censored
+SYNP-1-0277,Horizon,2026-09-18,2026-11-06,32,1,First positive payment
+SYNP-1-0278,Horizon,2026-07-29,2026-11-06,12,1,First positive payment
+SYNP-1-0279,Horizon,2026-05-25,2026-11-06,14,1,First positive payment
+SYNP-1-0280,Horizon,2026-09-14,2026-11-06,5,1,First positive payment
+SYNP-1-0281,Horizon,2026-04-24,2026-11-06,196,0,Right-censored
+SYNP-1-0282,Horizon,2026-04-23,2026-11-06,197,0,Right-censored
+SYNP-1-0283,Horizon,2026-09-25,2026-11-06,11,1,First positive payment
+SYNP-1-0284,Horizon,2026-06-06,2026-11-06,10,1,First positive payment
+SYNP-1-0285,Horizon,2026-06-19,2026-11-06,24,1,First positive payment
+SYNP-1-0286,Horizon,2026-10-19,2026-11-06,8,1,First positive payment
+SYNP-1-0287,Horizon,2026-05-06,2026-11-06,32,1,First positive payment
+SYNP-1-0288,Horizon,2026-07-20,2026-11-06,10,1,First positive payment
+SYNP-1-0289,Horizon,2026-06-03,2026-11-06,156,0,Right-censored
+SYNP-1-0290,Horizon,2026-10-30,2026-11-06,7,0,Right-censored
+SYNP-1-0291,Horizon,2026-07-30,2026-11-06,49,1,First positive payment
+SYNP-1-0292,Horizon,2026-10-14,2026-11-06,8,1,First positive payment
+SYNP-1-0293,Horizon,2026-08-15,2026-11-06,5,1,First positive payment
+SYNP-1-0294,Horizon,2026-07-16,2026-11-06,113,0,Right-censored
+SYNP-1-0295,Horizon,2026-05-04,2026-11-06,16,1,First positive payment
+SYNP-1-0296,Horizon,2026-08-05,2026-11-06,4,1,First positive payment
+SYNP-1-0297,Horizon,2026-10-31,2026-11-06,6,0,Right-censored
+SYNP-1-0298,Horizon,2026-05-13,2026-11-06,13,1,First positive payment
+SYNP-1-0299,Horizon,2026-06-26,2026-11-06,8,1,First positive payment
+SYNP-1-0300,Horizon,2026-09-13,2026-11-06,54,0,Right-censored
+SYNP-1-0301,Horizon,2026-08-26,2026-11-06,34,1,First positive payment
+SYNP-1-0302,Horizon,2026-06-30,2026-11-06,7,1,First positive payment
+SYNP-1-0303,Horizon,2026-05-04,2026-11-06,186,0,Right-censored
+SYNP-1-0304,Horizon,2026-07-08,2026-11-06,36,1,First positive payment
+SYNP-1-0305,Horizon,2026-10-24,2026-11-06,13,0,Right-censored
+SYNP-1-0306,Horizon,2026-10-24,2026-11-06,2,1,First positive payment
+SYNP-1-0307,Horizon,2026-08-08,2026-11-06,24,1,First positive payment
+SYNP-1-0308,Horizon,2026-09-25,2026-11-06,21,1,First positive payment
+SYNP-1-0309,Horizon,2026-05-04,2026-11-06,16,1,First positive payment
+SYNP-1-0310,Horizon,2026-06-04,2026-11-06,10,1,First positive payment
+SYNP-1-0311,Horizon,2026-10-09,2026-11-06,28,0,Right-censored
+SYNP-1-0312,Horizon,2026-08-06,2026-11-06,92,0,Right-censored
+SYNP-1-0313,Horizon,2026-08-09,2026-11-06,89,0,Right-censored
+SYNP-1-0314,Horizon,2026-04-25,2026-11-06,195,0,Right-censored
+SYNP-1-0315,Horizon,2026-07-16,2026-11-06,5,1,First positive payment
+SYNP-1-0316,Horizon,2026-08-04,2026-11-06,14,1,First positive payment
+SYNP-1-0317,Horizon,2026-08-12,2026-11-06,14,1,First positive payment
+SYNP-1-0318,Horizon,2026-10-24,2026-11-06,13,0,Right-censored
+SYNP-1-0319,Horizon,2026-04-29,2026-11-06,33,1,First positive payment
+SYNP-1-0320,Horizon,2026-08-26,2026-11-06,8,1,First positive payment
+SYNP-1-0321,Horizon,2026-08-23,2026-11-06,5,1,First positive payment
+SYNP-1-0322,Horizon,2026-05-30,2026-11-06,11,1,First positive payment
+SYNP-1-0323,Horizon,2026-09-15,2026-11-06,32,1,First positive payment
+SYNP-1-0324,Horizon,2026-04-29,2026-11-06,12,1,First positive payment
+SYNP-1-0325,Horizon,2026-10-16,2026-11-06,11,1,First positive payment
+SYNP-1-0326,Horizon,2026-08-27,2026-11-06,12,1,First positive payment
+SYNP-1-0327,Horizon,2026-09-05,2026-11-06,3,1,First positive payment
+SYNP-1-0328,Horizon,2026-07-30,2026-11-06,2,1,First positive payment
+SYNP-1-0329,Horizon,2026-10-21,2026-11-06,16,0,Right-censored
+SYNP-1-0330,Horizon,2026-10-05,2026-11-06,12,1,First positive payment
+SYNP-1-0331,Horizon,2026-05-24,2026-11-06,21,1,First positive payment
+SYNP-1-0332,Horizon,2026-09-22,2026-11-06,17,1,First positive payment
+SYNP-1-0333,Horizon,2026-10-26,2026-11-06,10,1,First positive payment
+SYNP-1-0334,Horizon,2026-10-22,2026-11-06,10,1,First positive payment
+SYNP-1-0335,Horizon,2026-07-15,2026-11-06,114,0,Right-censored
+SYNP-1-0336,Horizon,2026-05-02,2026-11-06,188,0,Right-censored
+SYNP-1-0337,Horizon,2026-08-19,2026-11-06,14,1,First positive payment
+SYNP-1-0338,Horizon,2026-07-17,2026-11-06,112,0,Right-censored
+SYNP-1-0339,Horizon,2026-09-09,2026-11-06,18,1,First positive payment
+SYNP-1-0340,Horizon,2026-09-19,2026-11-06,24,1,First positive payment
+SYNP-1-0341,Horizon,2026-10-26,2026-11-06,11,0,Right-censored
+SYNP-1-0342,Horizon,2026-10-09,2026-11-06,28,0,Right-censored
+SYNP-1-0343,Horizon,2026-10-04,2026-11-06,26,1,First positive payment
+SYNP-1-0344,Horizon,2026-08-04,2026-11-06,6,1,First positive payment
+SYNP-1-0345,Horizon,2026-06-03,2026-11-06,25,1,First positive payment
+SYNP-1-0346,Horizon,2026-10-07,2026-11-06,30,0,Right-censored
+SYNP-1-0347,Horizon,2026-06-23,2026-11-06,4,1,First positive payment
+SYNP-1-0348,Horizon,2026-05-29,2026-11-06,14,1,First positive payment
+SYNP-1-0349,Horizon,2026-10-27,2026-11-06,10,0,Right-censored
+SYNP-1-0350,Horizon,2026-08-10,2026-11-06,7,1,First positive payment
+SYNP-1-0351,Horizon,2026-10-25,2026-11-06,12,0,Right-censored
+SYNP-1-0352,Horizon,2026-09-29,2026-11-06,4,1,First positive payment
+SYNP-1-0353,Horizon,2026-09-24,2026-11-06,14,1,First positive payment
+SYNP-1-0354,Horizon,2026-07-05,2026-11-06,18,1,First positive payment
+SYNP-1-0355,Horizon,2026-10-10,2026-11-06,1,1,First positive payment
+SYNP-1-0356,Horizon,2026-08-19,2026-11-06,13,1,First positive payment
+SYNP-1-0357,Horizon,2026-05-28,2026-11-06,38,1,First positive payment
+SYNP-1-0358,Horizon,2026-10-06,2026-11-06,7,1,First positive payment
+SYNP-1-0359,Horizon,2026-10-16,2026-11-06,16,1,First positive payment
+SYNP-1-0360,Horizon,2026-04-28,2026-11-06,4,1,First positive payment
+SYNP-2-0001,Harbor,2026-09-22,2026-11-06,45,0,Right-censored
+SYNP-2-0002,Harbor,2026-08-10,2026-11-06,88,0,Right-censored
+SYNP-2-0003,Harbor,2026-06-12,2026-11-06,1,1,First positive payment
+SYNP-2-0004,Harbor,2026-07-23,2026-11-06,10,1,First positive payment
+SYNP-2-0005,Harbor,2026-05-30,2026-11-06,25,1,First positive payment
+SYNP-2-0006,Harbor,2026-07-15,2026-11-06,15,1,First positive payment
+SYNP-2-0007,Harbor,2026-07-22,2026-11-06,39,1,First positive payment
+SYNP-2-0008,Harbor,2026-06-19,2026-11-06,34,1,First positive payment
+SYNP-2-0009,Harbor,2026-10-25,2026-11-06,12,0,Right-censored
+SYNP-2-0010,Harbor,2026-04-30,2026-11-06,16,1,First positive payment
+SYNP-2-0011,Harbor,2026-09-27,2026-11-06,40,0,Right-censored
+SYNP-2-0012,Harbor,2026-06-16,2026-11-06,14,1,First positive payment
+SYNP-2-0013,Harbor,2026-08-24,2026-11-06,74,0,Right-censored
+SYNP-2-0014,Harbor,2026-09-09,2026-11-06,16,1,First positive payment
+SYNP-2-0015,Harbor,2026-08-11,2026-11-06,8,1,First positive payment
+SYNP-2-0016,Harbor,2026-06-14,2026-11-06,16,1,First positive payment
+SYNP-2-0017,Harbor,2026-05-29,2026-11-06,11,1,First positive payment
+SYNP-2-0018,Harbor,2026-05-23,2026-11-06,12,1,First positive payment
+SYNP-2-0019,Harbor,2026-08-23,2026-11-06,24,1,First positive payment
+SYNP-2-0020,Harbor,2026-07-05,2026-11-06,24,1,First positive payment
+SYNP-2-0021,Harbor,2026-08-20,2026-11-06,49,1,First positive payment
+SYNP-2-0022,Harbor,2026-09-25,2026-11-06,30,1,First positive payment
+SYNP-2-0023,Harbor,2026-06-06,2026-11-06,52,1,First positive payment
+SYNP-2-0024,Harbor,2026-10-11,2026-11-06,12,1,First positive payment
+SYNP-2-0025,Harbor,2026-08-12,2026-11-06,86,0,Right-censored
+SYNP-2-0026,Harbor,2026-09-06,2026-11-06,36,1,First positive payment
+SYNP-2-0027,Harbor,2026-06-19,2026-11-06,37,1,First positive payment
+SYNP-2-0028,Harbor,2026-06-30,2026-11-06,33,1,First positive payment
+SYNP-2-0029,Harbor,2026-10-06,2026-11-06,8,1,First positive payment
+SYNP-2-0030,Harbor,2026-08-31,2026-11-06,26,1,First positive payment
+SYNP-2-0031,Harbor,2026-08-12,2026-11-06,6,1,First positive payment
+SYNP-2-0032,Harbor,2026-10-06,2026-11-06,31,0,Right-censored
+SYNP-2-0033,Harbor,2026-10-11,2026-11-06,26,0,Right-censored
+SYNP-2-0034,Harbor,2026-05-07,2026-11-06,26,1,First positive payment
+SYNP-2-0035,Harbor,2026-10-24,2026-11-06,1,1,First positive payment
+SYNP-2-0036,Harbor,2026-06-10,2026-11-06,149,0,Right-censored
+SYNP-2-0037,Harbor,2026-09-30,2026-11-06,34,1,First positive payment
+SYNP-2-0038,Harbor,2026-06-19,2026-11-06,5,1,First positive payment
+SYNP-2-0039,Harbor,2026-10-22,2026-11-06,15,0,Right-censored
+SYNP-2-0040,Harbor,2026-09-22,2026-11-06,23,1,First positive payment
+SYNP-2-0041,Harbor,2026-09-16,2026-11-06,6,1,First positive payment
+SYNP-2-0042,Harbor,2026-10-04,2026-11-06,3,1,First positive payment
+SYNP-2-0043,Harbor,2026-07-09,2026-11-06,39,1,First positive payment
+SYNP-2-0044,Harbor,2026-05-05,2026-11-06,23,1,First positive payment
+SYNP-2-0045,Harbor,2026-05-07,2026-11-06,183,0,Right-censored
+SYNP-2-0046,Harbor,2026-06-27,2026-11-06,11,1,First positive payment
+SYNP-2-0047,Harbor,2026-05-24,2026-11-06,18,1,First positive payment
+SYNP-2-0048,Harbor,2026-07-14,2026-11-06,43,1,First positive payment
+SYNP-2-0049,Harbor,2026-08-19,2026-11-06,18,1,First positive payment
+SYNP-2-0050,Harbor,2026-06-28,2026-11-06,26,1,First positive payment
+SYNP-2-0051,Harbor,2026-08-09,2026-11-06,7,1,First positive payment
+SYNP-2-0052,Harbor,2026-06-22,2026-11-06,137,0,Right-censored
+SYNP-2-0053,Harbor,2026-05-29,2026-11-06,161,0,Right-censored
+SYNP-2-0054,Harbor,2026-05-22,2026-11-06,14,1,First positive payment
+SYNP-2-0055,Harbor,2026-06-21,2026-11-06,138,0,Right-censored
+SYNP-2-0056,Harbor,2026-09-12,2026-11-06,55,0,Right-censored
+SYNP-2-0057,Harbor,2026-04-30,2026-11-06,1,1,First positive payment
+SYNP-2-0058,Harbor,2026-05-23,2026-11-06,47,1,First positive payment
+SYNP-2-0059,Harbor,2026-07-28,2026-11-06,8,1,First positive payment
+SYNP-2-0060,Harbor,2026-08-11,2026-11-06,22,1,First positive payment
+SYNP-2-0061,Harbor,2026-07-28,2026-11-06,42,1,First positive payment
+SYNP-2-0062,Harbor,2026-04-24,2026-11-06,30,1,First positive payment
+SYNP-2-0063,Harbor,2026-05-08,2026-11-06,182,0,Right-censored
+SYNP-2-0064,Harbor,2026-10-18,2026-11-06,19,0,Right-censored
+SYNP-2-0065,Harbor,2026-10-18,2026-11-06,15,1,First positive payment
+SYNP-2-0066,Harbor,2026-05-31,2026-11-06,19,1,First positive payment
+SYNP-2-0067,Harbor,2026-06-08,2026-11-06,6,1,First positive payment
+SYNP-2-0068,Harbor,2026-07-25,2026-11-06,36,1,First positive payment
+SYNP-2-0069,Harbor,2026-08-30,2026-11-06,9,1,First positive payment
+SYNP-2-0070,Harbor,2026-09-16,2026-11-06,29,1,First positive payment
+SYNP-2-0071,Harbor,2026-08-29,2026-11-06,1,1,First positive payment
+SYNP-2-0072,Harbor,2026-06-30,2026-11-06,8,1,First positive payment
+SYNP-2-0073,Harbor,2026-04-23,2026-11-06,23,1,First positive payment
+SYNP-2-0074,Harbor,2026-05-26,2026-11-06,40,1,First positive payment
+SYNP-2-0075,Harbor,2026-05-23,2026-11-06,28,1,First positive payment
+SYNP-2-0076,Harbor,2026-08-11,2026-11-06,30,1,First positive payment
+SYNP-2-0077,Harbor,2026-09-10,2026-11-06,48,1,First positive payment
+SYNP-2-0078,Harbor,2026-09-03,2026-11-06,26,1,First positive payment
+SYNP-2-0079,Harbor,2026-06-05,2026-11-06,39,1,First positive payment
+SYNP-2-0080,Harbor,2026-06-16,2026-11-06,143,0,Right-censored
+SYNP-2-0081,Harbor,2026-07-03,2026-11-06,8,1,First positive payment
+SYNP-2-0082,Harbor,2026-08-11,2026-11-06,32,1,First positive payment
+SYNP-2-0083,Harbor,2026-10-27,2026-11-06,10,0,Right-censored
+SYNP-2-0084,Harbor,2026-08-21,2026-11-06,6,1,First positive payment
+SYNP-2-0085,Harbor,2026-08-29,2026-11-06,26,1,First positive payment
+SYNP-2-0086,Harbor,2026-07-13,2026-11-06,16,1,First positive payment
+SYNP-2-0087,Harbor,2026-07-23,2026-11-06,26,1,First positive payment
+SYNP-2-0088,Harbor,2026-06-09,2026-11-06,150,0,Right-censored
+SYNP-2-0089,Harbor,2026-07-16,2026-11-06,37,1,First positive payment
+SYNP-2-0090,Harbor,2026-06-18,2026-11-06,10,1,First positive payment
+SYNP-2-0091,Harbor,2026-06-09,2026-11-06,35,1,First positive payment
+SYNP-2-0092,Harbor,2026-09-05,2026-11-06,13,1,First positive payment
+SYNP-2-0093,Harbor,2026-07-02,2026-11-06,44,1,First positive payment
+SYNP-2-0094,Harbor,2026-07-28,2026-11-06,7,1,First positive payment
+SYNP-2-0095,Harbor,2026-07-27,2026-11-06,23,1,First positive payment
+SYNP-2-0096,Harbor,2026-10-23,2026-11-06,12,1,First positive payment
+SYNP-2-0097,Harbor,2026-06-12,2026-11-06,38,1,First positive payment
+SYNP-2-0098,Harbor,2026-08-01,2026-11-06,14,1,First positive payment
+SYNP-2-0099,Harbor,2026-09-12,2026-11-06,45,1,First positive payment
+SYNP-2-0100,Harbor,2026-07-19,2026-11-06,33,1,First positive payment
+SYNP-2-0101,Harbor,2026-09-19,2026-11-06,27,1,First positive payment
+SYNP-2-0102,Harbor,2026-05-19,2026-11-06,22,1,First positive payment
+SYNP-2-0103,Harbor,2026-08-27,2026-11-06,7,1,First positive payment
+SYNP-2-0104,Harbor,2026-09-17,2026-11-06,45,1,First positive payment
+SYNP-2-0105,Harbor,2026-10-18,2026-11-06,12,1,First positive payment
+SYNP-2-0106,Harbor,2026-09-10,2026-11-06,57,0,Right-censored
+SYNP-2-0107,Harbor,2026-04-24,2026-11-06,25,1,First positive payment
+SYNP-2-0108,Harbor,2026-06-02,2026-11-06,64,1,First positive payment
+SYNP-2-0109,Harbor,2026-06-28,2026-11-06,131,0,Right-censored
+SYNP-2-0110,Harbor,2026-07-20,2026-11-06,13,1,First positive payment
+SYNP-2-0111,Harbor,2026-08-28,2026-11-06,15,1,First positive payment
+SYNP-2-0112,Harbor,2026-06-07,2026-11-06,14,1,First positive payment
+SYNP-2-0113,Harbor,2026-06-02,2026-11-06,15,1,First positive payment
+SYNP-2-0114,Harbor,2026-05-09,2026-11-06,181,0,Right-censored
+SYNP-2-0115,Harbor,2026-10-01,2026-11-06,13,1,First positive payment
+SYNP-2-0116,Harbor,2026-06-13,2026-11-06,44,1,First positive payment
+SYNP-2-0117,Harbor,2026-05-14,2026-11-06,31,1,First positive payment
+SYNP-2-0118,Harbor,2026-09-24,2026-11-06,3,1,First positive payment
+SYNP-2-0119,Harbor,2026-06-24,2026-11-06,135,0,Right-censored
+SYNP-2-0120,Harbor,2026-07-30,2026-11-06,28,1,First positive payment
+SYNP-2-0121,Harbor,2026-07-23,2026-11-06,35,1,First positive payment
+SYNP-2-0122,Harbor,2026-10-27,2026-11-06,10,0,Right-censored
+SYNP-2-0123,Harbor,2026-10-14,2026-11-06,23,0,Right-censored
+SYNP-2-0124,Harbor,2026-09-25,2026-11-06,20,1,First positive payment
+SYNP-2-0125,Harbor,2026-08-13,2026-11-06,16,1,First positive payment
+SYNP-2-0126,Harbor,2026-08-05,2026-11-06,24,1,First positive payment
+SYNP-2-0127,Harbor,2026-08-29,2026-11-06,69,0,Right-censored
+SYNP-2-0128,Harbor,2026-08-17,2026-11-06,23,1,First positive payment
+SYNP-2-0129,Harbor,2026-07-20,2026-11-06,49,1,First positive payment
+SYNP-2-0130,Harbor,2026-10-15,2026-11-06,18,1,First positive payment
+SYNP-2-0131,Harbor,2026-09-24,2026-11-06,29,1,First positive payment
+SYNP-2-0132,Harbor,2026-06-27,2026-11-06,35,1,First positive payment
+SYNP-2-0133,Harbor,2026-07-15,2026-11-06,22,1,First positive payment
+SYNP-2-0134,Harbor,2026-06-20,2026-11-06,17,1,First positive payment
+SYNP-2-0135,Harbor,2026-06-24,2026-11-06,42,1,First positive payment
+SYNP-2-0136,Harbor,2026-09-27,2026-11-06,3,1,First positive payment
+SYNP-2-0137,Harbor,2026-07-19,2026-11-06,12,1,First positive payment
+SYNP-2-0138,Harbor,2026-08-09,2026-11-06,37,1,First positive payment
+SYNP-2-0139,Harbor,2026-08-25,2026-11-06,7,1,First positive payment
+SYNP-2-0140,Harbor,2026-10-06,2026-11-06,31,0,Right-censored
+SYNP-2-0141,Harbor,2026-05-02,2026-11-06,18,1,First positive payment
+SYNP-2-0142,Harbor,2026-06-21,2026-11-06,138,0,Right-censored
+SYNP-2-0143,Harbor,2026-04-26,2026-11-06,6,1,First positive payment
+SYNP-2-0144,Harbor,2026-08-21,2026-11-06,18,1,First positive payment
+SYNP-2-0145,Harbor,2026-08-17,2026-11-06,30,1,First positive payment
+SYNP-2-0146,Harbor,2026-05-06,2026-11-06,23,1,First positive payment
+SYNP-2-0147,Harbor,2026-07-31,2026-11-06,22,1,First positive payment
+SYNP-2-0148,Harbor,2026-06-25,2026-11-06,14,1,First positive payment
+SYNP-2-0149,Harbor,2026-05-15,2026-11-06,17,1,First positive payment
+SYNP-2-0150,Harbor,2026-07-11,2026-11-06,18,1,First positive payment
+SYNP-2-0151,Harbor,2026-05-17,2026-11-06,53,1,First positive payment
+SYNP-2-0152,Harbor,2026-10-16,2026-11-06,21,0,Right-censored
+SYNP-2-0153,Harbor,2026-10-24,2026-11-06,13,0,Right-censored
+SYNP-2-0154,Harbor,2026-07-10,2026-11-06,41,1,First positive payment
+SYNP-2-0155,Harbor,2026-08-23,2026-11-06,27,1,First positive payment
+SYNP-2-0156,Harbor,2026-07-10,2026-11-06,31,1,First positive payment
+SYNP-2-0157,Harbor,2026-09-20,2026-11-06,11,1,First positive payment
+SYNP-2-0158,Harbor,2026-10-22,2026-11-06,7,1,First positive payment
+SYNP-2-0159,Harbor,2026-07-09,2026-11-06,9,1,First positive payment
+SYNP-2-0160,Harbor,2026-04-26,2026-11-06,194,0,Right-censored
+SYNP-2-0161,Harbor,2026-10-01,2026-11-06,21,1,First positive payment
+SYNP-2-0162,Harbor,2026-09-21,2026-11-06,23,1,First positive payment
+SYNP-2-0163,Harbor,2026-09-17,2026-11-06,23,1,First positive payment
+SYNP-2-0164,Harbor,2026-08-08,2026-11-06,31,1,First positive payment
+SYNP-2-0165,Harbor,2026-07-12,2026-11-06,43,1,First positive payment
+SYNP-2-0166,Harbor,2026-04-25,2026-11-06,7,1,First positive payment
+SYNP-2-0167,Harbor,2026-10-28,2026-11-06,9,0,Right-censored
+SYNP-2-0168,Harbor,2026-07-03,2026-11-06,41,1,First positive payment
+SYNP-2-0169,Harbor,2026-10-24,2026-11-06,13,1,First positive payment
+SYNP-2-0170,Harbor,2026-07-17,2026-11-06,112,0,Right-censored
+SYNP-2-0171,Harbor,2026-05-31,2026-11-06,52,1,First positive payment
+SYNP-2-0172,Harbor,2026-07-06,2026-11-06,123,0,Right-censored
+SYNP-2-0173,Harbor,2026-08-04,2026-11-06,8,1,First positive payment
+SYNP-2-0174,Harbor,2026-05-27,2026-11-06,163,0,Right-censored
+SYNP-2-0175,Harbor,2026-07-06,2026-11-06,30,1,First positive payment
+SYNP-2-0176,Harbor,2026-06-21,2026-11-06,25,1,First positive payment
+SYNP-2-0177,Harbor,2026-05-26,2026-11-06,34,1,First positive payment
+SYNP-2-0178,Harbor,2026-05-08,2026-11-06,182,0,Right-censored
+SYNP-2-0179,Harbor,2026-06-04,2026-11-06,3,1,First positive payment
+SYNP-2-0180,Harbor,2026-10-18,2026-11-06,19,0,Right-censored
+SYNP-2-0181,Harbor,2026-08-06,2026-11-06,92,0,Right-censored
+SYNP-2-0182,Harbor,2026-05-28,2026-11-06,13,1,First positive payment
+SYNP-2-0183,Harbor,2026-10-26,2026-11-06,11,0,Right-censored
+SYNP-2-0184,Harbor,2026-06-01,2026-11-06,54,1,First positive payment
+SYNP-2-0185,Harbor,2026-10-09,2026-11-06,28,1,First positive payment
+SYNP-2-0186,Harbor,2026-06-15,2026-11-06,21,1,First positive payment
+SYNP-2-0187,Harbor,2026-04-23,2026-11-06,12,1,First positive payment
+SYNP-2-0188,Harbor,2026-09-25,2026-11-06,23,1,First positive payment
+SYNP-2-0189,Harbor,2026-06-05,2026-11-06,9,1,First positive payment
+SYNP-2-0190,Harbor,2026-06-05,2026-11-06,36,1,First positive payment
+SYNP-2-0191,Harbor,2026-05-18,2026-11-06,32,1,First positive payment
+SYNP-2-0192,Harbor,2026-05-23,2026-11-06,47,1,First positive payment
+SYNP-2-0193,Harbor,2026-07-02,2026-11-06,8,1,First positive payment
+SYNP-2-0194,Harbor,2026-08-08,2026-11-06,90,0,Right-censored
+SYNP-2-0195,Harbor,2026-04-23,2026-11-06,9,1,First positive payment
+SYNP-2-0196,Harbor,2026-10-17,2026-11-06,20,0,Right-censored
+SYNP-2-0197,Harbor,2026-08-02,2026-11-06,29,1,First positive payment
+SYNP-2-0198,Harbor,2026-10-23,2026-11-06,14,0,Right-censored
+SYNP-2-0199,Harbor,2026-07-11,2026-11-06,118,0,Right-censored
+SYNP-2-0200,Harbor,2026-07-22,2026-11-06,39,1,First positive payment
+SYNP-2-0201,Harbor,2026-09-06,2026-11-06,13,1,First positive payment
+SYNP-2-0202,Harbor,2026-05-16,2026-11-06,174,0,Right-censored
+SYNP-2-0203,Harbor,2026-07-06,2026-11-06,16,1,First positive payment
+SYNP-2-0204,Harbor,2026-09-26,2026-11-06,16,1,First positive payment
+SYNP-2-0205,Harbor,2026-10-10,2026-11-06,4,1,First positive payment
+SYNP-2-0206,Harbor,2026-04-29,2026-11-06,30,1,First positive payment
+SYNP-2-0207,Harbor,2026-07-19,2026-11-06,37,1,First positive payment
+SYNP-2-0208,Harbor,2026-05-09,2026-11-06,23,1,First positive payment
+SYNP-2-0209,Harbor,2026-08-18,2026-11-06,80,0,Right-censored
+SYNP-2-0210,Harbor,2026-10-23,2026-11-06,14,0,Right-censored
+SYNP-2-0211,Harbor,2026-08-30,2026-11-06,3,1,First positive payment
+SYNP-2-0212,Harbor,2026-08-03,2026-11-06,6,1,First positive payment
+SYNP-2-0213,Harbor,2026-07-23,2026-11-06,106,0,Right-censored
+SYNP-2-0214,Harbor,2026-10-25,2026-11-06,12,0,Right-censored
+SYNP-2-0215,Harbor,2026-07-27,2026-11-06,102,0,Right-censored
+SYNP-2-0216,Harbor,2026-06-20,2026-11-06,26,1,First positive payment
+SYNP-2-0217,Harbor,2026-09-02,2026-11-06,19,1,First positive payment
+SYNP-2-0218,Harbor,2026-08-07,2026-11-06,21,1,First positive payment
+SYNP-2-0219,Harbor,2026-09-23,2026-11-06,38,1,First positive payment
+SYNP-2-0220,Harbor,2026-08-08,2026-11-06,90,0,Right-censored
+SYNP-2-0221,Harbor,2026-06-30,2026-11-06,33,1,First positive payment
+SYNP-2-0222,Harbor,2026-09-08,2026-11-06,19,1,First positive payment
+SYNP-2-0223,Harbor,2026-09-28,2026-11-06,14,1,First positive payment
+SYNP-2-0224,Harbor,2026-07-25,2026-11-06,23,1,First positive payment
+SYNP-2-0225,Harbor,2026-05-08,2026-11-06,39,1,First positive payment
+SYNP-2-0226,Harbor,2026-10-31,2026-11-06,6,0,Right-censored
+SYNP-2-0227,Harbor,2026-10-04,2026-11-06,33,0,Right-censored
+SYNP-2-0228,Harbor,2026-10-24,2026-11-06,13,0,Right-censored
+SYNP-2-0229,Harbor,2026-09-15,2026-11-06,11,1,First positive payment
+SYNP-2-0230,Harbor,2026-10-21,2026-11-06,16,0,Right-censored
+SYNP-2-0231,Harbor,2026-07-14,2026-11-06,12,1,First positive payment
+SYNP-2-0232,Harbor,2026-08-08,2026-11-06,53,1,First positive payment
+SYNP-2-0233,Harbor,2026-05-15,2026-11-06,45,1,First positive payment
+SYNP-2-0234,Harbor,2026-09-03,2026-11-06,20,1,First positive payment
+SYNP-2-0235,Harbor,2026-05-31,2026-11-06,44,1,First positive payment
+SYNP-2-0236,Harbor,2026-08-27,2026-11-06,13,1,First positive payment
+SYNP-2-0237,Harbor,2026-05-20,2026-11-06,12,1,First positive payment
+SYNP-2-0238,Harbor,2026-09-11,2026-11-06,35,1,First positive payment
+SYNP-2-0239,Harbor,2026-05-27,2026-11-06,163,0,Right-censored
+SYNP-2-0240,Harbor,2026-04-24,2026-11-06,31,1,First positive payment
+SYNP-2-0241,Harbor,2026-08-14,2026-11-06,19,1,First positive payment
+SYNP-2-0242,Harbor,2026-08-29,2026-11-06,69,0,Right-censored
+SYNP-2-0243,Harbor,2026-05-07,2026-11-06,41,1,First positive payment
+SYNP-2-0244,Harbor,2026-07-31,2026-11-06,17,1,First positive payment
+SYNP-2-0245,Harbor,2026-05-11,2026-11-06,18,1,First positive payment
+SYNP-2-0246,Harbor,2026-05-11,2026-11-06,37,1,First positive payment
+SYNP-2-0247,Harbor,2026-10-23,2026-11-06,14,0,Right-censored
+SYNP-2-0248,Harbor,2026-05-14,2026-11-06,51,1,First positive payment
+SYNP-2-0249,Harbor,2026-07-17,2026-11-06,3,1,First positive payment
+SYNP-2-0250,Harbor,2026-08-06,2026-11-06,7,1,First positive payment
+SYNP-2-0251,Harbor,2026-06-24,2026-11-06,10,1,First positive payment
+SYNP-2-0252,Harbor,2026-08-23,2026-11-06,51,1,First positive payment
+SYNP-2-0253,Harbor,2026-09-12,2026-11-06,22,1,First positive payment
+SYNP-2-0254,Harbor,2026-07-10,2026-11-06,12,1,First positive payment
+SYNP-2-0255,Harbor,2026-05-25,2026-11-06,14,1,First positive payment
+SYNP-2-0256,Harbor,2026-10-20,2026-11-06,17,0,Right-censored
+SYNP-2-0257,Harbor,2026-06-30,2026-11-06,129,0,Right-censored
+SYNP-2-0258,Harbor,2026-07-14,2026-11-06,57,1,First positive payment
+SYNP-2-0259,Harbor,2026-07-22,2026-11-06,41,1,First positive payment
+SYNP-2-0260,Harbor,2026-05-24,2026-11-06,166,0,Right-censored
+SYNP-2-0261,Harbor,2026-06-19,2026-11-06,140,0,Right-censored
+SYNP-2-0262,Harbor,2026-04-28,2026-11-06,19,1,First positive payment
+SYNP-2-0263,Harbor,2026-09-29,2026-11-06,18,1,First positive payment
+SYNP-2-0264,Harbor,2026-09-24,2026-11-06,43,0,Right-censored
+SYNP-2-0265,Harbor,2026-06-12,2026-11-06,64,1,First positive payment
+SYNP-2-0266,Harbor,2026-06-20,2026-11-06,139,0,Right-censored
+SYNP-2-0267,Harbor,2026-08-15,2026-11-06,7,1,First positive payment
+SYNP-2-0268,Harbor,2026-05-14,2026-11-06,24,1,First positive payment
+SYNP-2-0269,Harbor,2026-08-28,2026-11-06,19,1,First positive payment
+SYNP-2-0270,Harbor,2026-08-24,2026-11-06,39,1,First positive payment
+SYNP-2-0271,Harbor,2026-04-25,2026-11-06,31,1,First positive payment
+SYNP-2-0272,Harbor,2026-08-05,2026-11-06,56,1,First positive payment
+SYNP-2-0273,Harbor,2026-08-29,2026-11-06,6,1,First positive payment
+SYNP-2-0274,Harbor,2026-04-28,2026-11-06,49,1,First positive payment
+SYNP-2-0275,Harbor,2026-08-30,2026-11-06,3,1,First positive payment
+SYNP-2-0276,Harbor,2026-10-18,2026-11-06,19,0,Right-censored
+SYNP-2-0277,Harbor,2026-05-14,2026-11-06,176,0,Right-censored
+SYNP-2-0278,Harbor,2026-09-23,2026-11-06,42,1,First positive payment
+SYNP-2-0279,Harbor,2026-07-01,2026-11-06,128,0,Right-censored
+SYNP-2-0280,Harbor,2026-06-21,2026-11-06,32,1,First positive payment
+SYNP-2-0281,Harbor,2026-09-30,2026-11-06,20,1,First positive payment
+SYNP-2-0282,Harbor,2026-08-19,2026-11-06,20,1,First positive payment
+SYNP-2-0283,Harbor,2026-05-02,2026-11-06,188,0,Right-censored
+SYNP-2-0284,Harbor,2026-09-04,2026-11-06,37,1,First positive payment
+SYNP-2-0285,Harbor,2026-06-08,2026-11-06,18,1,First positive payment
+SYNP-2-0286,Harbor,2026-09-26,2026-11-06,41,1,First positive payment
+SYNP-2-0287,Harbor,2026-08-03,2026-11-06,95,0,Right-censored
+SYNP-2-0288,Harbor,2026-06-06,2026-11-06,3,1,First positive payment
+SYNP-2-0289,Harbor,2026-08-21,2026-11-06,18,1,First positive payment
+SYNP-2-0290,Harbor,2026-05-17,2026-11-06,173,0,Right-censored
+SYNP-2-0291,Harbor,2026-04-29,2026-11-06,21,1,First positive payment
+SYNP-2-0292,Harbor,2026-07-30,2026-11-06,21,1,First positive payment
+SYNP-2-0293,Harbor,2026-09-20,2026-11-06,14,1,First positive payment
+SYNP-2-0294,Harbor,2026-08-06,2026-11-06,24,1,First positive payment
+SYNP-2-0295,Harbor,2026-10-04,2026-11-06,33,0,Right-censored
+SYNP-2-0296,Harbor,2026-10-06,2026-11-06,7,1,First positive payment
+SYNP-2-0297,Harbor,2026-05-10,2026-11-06,6,1,First positive payment
+SYNP-2-0298,Harbor,2026-08-28,2026-11-06,42,1,First positive payment
+SYNP-2-0299,Harbor,2026-08-15,2026-11-06,24,1,First positive payment
+SYNP-2-0300,Harbor,2026-10-01,2026-11-06,8,1,First positive payment
+SYNP-2-0301,Harbor,2026-10-14,2026-11-06,23,0,Right-censored
+SYNP-2-0302,Harbor,2026-06-21,2026-11-06,2,1,First positive payment
+SYNP-2-0303,Harbor,2026-10-05,2026-11-06,32,0,Right-censored
+SYNP-2-0304,Harbor,2026-10-23,2026-11-06,14,0,Right-censored
+SYNP-2-0305,Harbor,2026-05-03,2026-11-06,14,1,First positive payment
+SYNP-2-0306,Harbor,2026-10-14,2026-11-06,23,0,Right-censored
+SYNP-2-0307,Harbor,2026-10-11,2026-11-06,15,1,First positive payment
+SYNP-2-0308,Harbor,2026-07-27,2026-11-06,18,1,First positive payment
+SYNP-2-0309,Harbor,2026-04-27,2026-11-06,193,0,Right-censored
+SYNP-2-0310,Harbor,2026-09-26,2026-11-06,6,1,First positive payment
+SYNP-2-0311,Harbor,2026-07-13,2026-11-06,21,1,First positive payment
+SYNP-2-0312,Harbor,2026-09-17,2026-11-06,36,1,First positive payment
+SYNP-2-0313,Harbor,2026-05-17,2026-11-06,11,1,First positive payment
+SYNP-2-0314,Harbor,2026-07-18,2026-11-06,59,1,First positive payment
+SYNP-2-0315,Harbor,2026-07-28,2026-11-06,12,1,First positive payment
+SYNP-2-0316,Harbor,2026-09-19,2026-11-06,9,1,First positive payment
+SYNP-2-0317,Harbor,2026-09-15,2026-11-06,40,1,First positive payment
+SYNP-2-0318,Harbor,2026-07-23,2026-11-06,38,1,First positive payment
+SYNP-2-0319,Harbor,2026-10-23,2026-11-06,14,0,Right-censored
+SYNP-2-0320,Harbor,2026-06-14,2026-11-06,59,1,First positive payment
+SYNP-2-0321,Harbor,2026-09-27,2026-11-06,40,0,Right-censored
+SYNP-2-0322,Harbor,2026-06-11,2026-11-06,148,0,Right-censored
+SYNP-2-0323,Harbor,2026-05-17,2026-11-06,7,1,First positive payment
+SYNP-2-0324,Harbor,2026-06-23,2026-11-06,23,1,First positive payment
+SYNP-2-0325,Harbor,2026-08-14,2026-11-06,40,1,First positive payment
+SYNP-2-0326,Harbor,2026-07-21,2026-11-06,25,1,First positive payment
+SYNP-2-0327,Harbor,2026-07-14,2026-11-06,17,1,First positive payment
+SYNP-2-0328,Harbor,2026-06-23,2026-11-06,49,1,First positive payment
+SYNP-2-0329,Harbor,2026-06-02,2026-11-06,23,1,First positive payment
+SYNP-2-0330,Harbor,2026-08-24,2026-11-06,17,1,First positive payment
+SYNP-2-0331,Harbor,2026-10-19,2026-11-06,18,0,Right-censored
+SYNP-2-0332,Harbor,2026-08-20,2026-11-06,11,1,First positive payment
+SYNP-2-0333,Harbor,2026-05-26,2026-11-06,26,1,First positive payment
+SYNP-2-0334,Harbor,2026-09-30,2026-11-06,27,1,First positive payment
+SYNP-2-0335,Harbor,2026-06-06,2026-11-06,56,1,First positive payment
+SYNP-2-0336,Harbor,2026-04-28,2026-11-06,14,1,First positive payment
+SYNP-2-0337,Harbor,2026-05-14,2026-11-06,25,1,First positive payment
+SYNP-2-0338,Harbor,2026-07-24,2026-11-06,20,1,First positive payment
+SYNP-2-0339,Harbor,2026-08-17,2026-11-06,11,1,First positive payment
+SYNP-2-0340,Harbor,2026-05-05,2026-11-06,39,1,First positive payment
+SYNP-2-0341,Harbor,2026-07-08,2026-11-06,121,0,Right-censored
+SYNP-2-0342,Harbor,2026-06-28,2026-11-06,5,1,First positive payment
+SYNP-2-0343,Harbor,2026-07-26,2026-11-06,103,0,Right-censored
+SYNP-2-0344,Harbor,2026-08-11,2026-11-06,87,0,Right-censored
+SYNP-2-0345,Harbor,2026-04-25,2026-11-06,27,1,First positive payment
+SYNP-2-0346,Harbor,2026-10-07,2026-11-06,30,0,Right-censored
+SYNP-2-0347,Harbor,2026-08-26,2026-11-06,24,1,First positive payment
+SYNP-2-0348,Harbor,2026-06-15,2026-11-06,13,1,First positive payment
+SYNP-2-0349,Harbor,2026-07-30,2026-11-06,48,1,First positive payment
+SYNP-2-0350,Harbor,2026-07-01,2026-11-06,24,1,First positive payment
+SYNP-2-0351,Harbor,2026-10-25,2026-11-06,12,0,Right-censored
+SYNP-2-0352,Harbor,2026-06-23,2026-11-06,72,1,First positive payment
+SYNP-2-0353,Harbor,2026-10-15,2026-11-06,22,0,Right-censored
+SYNP-2-0354,Harbor,2026-10-29,2026-11-06,8,0,Right-censored
+SYNP-2-0355,Harbor,2026-05-06,2026-11-06,13,1,First positive payment
+SYNP-2-0356,Harbor,2026-08-08,2026-11-06,53,1,First positive payment
+SYNP-2-0357,Harbor,2026-05-24,2026-11-06,29,1,First positive payment
+SYNP-2-0358,Harbor,2026-08-28,2026-11-06,70,0,Right-censored
+SYNP-2-0359,Harbor,2026-07-18,2026-11-06,23,1,First positive payment
+SYNP-2-0360,Harbor,2026-04-30,2026-11-06,190,0,Right-censored
+SYNP-3-0001,Summit,2026-09-03,2026-11-06,64,0,Right-censored
+SYNP-3-0002,Summit,2026-04-24,2026-11-06,35,1,First positive payment
+SYNP-3-0003,Summit,2026-06-18,2026-11-06,3,1,First positive payment
+SYNP-3-0004,Summit,2026-08-23,2026-11-06,20,1,First positive payment
+SYNP-3-0005,Summit,2026-08-07,2026-11-06,14,1,First positive payment
+SYNP-3-0006,Summit,2026-09-28,2026-11-06,9,1,First positive payment
+SYNP-3-0007,Summit,2026-08-28,2026-11-06,13,1,First positive payment
+SYNP-3-0008,Summit,2026-07-06,2026-11-06,18,1,First positive payment
+SYNP-3-0009,Summit,2026-07-20,2026-11-06,12,1,First positive payment
+SYNP-3-0010,Summit,2026-09-24,2026-11-06,43,0,Right-censored
+SYNP-3-0011,Summit,2026-05-28,2026-11-06,162,0,Right-censored
+SYNP-3-0012,Summit,2026-09-08,2026-11-06,16,1,First positive payment
+SYNP-3-0013,Summit,2026-06-13,2026-11-06,27,1,First positive payment
+SYNP-3-0014,Summit,2026-08-09,2026-11-06,7,1,First positive payment
+SYNP-3-0015,Summit,2026-07-03,2026-11-06,6,1,First positive payment
+SYNP-3-0016,Summit,2026-07-20,2026-11-06,10,1,First positive payment
+SYNP-3-0017,Summit,2026-05-04,2026-11-06,1,1,First positive payment
+SYNP-3-0018,Summit,2026-06-03,2026-11-06,27,1,First positive payment
+SYNP-3-0019,Summit,2026-10-27,2026-11-06,10,0,Right-censored
+SYNP-3-0020,Summit,2026-08-06,2026-11-06,30,1,First positive payment
+SYNP-3-0021,Summit,2026-07-24,2026-11-06,80,1,First positive payment
+SYNP-3-0022,Summit,2026-08-05,2026-11-06,42,1,First positive payment
+SYNP-3-0023,Summit,2026-09-29,2026-11-06,38,0,Right-censored
+SYNP-3-0024,Summit,2026-06-18,2026-11-06,22,1,First positive payment
+SYNP-3-0025,Summit,2026-06-26,2026-11-06,69,1,First positive payment
+SYNP-3-0026,Summit,2026-08-03,2026-11-06,21,1,First positive payment
+SYNP-3-0027,Summit,2026-07-25,2026-11-06,7,1,First positive payment
+SYNP-3-0028,Summit,2026-08-22,2026-11-06,17,1,First positive payment
+SYNP-3-0029,Summit,2026-05-20,2026-11-06,68,1,First positive payment
+SYNP-3-0030,Summit,2026-05-15,2026-11-06,73,1,First positive payment
+SYNP-3-0031,Summit,2026-07-12,2026-11-06,49,1,First positive payment
+SYNP-3-0032,Summit,2026-10-05,2026-11-06,16,1,First positive payment
+SYNP-3-0033,Summit,2026-10-07,2026-11-06,30,0,Right-censored
+SYNP-3-0034,Summit,2026-04-24,2026-11-06,33,1,First positive payment
+SYNP-3-0035,Summit,2026-09-23,2026-11-06,23,1,First positive payment
+SYNP-3-0036,Summit,2026-08-27,2026-11-06,9,1,First positive payment
+SYNP-3-0037,Summit,2026-05-19,2026-11-06,17,1,First positive payment
+SYNP-3-0038,Summit,2026-05-07,2026-11-06,115,1,First positive payment
+SYNP-3-0039,Summit,2026-05-24,2026-11-06,166,0,Right-censored
+SYNP-3-0040,Summit,2026-07-05,2026-11-06,43,1,First positive payment
+SYNP-3-0041,Summit,2026-09-07,2026-11-06,21,1,First positive payment
+SYNP-3-0042,Summit,2026-04-28,2026-11-06,43,1,First positive payment
+SYNP-3-0043,Summit,2026-08-31,2026-11-06,24,1,First positive payment
+SYNP-3-0044,Summit,2026-09-10,2026-11-06,31,1,First positive payment
+SYNP-3-0045,Summit,2026-08-28,2026-11-06,20,1,First positive payment
+SYNP-3-0046,Summit,2026-10-23,2026-11-06,14,1,First positive payment
+SYNP-3-0047,Summit,2026-06-04,2026-11-06,20,1,First positive payment
+SYNP-3-0048,Summit,2026-05-24,2026-11-06,27,1,First positive payment
+SYNP-3-0049,Summit,2026-08-28,2026-11-06,26,1,First positive payment
+SYNP-3-0050,Summit,2026-07-28,2026-11-06,55,1,First positive payment
+SYNP-3-0051,Summit,2026-05-08,2026-11-06,51,1,First positive payment
+SYNP-3-0052,Summit,2026-09-18,2026-11-06,34,1,First positive payment
+SYNP-3-0053,Summit,2026-07-05,2026-11-06,27,1,First positive payment
+SYNP-3-0054,Summit,2026-08-29,2026-11-06,29,1,First positive payment
+SYNP-3-0055,Summit,2026-10-04,2026-11-06,33,0,Right-censored
+SYNP-3-0056,Summit,2026-06-07,2026-11-06,45,1,First positive payment
+SYNP-3-0057,Summit,2026-09-15,2026-11-06,8,1,First positive payment
+SYNP-3-0058,Summit,2026-05-19,2026-11-06,16,1,First positive payment
+SYNP-3-0059,Summit,2026-06-21,2026-11-06,15,1,First positive payment
+SYNP-3-0060,Summit,2026-08-11,2026-11-06,2,1,First positive payment
+SYNP-3-0061,Summit,2026-06-07,2026-11-06,12,1,First positive payment
+SYNP-3-0062,Summit,2026-06-17,2026-11-06,7,1,First positive payment
+SYNP-3-0063,Summit,2026-09-03,2026-11-06,48,1,First positive payment
+SYNP-3-0064,Summit,2026-09-02,2026-11-06,2,1,First positive payment
+SYNP-3-0065,Summit,2026-10-30,2026-11-06,7,0,Right-censored
+SYNP-3-0066,Summit,2026-09-20,2026-11-06,14,1,First positive payment
+SYNP-3-0067,Summit,2026-08-27,2026-11-06,8,1,First positive payment
+SYNP-3-0068,Summit,2026-06-22,2026-11-06,15,1,First positive payment
+SYNP-3-0069,Summit,2026-10-27,2026-11-06,7,1,First positive payment
+SYNP-3-0070,Summit,2026-09-12,2026-11-06,55,0,Right-censored
+SYNP-3-0071,Summit,2026-06-28,2026-11-06,52,1,First positive payment
+SYNP-3-0072,Summit,2026-09-01,2026-11-06,44,1,First positive payment
+SYNP-3-0073,Summit,2026-09-19,2026-11-06,37,1,First positive payment
+SYNP-3-0074,Summit,2026-10-12,2026-11-06,2,1,First positive payment
+SYNP-3-0075,Summit,2026-09-01,2026-11-06,52,1,First positive payment
+SYNP-3-0076,Summit,2026-07-28,2026-11-06,25,1,First positive payment
+SYNP-3-0077,Summit,2026-06-06,2026-11-06,17,1,First positive payment
+SYNP-3-0078,Summit,2026-10-05,2026-11-06,23,1,First positive payment
+SYNP-3-0079,Summit,2026-07-05,2026-11-06,15,1,First positive payment
+SYNP-3-0080,Summit,2026-08-01,2026-11-06,20,1,First positive payment
+SYNP-3-0081,Summit,2026-06-30,2026-11-06,11,1,First positive payment
+SYNP-3-0082,Summit,2026-09-04,2026-11-06,29,1,First positive payment
+SYNP-3-0083,Summit,2026-08-22,2026-11-06,76,0,Right-censored
+SYNP-3-0084,Summit,2026-08-24,2026-11-06,33,1,First positive payment
+SYNP-3-0085,Summit,2026-08-11,2026-11-06,13,1,First positive payment
+SYNP-3-0086,Summit,2026-07-05,2026-11-06,33,1,First positive payment
+SYNP-3-0087,Summit,2026-05-05,2026-11-06,88,1,First positive payment
+SYNP-3-0088,Summit,2026-07-05,2026-11-06,14,1,First positive payment
+SYNP-3-0089,Summit,2026-06-25,2026-11-06,39,1,First positive payment
+SYNP-3-0090,Summit,2026-10-14,2026-11-06,23,0,Right-censored
+SYNP-3-0091,Summit,2026-10-03,2026-11-06,32,1,First positive payment
+SYNP-3-0092,Summit,2026-05-22,2026-11-06,27,1,First positive payment
+SYNP-3-0093,Summit,2026-07-24,2026-11-06,47,1,First positive payment
+SYNP-3-0094,Summit,2026-07-24,2026-11-06,105,0,Right-censored
+SYNP-3-0095,Summit,2026-06-25,2026-11-06,6,1,First positive payment
+SYNP-3-0096,Summit,2026-06-08,2026-11-06,13,1,First positive payment
+SYNP-3-0097,Summit,2026-08-09,2026-11-06,89,0,Right-censored
+SYNP-3-0098,Summit,2026-08-16,2026-11-06,51,1,First positive payment
+SYNP-3-0099,Summit,2026-06-25,2026-11-06,24,1,First positive payment
+SYNP-3-0100,Summit,2026-09-27,2026-11-06,40,0,Right-censored
+SYNP-3-0101,Summit,2026-08-08,2026-11-06,90,0,Right-censored
+SYNP-3-0102,Summit,2026-08-11,2026-11-06,69,1,First positive payment
+SYNP-3-0103,Summit,2026-08-07,2026-11-06,16,1,First positive payment
+SYNP-3-0104,Summit,2026-05-29,2026-11-06,38,1,First positive payment
+SYNP-3-0105,Summit,2026-09-02,2026-11-06,28,1,First positive payment
+SYNP-3-0106,Summit,2026-09-26,2026-11-06,21,1,First positive payment
+SYNP-3-0107,Summit,2026-10-10,2026-11-06,27,0,Right-censored
+SYNP-3-0108,Summit,2026-07-15,2026-11-06,16,1,First positive payment
+SYNP-3-0109,Summit,2026-04-29,2026-11-06,191,0,Right-censored
+SYNP-3-0110,Summit,2026-10-18,2026-11-06,19,0,Right-censored
+SYNP-3-0111,Summit,2026-07-03,2026-11-06,48,1,First positive payment
+SYNP-3-0112,Summit,2026-08-20,2026-11-06,3,1,First positive payment
+SYNP-3-0113,Summit,2026-08-04,2026-11-06,50,1,First positive payment
+SYNP-3-0114,Summit,2026-07-15,2026-11-06,9,1,First positive payment
+SYNP-3-0115,Summit,2026-07-07,2026-11-06,122,0,Right-censored
+SYNP-3-0116,Summit,2026-08-06,2026-11-06,87,1,First positive payment
+SYNP-3-0117,Summit,2026-05-27,2026-11-06,69,1,First positive payment
+SYNP-3-0118,Summit,2026-08-09,2026-11-06,9,1,First positive payment
+SYNP-3-0119,Summit,2026-10-17,2026-11-06,20,0,Right-censored
+SYNP-3-0120,Summit,2026-06-07,2026-11-06,9,1,First positive payment
+SYNP-3-0121,Summit,2026-06-10,2026-11-06,149,0,Right-censored
+SYNP-3-0122,Summit,2026-10-07,2026-11-06,30,0,Right-censored
+SYNP-3-0123,Summit,2026-10-22,2026-11-06,15,0,Right-censored
+SYNP-3-0124,Summit,2026-10-19,2026-11-06,18,0,Right-censored
+SYNP-3-0125,Summit,2026-06-25,2026-11-06,6,1,First positive payment
+SYNP-3-0126,Summit,2026-09-19,2026-11-06,48,0,Right-censored
+SYNP-3-0127,Summit,2026-05-28,2026-11-06,45,1,First positive payment
+SYNP-3-0128,Summit,2026-10-27,2026-11-06,10,0,Right-censored
+SYNP-3-0129,Summit,2026-09-25,2026-11-06,25,1,First positive payment
+SYNP-3-0130,Summit,2026-06-09,2026-11-06,35,1,First positive payment
+SYNP-3-0131,Summit,2026-10-05,2026-11-06,32,0,Right-censored
+SYNP-3-0132,Summit,2026-10-21,2026-11-06,16,0,Right-censored
+SYNP-3-0133,Summit,2026-05-22,2026-11-06,77,1,First positive payment
+SYNP-3-0134,Summit,2026-06-29,2026-11-06,45,1,First positive payment
+SYNP-3-0135,Summit,2026-07-18,2026-11-06,60,1,First positive payment
+SYNP-3-0136,Summit,2026-09-12,2026-11-06,34,1,First positive payment
+SYNP-3-0137,Summit,2026-10-31,2026-11-06,6,0,Right-censored
+SYNP-3-0138,Summit,2026-05-05,2026-11-06,30,1,First positive payment
+SYNP-3-0139,Summit,2026-06-11,2026-11-06,7,1,First positive payment
+SYNP-3-0140,Summit,2026-05-10,2026-11-06,57,1,First positive payment
+SYNP-3-0141,Summit,2026-09-02,2026-11-06,65,0,Right-censored
+SYNP-3-0142,Summit,2026-06-14,2026-11-06,145,0,Right-censored
+SYNP-3-0143,Summit,2026-07-19,2026-11-06,47,1,First positive payment
+SYNP-3-0144,Summit,2026-08-24,2026-11-06,48,1,First positive payment
+SYNP-3-0145,Summit,2026-10-04,2026-11-06,12,1,First positive payment
+SYNP-3-0146,Summit,2026-05-22,2026-11-06,27,1,First positive payment
+SYNP-3-0147,Summit,2026-07-15,2026-11-06,42,1,First positive payment
+SYNP-3-0148,Summit,2026-04-24,2026-11-06,20,1,First positive payment
+SYNP-3-0149,Summit,2026-05-02,2026-11-06,49,1,First positive payment
+SYNP-3-0150,Summit,2026-07-08,2026-11-06,121,0,Right-censored
+SYNP-3-0151,Summit,2026-10-01,2026-11-06,36,0,Right-censored
+SYNP-3-0152,Summit,2026-06-28,2026-11-06,41,1,First positive payment
+SYNP-3-0153,Summit,2026-10-11,2026-11-06,26,0,Right-censored
+SYNP-3-0154,Summit,2026-10-24,2026-11-06,13,0,Right-censored
+SYNP-3-0155,Summit,2026-08-12,2026-11-06,37,1,First positive payment
+SYNP-3-0156,Summit,2026-09-02,2026-11-06,65,0,Right-censored
+SYNP-3-0157,Summit,2026-09-24,2026-11-06,43,0,Right-censored
+SYNP-3-0158,Summit,2026-05-21,2026-11-06,62,1,First positive payment
+SYNP-3-0159,Summit,2026-05-23,2026-11-06,167,0,Right-censored
+SYNP-3-0160,Summit,2026-08-25,2026-11-06,18,1,First positive payment
+SYNP-3-0161,Summit,2026-09-27,2026-11-06,40,0,Right-censored
+SYNP-3-0162,Summit,2026-05-13,2026-11-06,19,1,First positive payment
+SYNP-3-0163,Summit,2026-08-13,2026-11-06,85,0,Right-censored
+SYNP-3-0164,Summit,2026-08-02,2026-11-06,22,1,First positive payment
+SYNP-3-0165,Summit,2026-08-13,2026-11-06,55,1,First positive payment
+SYNP-3-0166,Summit,2026-06-04,2026-11-06,29,1,First positive payment
+SYNP-3-0167,Summit,2026-06-18,2026-11-06,29,1,First positive payment
+SYNP-3-0168,Summit,2026-07-20,2026-11-06,29,1,First positive payment
+SYNP-3-0169,Summit,2026-05-26,2026-11-06,164,0,Right-censored
+SYNP-3-0170,Summit,2026-05-01,2026-11-06,16,1,First positive payment
+SYNP-3-0171,Summit,2026-10-02,2026-11-06,35,0,Right-censored
+SYNP-3-0172,Summit,2026-09-04,2026-11-06,63,0,Right-censored
+SYNP-3-0173,Summit,2026-05-21,2026-11-06,26,1,First positive payment
+SYNP-3-0174,Summit,2026-07-21,2026-11-06,61,1,First positive payment
+SYNP-3-0175,Summit,2026-05-19,2026-11-06,32,1,First positive payment
+SYNP-3-0176,Summit,2026-06-06,2026-11-06,51,1,First positive payment
+SYNP-3-0177,Summit,2026-06-18,2026-11-06,141,0,Right-censored
+SYNP-3-0178,Summit,2026-06-10,2026-11-06,10,1,First positive payment
+SYNP-3-0179,Summit,2026-05-28,2026-11-06,66,1,First positive payment
+SYNP-3-0180,Summit,2026-07-21,2026-11-06,18,1,First positive payment
+SYNP-3-0181,Summit,2026-08-11,2026-11-06,21,1,First positive payment
+SYNP-3-0182,Summit,2026-07-16,2026-11-06,6,1,First positive payment
+SYNP-3-0183,Summit,2026-05-04,2026-11-06,11,1,First positive payment
+SYNP-3-0184,Summit,2026-10-22,2026-11-06,15,0,Right-censored
+SYNP-3-0185,Summit,2026-06-04,2026-11-06,84,1,First positive payment
+SYNP-3-0186,Summit,2026-04-25,2026-11-06,68,1,First positive payment
+SYNP-3-0187,Summit,2026-09-27,2026-11-06,40,0,Right-censored
+SYNP-3-0188,Summit,2026-07-21,2026-11-06,76,1,First positive payment
+SYNP-3-0189,Summit,2026-10-16,2026-11-06,21,0,Right-censored
+SYNP-3-0190,Summit,2026-05-02,2026-11-06,54,1,First positive payment
+SYNP-3-0191,Summit,2026-05-23,2026-11-06,167,0,Right-censored
+SYNP-3-0192,Summit,2026-06-08,2026-11-06,151,0,Right-censored
+SYNP-3-0193,Summit,2026-05-06,2026-11-06,11,1,First positive payment
+SYNP-3-0194,Summit,2026-05-20,2026-11-06,21,1,First positive payment
+SYNP-3-0195,Summit,2026-10-19,2026-11-06,18,0,Right-censored
+SYNP-3-0196,Summit,2026-08-22,2026-11-06,33,1,First positive payment
+SYNP-3-0197,Summit,2026-09-15,2026-11-06,52,0,Right-censored
+SYNP-3-0198,Summit,2026-06-27,2026-11-06,15,1,First positive payment
+SYNP-3-0199,Summit,2026-06-13,2026-11-06,13,1,First positive payment
+SYNP-3-0200,Summit,2026-05-21,2026-11-06,15,1,First positive payment
+SYNP-3-0201,Summit,2026-09-23,2026-11-06,3,1,First positive payment
+SYNP-3-0202,Summit,2026-09-13,2026-11-06,54,0,Right-censored
+SYNP-3-0203,Summit,2026-08-06,2026-11-06,1,1,First positive payment
+SYNP-3-0204,Summit,2026-10-01,2026-11-06,3,1,First positive payment
+SYNP-3-0205,Summit,2026-06-11,2026-11-06,9,1,First positive payment
+SYNP-3-0206,Summit,2026-07-28,2026-11-06,51,1,First positive payment
+SYNP-3-0207,Summit,2026-07-14,2026-11-06,28,1,First positive payment
+SYNP-3-0208,Summit,2026-07-17,2026-11-06,19,1,First positive payment
+SYNP-3-0209,Summit,2026-04-28,2026-11-06,29,1,First positive payment
+SYNP-3-0210,Summit,2026-05-15,2026-11-06,27,1,First positive payment
+SYNP-3-0211,Summit,2026-05-21,2026-11-06,49,1,First positive payment
+SYNP-3-0212,Summit,2026-09-19,2026-11-06,35,1,First positive payment
+SYNP-3-0213,Summit,2026-10-01,2026-11-06,4,1,First positive payment
+SYNP-3-0214,Summit,2026-07-04,2026-11-06,47,1,First positive payment
+SYNP-3-0215,Summit,2026-08-15,2026-11-06,9,1,First positive payment
+SYNP-3-0216,Summit,2026-10-20,2026-11-06,16,1,First positive payment
+SYNP-3-0217,Summit,2026-06-21,2026-11-06,138,0,Right-censored
+SYNP-3-0218,Summit,2026-09-25,2026-11-06,23,1,First positive payment
+SYNP-3-0219,Summit,2026-06-27,2026-11-06,3,1,First positive payment
+SYNP-3-0220,Summit,2026-07-30,2026-11-06,9,1,First positive payment
+SYNP-3-0221,Summit,2026-06-10,2026-11-06,19,1,First positive payment
+SYNP-3-0222,Summit,2026-05-01,2026-11-06,48,1,First positive payment
+SYNP-3-0223,Summit,2026-07-09,2026-11-06,59,1,First positive payment
+SYNP-3-0224,Summit,2026-07-06,2026-11-06,12,1,First positive payment
+SYNP-3-0225,Summit,2026-08-26,2026-11-06,19,1,First positive payment
+SYNP-3-0226,Summit,2026-07-09,2026-11-06,117,1,First positive payment
+SYNP-3-0227,Summit,2026-10-02,2026-11-06,35,0,Right-censored
+SYNP-3-0228,Summit,2026-06-07,2026-11-06,44,1,First positive payment
+SYNP-3-0229,Summit,2026-05-26,2026-11-06,26,1,First positive payment
+SYNP-3-0230,Summit,2026-06-18,2026-11-06,55,1,First positive payment
+SYNP-3-0231,Summit,2026-06-19,2026-11-06,86,1,First positive payment
+SYNP-3-0232,Summit,2026-09-04,2026-11-06,22,1,First positive payment
+SYNP-3-0233,Summit,2026-06-05,2026-11-06,21,1,First positive payment
+SYNP-3-0234,Summit,2026-09-30,2026-11-06,15,1,First positive payment
+SYNP-3-0235,Summit,2026-08-31,2026-11-06,33,1,First positive payment
+SYNP-3-0236,Summit,2026-09-04,2026-11-06,63,0,Right-censored
+SYNP-3-0237,Summit,2026-09-06,2026-11-06,39,1,First positive payment
+SYNP-3-0238,Summit,2026-05-15,2026-11-06,39,1,First positive payment
+SYNP-3-0239,Summit,2026-10-29,2026-11-06,8,0,Right-censored
+SYNP-3-0240,Summit,2026-07-30,2026-11-06,38,1,First positive payment
+SYNP-3-0241,Summit,2026-06-12,2026-11-06,26,1,First positive payment
+SYNP-3-0242,Summit,2026-05-21,2026-11-06,39,1,First positive payment
+SYNP-3-0243,Summit,2026-09-18,2026-11-06,40,1,First positive payment
+SYNP-3-0244,Summit,2026-09-14,2026-11-06,29,1,First positive payment
+SYNP-3-0245,Summit,2026-08-26,2026-11-06,1,1,First positive payment
+SYNP-3-0246,Summit,2026-10-19,2026-11-06,18,0,Right-censored
+SYNP-3-0247,Summit,2026-05-09,2026-11-06,15,1,First positive payment
+SYNP-3-0248,Summit,2026-10-22,2026-11-06,15,0,Right-censored
+SYNP-3-0249,Summit,2026-05-31,2026-11-06,64,1,First positive payment
+SYNP-3-0250,Summit,2026-08-24,2026-11-06,19,1,First positive payment
+SYNP-3-0251,Summit,2026-09-29,2026-11-06,38,0,Right-censored
+SYNP-3-0252,Summit,2026-09-07,2026-11-06,60,0,Right-censored
+SYNP-3-0253,Summit,2026-10-03,2026-11-06,34,0,Right-censored
+SYNP-3-0254,Summit,2026-07-18,2026-11-06,4,1,First positive payment
+SYNP-3-0255,Summit,2026-06-05,2026-11-06,27,1,First positive payment
+SYNP-3-0256,Summit,2026-09-09,2026-11-06,8,1,First positive payment
+SYNP-3-0257,Summit,2026-08-22,2026-11-06,72,1,First positive payment
+SYNP-3-0258,Summit,2026-04-23,2026-11-06,21,1,First positive payment
+SYNP-3-0259,Summit,2026-07-05,2026-11-06,31,1,First positive payment
+SYNP-3-0260,Summit,2026-04-23,2026-11-06,197,0,Right-censored
+SYNP-3-0261,Summit,2026-04-28,2026-11-06,53,1,First positive payment
+SYNP-3-0262,Summit,2026-07-30,2026-11-06,48,1,First positive payment
+SYNP-3-0263,Summit,2026-06-09,2026-11-06,29,1,First positive payment
+SYNP-3-0264,Summit,2026-05-23,2026-11-06,49,1,First positive payment
+SYNP-3-0265,Summit,2026-07-07,2026-11-06,122,0,Right-censored
+SYNP-3-0266,Summit,2026-06-08,2026-11-06,54,1,First positive payment
+SYNP-3-0267,Summit,2026-07-07,2026-11-06,122,0,Right-censored
+SYNP-3-0268,Summit,2026-06-28,2026-11-06,87,1,First positive payment
+SYNP-3-0269,Summit,2026-05-22,2026-11-06,64,1,First positive payment
+SYNP-3-0270,Summit,2026-06-08,2026-11-06,151,0,Right-censored
+SYNP-3-0271,Summit,2026-08-05,2026-11-06,93,0,Right-censored
+SYNP-3-0272,Summit,2026-09-07,2026-11-06,16,1,First positive payment
+SYNP-3-0273,Summit,2026-10-27,2026-11-06,3,1,First positive payment
+SYNP-3-0274,Summit,2026-10-25,2026-11-06,12,0,Right-censored
+SYNP-3-0275,Summit,2026-06-15,2026-11-06,144,0,Right-censored
+SYNP-3-0276,Summit,2026-06-03,2026-11-06,5,1,First positive payment
+SYNP-3-0277,Summit,2026-05-12,2026-11-06,178,0,Right-censored
+SYNP-3-0278,Summit,2026-07-21,2026-11-06,31,1,First positive payment
+SYNP-3-0279,Summit,2026-06-26,2026-11-06,39,1,First positive payment
+SYNP-3-0280,Summit,2026-10-22,2026-11-06,15,0,Right-censored
+SYNP-3-0281,Summit,2026-08-18,2026-11-06,80,0,Right-censored
+SYNP-3-0282,Summit,2026-05-13,2026-11-06,177,0,Right-censored
+SYNP-3-0283,Summit,2026-10-20,2026-11-06,17,0,Right-censored
+SYNP-3-0284,Summit,2026-10-29,2026-11-06,8,0,Right-censored
+SYNP-3-0285,Summit,2026-09-25,2026-11-06,18,1,First positive payment
+SYNP-3-0286,Summit,2026-06-15,2026-11-06,144,0,Right-censored
+SYNP-3-0287,Summit,2026-06-28,2026-11-06,131,0,Right-censored
+SYNP-3-0288,Summit,2026-10-31,2026-11-06,4,1,First positive payment
+SYNP-3-0289,Summit,2026-07-10,2026-11-06,31,1,First positive payment
+SYNP-3-0290,Summit,2026-06-29,2026-11-06,43,1,First positive payment
+SYNP-3-0291,Summit,2026-08-23,2026-11-06,65,1,First positive payment
+SYNP-3-0292,Summit,2026-10-24,2026-11-06,13,0,Right-censored
+SYNP-3-0293,Summit,2026-05-14,2026-11-06,75,1,First positive payment
+SYNP-3-0294,Summit,2026-07-03,2026-11-06,24,1,First positive payment
+SYNP-3-0295,Summit,2026-05-13,2026-11-06,47,1,First positive payment
+SYNP-3-0296,Summit,2026-09-16,2026-11-06,30,1,First positive payment
+SYNP-3-0297,Summit,2026-08-13,2026-11-06,34,1,First positive payment
+SYNP-3-0298,Summit,2026-09-18,2026-11-06,39,1,First positive payment
+SYNP-3-0299,Summit,2026-04-29,2026-11-06,191,0,Right-censored
+SYNP-3-0300,Summit,2026-06-07,2026-11-06,7,1,First positive payment
+SYNP-3-0301,Summit,2026-07-14,2026-11-06,45,1,First positive payment
+SYNP-3-0302,Summit,2026-09-22,2026-11-06,44,1,First positive payment
+SYNP-3-0303,Summit,2026-10-26,2026-11-06,11,0,Right-censored
+SYNP-3-0304,Summit,2026-07-20,2026-11-06,51,1,First positive payment
+SYNP-3-0305,Summit,2026-06-14,2026-11-06,145,0,Right-censored
+SYNP-3-0306,Summit,2026-10-29,2026-11-06,8,0,Right-censored
+SYNP-3-0307,Summit,2026-08-06,2026-11-06,18,1,First positive payment
+SYNP-3-0308,Summit,2026-09-25,2026-11-06,42,0,Right-censored
+SYNP-3-0309,Summit,2026-10-21,2026-11-06,16,0,Right-censored
+SYNP-3-0310,Summit,2026-10-28,2026-11-06,9,0,Right-censored
+SYNP-3-0311,Summit,2026-08-31,2026-11-06,67,0,Right-censored
+SYNP-3-0312,Summit,2026-09-01,2026-11-06,66,0,Right-censored
+SYNP-3-0313,Summit,2026-07-14,2026-11-06,39,1,First positive payment
+SYNP-3-0314,Summit,2026-06-16,2026-11-06,12,1,First positive payment
+SYNP-3-0315,Summit,2026-08-10,2026-11-06,68,1,First positive payment
+SYNP-3-0316,Summit,2026-04-25,2026-11-06,14,1,First positive payment
+SYNP-3-0317,Summit,2026-04-25,2026-11-06,4,1,First positive payment
+SYNP-3-0318,Summit,2026-10-09,2026-11-06,28,0,Right-censored
+SYNP-3-0319,Summit,2026-05-04,2026-11-06,186,0,Right-censored
+SYNP-3-0320,Summit,2026-09-16,2026-11-06,37,1,First positive payment
+SYNP-3-0321,Summit,2026-07-14,2026-11-06,115,0,Right-censored
+SYNP-3-0322,Summit,2026-06-21,2026-11-06,57,1,First positive payment
+SYNP-3-0323,Summit,2026-06-03,2026-11-06,156,0,Right-censored
+SYNP-3-0324,Summit,2026-07-16,2026-11-06,69,1,First positive payment
+SYNP-3-0325,Summit,2026-05-05,2026-11-06,21,1,First positive payment
+SYNP-3-0326,Summit,2026-07-06,2026-11-06,63,1,First positive payment
+SYNP-3-0327,Summit,2026-05-24,2026-11-06,29,1,First positive payment
+SYNP-3-0328,Summit,2026-09-03,2026-11-06,48,1,First positive payment
+SYNP-3-0329,Summit,2026-09-01,2026-11-06,36,1,First positive payment
+SYNP-3-0330,Summit,2026-05-28,2026-11-06,15,1,First positive payment
+SYNP-3-0331,Summit,2026-10-07,2026-11-06,30,0,Right-censored
+SYNP-3-0332,Summit,2026-10-01,2026-11-06,36,0,Right-censored
+SYNP-3-0333,Summit,2026-09-02,2026-11-06,31,1,First positive payment
+SYNP-3-0334,Summit,2026-08-08,2026-11-06,36,1,First positive payment
+SYNP-3-0335,Summit,2026-06-11,2026-11-06,4,1,First positive payment
+SYNP-3-0336,Summit,2026-09-09,2026-11-06,58,0,Right-censored
+SYNP-3-0337,Summit,2026-08-03,2026-11-06,95,0,Right-censored
+SYNP-3-0338,Summit,2026-10-10,2026-11-06,27,0,Right-censored
+SYNP-3-0339,Summit,2026-08-12,2026-11-06,7,1,First positive payment
+SYNP-3-0340,Summit,2026-05-16,2026-11-06,27,1,First positive payment
+SYNP-3-0341,Summit,2026-06-29,2026-11-06,51,1,First positive payment
+SYNP-3-0342,Summit,2026-06-12,2026-11-06,42,1,First positive payment
+SYNP-3-0343,Summit,2026-08-25,2026-11-06,61,1,First positive payment
+SYNP-3-0344,Summit,2026-05-05,2026-11-06,31,1,First positive payment
+SYNP-3-0345,Summit,2026-09-05,2026-11-06,8,1,First positive payment
+SYNP-3-0346,Summit,2026-06-25,2026-11-06,10,1,First positive payment
+SYNP-3-0347,Summit,2026-10-02,2026-11-06,35,0,Right-censored
+SYNP-3-0348,Summit,2026-09-10,2026-11-06,42,1,First positive payment
+SYNP-3-0349,Summit,2026-07-07,2026-11-06,34,1,First positive payment
+SYNP-3-0350,Summit,2026-06-18,2026-11-06,105,1,First positive payment
+SYNP-3-0351,Summit,2026-06-03,2026-11-06,6,1,First positive payment
+SYNP-3-0352,Summit,2026-06-12,2026-11-06,30,1,First positive payment
+SYNP-3-0353,Summit,2026-07-07,2026-11-06,122,0,Right-censored
+SYNP-3-0354,Summit,2026-10-26,2026-11-06,11,0,Right-censored
+SYNP-3-0355,Summit,2026-08-02,2026-11-06,1,1,First positive payment
+SYNP-3-0356,Summit,2026-08-21,2026-11-06,76,1,First positive payment
+SYNP-3-0357,Summit,2026-07-15,2026-11-06,31,1,First positive payment
+SYNP-3-0358,Summit,2026-09-20,2026-11-06,11,1,First positive payment
+SYNP-3-0359,Summit,2026-07-15,2026-11-06,114,0,Right-censored
+SYNP-3-0360,Summit,2026-09-14,2026-11-06,53,0,Right-censored

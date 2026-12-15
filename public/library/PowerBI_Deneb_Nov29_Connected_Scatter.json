@@ -1,0 +1,123 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "name": "dataset"
+  },
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#334155",
+      "titleColor": "#334155",
+      "gridColor": "#e2e8f0",
+      "domainColor": "#cbd5e1"
+    },
+    "font": "Segoe UI"
+  },
+  "description": "One selected workload; monthly paired measures. Explicit chronological sequence, not x-sort. Do not connect missing months; supply separate PathID for discontinuous runs in production.",
+  "width": 500,
+  "height": 280,
+  "encoding": {
+    "x": {
+      "field": "CUHoursPer100",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          20,
+          55
+        ],
+        "nice": false,
+        "zero": false
+      },
+      "axis": {
+        "title": "CU-hours / 100 runs"
+      }
+    },
+    "y": {
+      "field": "MedianMinutes",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          15,
+          45
+        ],
+        "nice": false,
+        "zero": false
+      },
+      "axis": {
+        "title": "Median duration (min)"
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "line",
+        "color": "#90a9b5",
+        "strokeWidth": 2.4
+      },
+      "encoding": {
+        "order": {
+          "field": "Seq",
+          "type": "quantitative"
+        },
+        "detail": {
+          "field": "Workload",
+          "type": "nominal"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "size": 90
+      },
+      "encoding": {
+        "color": {
+          "field": "Seq",
+          "type": "quantitative",
+          "scale": {
+            "scheme": "tealblues",
+            "domain": [
+              1,
+              8
+            ]
+          },
+          "legend": null
+        },
+        "tooltip": [
+          {
+            "field": "Workload"
+          },
+          {
+            "field": "Month"
+          },
+          {
+            "field": "CUHoursPer100",
+            "type": "quantitative"
+          },
+          {
+            "field": "MedianMinutes",
+            "type": "quantitative"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "dy": -12,
+        "color": "#334155",
+        "fontSize": 11
+      },
+      "encoding": {
+        "text": {
+          "field": "Month",
+          "type": "nominal"
+        }
+      }
+    }
+  ]
+}

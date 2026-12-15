@@ -1,0 +1,371 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Independent Native-quadrant alternative; policy thresholds must be provided as constant-per-visible-cohort measure columns. Synthetic demonstration only.",
+  "data": {
+    "name": "dataset"
+  },
+  "width": "container",
+  "height": 310,
+  "background": "white",
+  "encoding": {},
+  "layer": [
+    {
+      "transform": [
+        {
+          "aggregate": [
+            {
+              "op": "mean",
+              "field": "ThresholdDenial",
+              "as": "tx"
+            },
+            {
+              "op": "mean",
+              "field": "ThresholdAR",
+              "as": "ty"
+            }
+          ]
+        }
+      ],
+      "mark": {
+        "type": "rect",
+        "color": "#6cae9f",
+        "opacity": 0.21
+      },
+      "encoding": {
+        "x": {
+          "datum": 0,
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              0.21
+            ]
+          }
+        },
+        "x2": {
+          "field": "tx",
+          "type": "quantitative"
+        },
+        "y": {
+          "datum": 0,
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              80
+            ]
+          }
+        },
+        "y2": {
+          "field": "ty",
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "aggregate": [
+            {
+              "op": "mean",
+              "field": "ThresholdDenial",
+              "as": "tx"
+            },
+            {
+              "op": "mean",
+              "field": "ThresholdAR",
+              "as": "ty"
+            }
+          ]
+        }
+      ],
+      "mark": {
+        "type": "rect",
+        "color": "#edc46b",
+        "opacity": 0.21
+      },
+      "encoding": {
+        "x": {
+          "field": "tx",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              0.21
+            ]
+          }
+        },
+        "x2": {
+          "datum": 0.21,
+          "type": "quantitative"
+        },
+        "y": {
+          "datum": 0,
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              80
+            ]
+          }
+        },
+        "y2": {
+          "field": "ty",
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "aggregate": [
+            {
+              "op": "mean",
+              "field": "ThresholdDenial",
+              "as": "tx"
+            },
+            {
+              "op": "mean",
+              "field": "ThresholdAR",
+              "as": "ty"
+            }
+          ]
+        }
+      ],
+      "mark": {
+        "type": "rect",
+        "color": "#efb86b",
+        "opacity": 0.21
+      },
+      "encoding": {
+        "x": {
+          "datum": 0,
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              0.21
+            ]
+          }
+        },
+        "x2": {
+          "field": "tx",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "ty",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              80
+            ]
+          }
+        },
+        "y2": {
+          "datum": 80,
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "aggregate": [
+            {
+              "op": "mean",
+              "field": "ThresholdDenial",
+              "as": "tx"
+            },
+            {
+              "op": "mean",
+              "field": "ThresholdAR",
+              "as": "ty"
+            }
+          ]
+        }
+      ],
+      "mark": {
+        "type": "rect",
+        "color": "#df7d76",
+        "opacity": 0.21
+      },
+      "encoding": {
+        "x": {
+          "field": "tx",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              0.21
+            ]
+          }
+        },
+        "x2": {
+          "datum": 0.21,
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "ty",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              80
+            ]
+          }
+        },
+        "y2": {
+          "datum": 80,
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "aggregate": [
+            {
+              "op": "mean",
+              "field": "ThresholdDenial",
+              "as": "tx"
+            }
+          ]
+        }
+      ],
+      "mark": {
+        "type": "rule",
+        "stroke": "#5a7687",
+        "strokeDash": [
+          5,
+          4
+        ],
+        "strokeWidth": 1.2
+      },
+      "encoding": {
+        "x": {
+          "field": "tx",
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "aggregate": [
+            {
+              "op": "mean",
+              "field": "ThresholdAR",
+              "as": "ty"
+            }
+          ]
+        }
+      ],
+      "mark": {
+        "type": "rule",
+        "stroke": "#5a7687",
+        "strokeDash": [
+          5,
+          4
+        ],
+        "strokeWidth": 1.2
+      },
+      "encoding": {
+        "y": {
+          "field": "ty",
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "circle",
+        "fill": "#227a9c",
+        "fillOpacity": 0.78,
+        "stroke": "white",
+        "strokeWidth": 1
+      },
+      "encoding": {
+        "x": {
+          "field": "DenialRate",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              0.21
+            ]
+          },
+          "axis": {
+            "title": "Denial rate",
+            "format": ".0%"
+          }
+        },
+        "y": {
+          "field": "DaysInAR",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              80
+            ]
+          },
+          "axis": {
+            "title": "Days in AR"
+          }
+        },
+        "size": {
+          "field": "Claims",
+          "type": "quantitative",
+          "scale": {
+            "range": [
+              50,
+              650
+            ]
+          },
+          "legend": {
+            "title": "Claim volume"
+          }
+        },
+        "tooltip": [
+          {
+            "field": "Payer",
+            "type": "nominal"
+          },
+          {
+            "field": "Cohort",
+            "type": "nominal"
+          },
+          {
+            "field": "Claims",
+            "type": "quantitative",
+            "format": ","
+          },
+          {
+            "field": "Denials",
+            "type": "quantitative",
+            "format": ","
+          },
+          {
+            "field": "DenialRate",
+            "type": "quantitative",
+            "format": ".1%"
+          },
+          {
+            "field": "DaysInAR",
+            "type": "quantitative"
+          }
+        ]
+      }
+    }
+  ],
+  "config": {
+    "axis": {
+      "labelColor": "#495c6b",
+      "titleColor": "#2b4659",
+      "gridColor": "#e5edf3"
+    },
+    "view": {
+      "stroke": null
+    }
+  }
+}

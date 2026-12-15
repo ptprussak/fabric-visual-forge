@@ -1,0 +1,168 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "name": "dataset"
+  },
+  "width": 360,
+  "height": 230,
+  "title": {
+    "text": "Failure rate per bin",
+    "subtitle": "Gray = fewer than 20 observations; tooltip has exact counts"
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "rect",
+        "color": "#e2e8f0"
+      },
+      "encoding": {
+        "x": {
+          "field": "X0",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              100
+            ]
+          },
+          "title": "Duration (min)"
+        },
+        "x2": {
+          "field": "X1"
+        },
+        "y": {
+          "field": "Y0",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              60
+            ]
+          },
+          "title": "CU-seconds (synthetic)"
+        },
+        "y2": {
+          "field": "Y1"
+        },
+        "tooltip": [
+          {
+            "field": "X0",
+            "type": "quantitative"
+          },
+          {
+            "field": "X1",
+            "type": "quantitative"
+          },
+          {
+            "field": "Y0",
+            "type": "quantitative"
+          },
+          {
+            "field": "Y1",
+            "type": "quantitative"
+          },
+          {
+            "field": "Runs",
+            "type": "quantitative",
+            "format": "d"
+          },
+          {
+            "field": "Failures",
+            "type": "quantitative",
+            "format": "d"
+          },
+          {
+            "field": "Rate",
+            "type": "quantitative",
+            "format": ".1%"
+          }
+        ]
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "isValid(datum.DisplayRate)"
+        }
+      ],
+      "mark": "rect",
+      "encoding": {
+        "x": {
+          "field": "X0",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              100
+            ]
+          },
+          "title": "Duration (min)"
+        },
+        "x2": {
+          "field": "X1"
+        },
+        "y": {
+          "field": "Y0",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              60
+            ]
+          },
+          "title": "CU-seconds (synthetic)"
+        },
+        "y2": {
+          "field": "Y1"
+        },
+        "color": {
+          "field": "DisplayRate",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              1
+            ],
+            "scheme": "orangered"
+          },
+          "legend": {
+            "format": ".0%"
+          }
+        },
+        "tooltip": [
+          {
+            "field": "X0",
+            "type": "quantitative"
+          },
+          {
+            "field": "X1",
+            "type": "quantitative"
+          },
+          {
+            "field": "Y0",
+            "type": "quantitative"
+          },
+          {
+            "field": "Y1",
+            "type": "quantitative"
+          },
+          {
+            "field": "Runs",
+            "type": "quantitative",
+            "format": "d"
+          },
+          {
+            "field": "Failures",
+            "type": "quantitative",
+            "format": "d"
+          },
+          {
+            "field": "Rate",
+            "type": "quantitative",
+            "format": ".1%"
+          }
+        ]
+      }
+    }
+  ]
+}

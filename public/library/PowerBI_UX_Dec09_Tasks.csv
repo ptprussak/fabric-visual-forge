@@ -1,0 +1,13 @@
+TaskID,Stage,ShortLabel,X,Y,DueDay,DoneDay
+1,Ingest,Sources,35,50,2,2
+2,Ingest,Gateway,35,114,3,4
+3,Ingest,CDC,35,178,5,5
+4,Transform,Bronze,185,50,4,3
+5,Transform,Silver,185,114,6,7
+6,Transform,Gold,185,178,7,
+7,Model,Schema,335,50,5,4
+8,Model,Measures,335,114,8,8
+9,Model,RLS,335,178,8,
+10,Release,CI/CD,485,50,9,9
+11,Release,Load test,485,114,11,
+12,Release,Signoff,485,178,12,

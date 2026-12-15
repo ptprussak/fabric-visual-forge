@@ -1,0 +1,8 @@
+NOV 22, 2026 VALIDATION EVIDENCE
+Catalog 105 patterns / 119 technique atoms / 58 creator entries; unique IDs and names validated.
+Quadrant 12 payers: denominator reconciliation passed; benchmarks consistent.
+Butterfly 5 stages: monotonic cohort stages and signed/positive rate consistency passed.
+Streamgraph 60 rows: month/channel uniqueness and monthly total reconciliation passed.
+Three original Vega-Lite JSON documents parsed and mapped to Deneb dataset; NOT rendered in Power BI.
+Chromium Playwright: tabs, six filter/representation modes, SVG generation, data table, catalog filtering, and console errors checked (zero page errors).
+Caveat: no Power BI Desktop/Service/Embedded execution, RLS, performance or accessibility audit.

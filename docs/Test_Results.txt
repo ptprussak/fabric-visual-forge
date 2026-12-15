@@ -1,0 +1,61 @@
+VisualForge 0.1.0 — tests executed 2026-12-14
+Node 22.16.0; TypeScript 5.8.3; local compiled static frontend.
+
+> visualforge-rayfin@0.1.0 build
+> node scripts/build.mjs
+
+Built static frontend: dist/
+
+> visualforge-rayfin@0.1.0 test
+> node --test tests/registry.test.mjs
+
+TAP version 13
+# Subtest: snapshot import and unique keys
+ok 1 - snapshot import and unique keys
+  ---
+  duration_ms: 4.443447
+  type: 'test'
+  ...
+# Subtest: preserve source file bytes, link integrity
+ok 2 - preserve source file bytes, link integrity
+  ---
+  duration_ms: 33.462281
+  type: 'test'
+  ...
+# Subtest: independent filters intersect
+ok 3 - independent filters intersect
+  ---
+  duration_ms: 12.417379
+  type: 'test'
+  ...
+# Subtest: agent manifest preserves recipes, sources, links and guardrails
+ok 4 - agent manifest preserves recipes, sources, links and guardrails
+  ---
+  duration_ms: 1.53037
+  type: 'test'
+  ...
+# Subtest: lab copies have restrictive policy and previews exist
+ok 5 - lab copies have restrictive policy and previews exist
+  ---
+  duration_ms: 3.348341
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 237.812716
+PASS loopback HTTP client verified index, app modules, CSS, registry, SVG, lab and downloadable asset.
+Chromium (actual compiled JS/CSS with test-only in-memory transport shim, direct navigation blocked):
+PASS 119 pattern gallery + desktop screenshot
+PASS combined filters, comparison and downloaded agent manifest
+PASS pattern detail, source asset and field contract
+PASS creator technique search, video link and details
+PASS isolated December 13 lab opens (not full lab interaction suite)
+PASS asset discrepancy disclosed
+PASS narrow viewport and no uncaught JS errors in exercised paths
+NOT TESTED: Rayfin CLI validation, provisioning, Fabric SSO/hosting, actual Desktop/Service/Embedded, Deneb runtime, full accessibility and all legacy demo interactions.

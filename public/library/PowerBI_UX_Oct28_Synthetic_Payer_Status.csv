@@ -1,0 +1,10 @@
+PayerID,Payer,Period,AssignedCases,ResolvedCases,PracticeCount,ServiceOffice
+P01,Cedar Health,2026-10,182,133,5,New York
+P02,River Blue,2026-10,136,119,4,Boston
+P03,MetroCare,2026-10,218,142,6,Philadelphia
+P04,Apex Plus,2026-10,94,82,2,New York
+P05,Union Preferred,2026-10,153,93,4,Newark
+P06,Valley Group,2026-10,118,106,3,Albany
+P07,NorthStar Health,2026-10,206,142,5,Hartford
+P08,Bay Choice,2026-10,75,59,2,Boston
+P09,Eastline Health,2026-10,127,97,3,New York

@@ -1,0 +1,61 @@
+ComboKey,ComboLabel,ComboRank,ComboCount,Reason,ReasonIndex,Member,FirstMember,LastMember,Primary
+01,Eligibility,1,148,Eligibility,0,1,Eligibility,Eligibility,1
+01,Eligibility,1,148,Authorization,1,0,Eligibility,Eligibility,0
+01,Eligibility,1,148,Coding,2,0,Eligibility,Eligibility,0
+01,Eligibility,1,148,Timely filing,3,0,Eligibility,Eligibility,0
+01,Eligibility,1,148,Duplicate,4,0,Eligibility,Eligibility,0
+02,Coding,2,138,Eligibility,0,0,Coding,Coding,1
+02,Coding,2,138,Authorization,1,0,Coding,Coding,0
+02,Coding,2,138,Coding,2,1,Coding,Coding,0
+02,Coding,2,138,Timely filing,3,0,Coding,Coding,0
+02,Coding,2,138,Duplicate,4,0,Coding,Coding,0
+03,Authorization,3,108,Eligibility,0,0,Authorization,Authorization,1
+03,Authorization,3,108,Authorization,1,1,Authorization,Authorization,0
+03,Authorization,3,108,Coding,2,0,Authorization,Authorization,0
+03,Authorization,3,108,Timely filing,3,0,Authorization,Authorization,0
+03,Authorization,3,108,Duplicate,4,0,Authorization,Authorization,0
+04,Timely filing,4,102,Eligibility,0,0,Timely filing,Timely filing,1
+04,Timely filing,4,102,Authorization,1,0,Timely filing,Timely filing,0
+04,Timely filing,4,102,Coding,2,0,Timely filing,Timely filing,0
+04,Timely filing,4,102,Timely filing,3,1,Timely filing,Timely filing,0
+04,Timely filing,4,102,Duplicate,4,0,Timely filing,Timely filing,0
+05,Duplicate,5,64,Eligibility,0,0,Duplicate,Duplicate,1
+05,Duplicate,5,64,Authorization,1,0,Duplicate,Duplicate,0
+05,Duplicate,5,64,Coding,2,0,Duplicate,Duplicate,0
+05,Duplicate,5,64,Timely filing,3,0,Duplicate,Duplicate,0
+05,Duplicate,5,64,Duplicate,4,1,Duplicate,Duplicate,0
+06,Eligibility + Authorization,6,62,Eligibility,0,1,Eligibility,Authorization,1
+06,Eligibility + Authorization,6,62,Authorization,1,1,Eligibility,Authorization,0
+06,Eligibility + Authorization,6,62,Coding,2,0,Eligibility,Authorization,0
+06,Eligibility + Authorization,6,62,Timely filing,3,0,Eligibility,Authorization,0
+06,Eligibility + Authorization,6,62,Duplicate,4,0,Eligibility,Authorization,0
+07,Eligibility + Coding,7,61,Eligibility,0,1,Eligibility,Coding,1
+07,Eligibility + Coding,7,61,Authorization,1,0,Eligibility,Coding,0
+07,Eligibility + Coding,7,61,Coding,2,1,Eligibility,Coding,0
+07,Eligibility + Coding,7,61,Timely filing,3,0,Eligibility,Coding,0
+07,Eligibility + Coding,7,61,Duplicate,4,0,Eligibility,Coding,0
+08,Eligibility + Timely filing,8,35,Eligibility,0,1,Eligibility,Timely filing,1
+08,Eligibility + Timely filing,8,35,Authorization,1,0,Eligibility,Timely filing,0
+08,Eligibility + Timely filing,8,35,Coding,2,0,Eligibility,Timely filing,0
+08,Eligibility + Timely filing,8,35,Timely filing,3,1,Eligibility,Timely filing,0
+08,Eligibility + Timely filing,8,35,Duplicate,4,0,Eligibility,Timely filing,0
+09,Authorization + Coding,9,33,Eligibility,0,0,Authorization,Coding,1
+09,Authorization + Coding,9,33,Authorization,1,1,Authorization,Coding,0
+09,Authorization + Coding,9,33,Coding,2,1,Authorization,Coding,0
+09,Authorization + Coding,9,33,Timely filing,3,0,Authorization,Coding,0
+09,Authorization + Coding,9,33,Duplicate,4,0,Authorization,Coding,0
+10,Eligibility + Authorization + Coding,10,30,Eligibility,0,1,Eligibility,Coding,1
+10,Eligibility + Authorization + Coding,10,30,Authorization,1,1,Eligibility,Coding,0
+10,Eligibility + Authorization + Coding,10,30,Coding,2,1,Eligibility,Coding,0
+10,Eligibility + Authorization + Coding,10,30,Timely filing,3,0,Eligibility,Coding,0
+10,Eligibility + Authorization + Coding,10,30,Duplicate,4,0,Eligibility,Coding,0
+11,Authorization + Timely filing,11,22,Eligibility,0,0,Authorization,Timely filing,1
+11,Authorization + Timely filing,11,22,Authorization,1,1,Authorization,Timely filing,0
+11,Authorization + Timely filing,11,22,Coding,2,0,Authorization,Timely filing,0
+11,Authorization + Timely filing,11,22,Timely filing,3,1,Authorization,Timely filing,0
+11,Authorization + Timely filing,11,22,Duplicate,4,0,Authorization,Timely filing,0
+12,Coding + Timely filing,12,20,Eligibility,0,0,Coding,Timely filing,1
+12,Coding + Timely filing,12,20,Authorization,1,0,Coding,Timely filing,0
+12,Coding + Timely filing,12,20,Coding,2,1,Coding,Timely filing,0
+12,Coding + Timely filing,12,20,Timely filing,3,1,Coding,Timely filing,0
+12,Coding + Timely filing,12,20,Duplicate,4,0,Coding,Timely filing,0

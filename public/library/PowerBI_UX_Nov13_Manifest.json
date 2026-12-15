@@ -1,0 +1,525 @@
+{"provenance": "The recorded sizes and hashes describe the historical November 13 batch. Use public/data/registry.json for checksums of the anonymized release.",
+  "reviewed": "2026-11-13",
+  "data": "Synthetic only; KPI observations 2023-11 to 2026-10",
+  "prior_file_count": 90,
+  "catalog_patterns": 97,
+  "technique_atoms": 95,
+  "creators": 51,
+  "files": [
+    {
+      "name": "PowerBI_Deneb_Aligned_Cumulative_Gap_Starter.json",
+      "size": 3004,
+      "sha256": "80ba6f046986ac65cf6c16e9b2e670a4df0d9a0b083c1732b2217e04f3be09ca"
+    },
+    {
+      "name": "PowerBI_Deneb_Barcode_Starter.json",
+      "size": 1134,
+      "sha256": "9401d2949e8644893019096305f06791521a90488942c9392b5f1587a269d328"
+    },
+    {
+      "name": "PowerBI_Deneb_Binned_Density_Starter.json",
+      "size": 2520,
+      "sha256": "aac7e3a546b19f2d1f171ee2ef9c8defe0f3ba27e19a0bdafa8bd051c85655dc"
+    },
+    {
+      "name": "PowerBI_Deneb_Censored_Payment_Curve_Starter.json",
+      "size": 1742,
+      "sha256": "c53b5a385c2557ecf1a00e81e07918172b0f4cf7d7dab1e63114f90ba6d701e4"
+    },
+    {
+      "name": "PowerBI_Deneb_Claim_Sequence_Fingerprint_Starter.json",
+      "size": 6777,
+      "sha256": "dc2a91c869efa85e60b8ec40a56fceb030f88022fd08863878d399691b6f55cb"
+    },
+    {
+      "name": "PowerBI_Deneb_Cohort_Correlation_Matrix_Starter.json",
+      "size": 3888,
+      "sha256": "cba60f96bbdf3f2b4e0461c8255fd3b118729771e765f564deeb56a638e61d1f"
+    },
+    {
+      "name": "PowerBI_Deneb_Collection_Forecast_Fan_Starter.json",
+      "size": 3976,
+      "sha256": "07e46d46e161b81ee20657adf8087d518716b332dbb9c6dd3f1021de05b09d23"
+    },
+    {
+      "name": "PowerBI_Deneb_Dual_Metric_Heatmap.json",
+      "size": 3557,
+      "sha256": "ea2154704961fa7563e521b388fb3333765688040798529d35dcd6ab960a265d"
+    },
+    {
+      "name": "PowerBI_Deneb_Exact_Intersections_Starter.json",
+      "size": 3881,
+      "sha256": "62ab176035a1c1e3bcdab94aa4bce0bc0752ccc1d07570d763bac2b66379ffb8"
+    },
+    {
+      "name": "PowerBI_Deneb_Hover_Spotlight_Starter.json",
+      "size": 3444,
+      "sha256": "0dab74b13667754b40222afa361950936f9c92e0b01add1916adc37baabefc4c"
+    },
+    {
+      "name": "PowerBI_Deneb_Investment_Tradeoff_Starter.json",
+      "size": 2054,
+      "sha256": "d929b9958dd2cc07358b8898bc03633ca0ea6bf09a96ad3e3605250062e57f30"
+    },
+    {
+      "name": "PowerBI_Deneb_Likert_Readiness_Starter.json",
+      "size": 3164,
+      "sha256": "d148b466c848523276bdf5c13e2307daae8bb9d99ff71b522732380f6f729777"
+    },
+    {
+      "name": "PowerBI_Deneb_Milestone_Swimlane_Starter.json",
+      "size": 2932,
+      "sha256": "a701d3b5e72da8064c3f21af3562e463a8fa787206e63964b1481ba6fb4e6199"
+    },
+    {
+      "name": "PowerBI_Deneb_Peer_Diverging_Bars.json",
+      "size": 4346,
+      "sha256": "dfc13b34deb7057e6e0242184cc9464cb17dbc35a3a9f506c64b52bedff4416d"
+    },
+    {
+      "name": "PowerBI_Deneb_Radial_Seasonality_Starter.json",
+      "size": 2393,
+      "sha256": "3de1621e878c20a125a934c1c851368c49fa75ab7cd1e6a10975ec9780442a63"
+    },
+    {
+      "name": "PowerBI_Deneb_Reconciled_Statement_Starter.json",
+      "size": 3032,
+      "sha256": "caf2a3f2f000ae6cf3662d4913bddeff41bda64f23be5920c04ceb76b868ae45"
+    },
+    {
+      "name": "PowerBI_Deneb_Workpack_Skyline_Starter.json",
+      "size": 3851,
+      "sha256": "89162cac06f6ea448f1dc32e3e1c56a9f580dbe4f58821ec75131b0a8bc21518"
+    },
+    {
+      "name": "PowerBI_Fabric_Readiness_Likert_Synthetic.csv",
+      "size": 2489,
+      "sha256": "8861dd6163d8f3d956d00d013fc475612f93a42033a74e592ada4d362d54b485"
+    },
+    {
+      "name": "PowerBI_Fabric_Workpack_Skyline_Synthetic.csv",
+      "size": 2080,
+      "sha256": "697cd6f5d03f487fd42bd37ec02637c3ebf04ccbd267263f9ed29deaaa9b8230"
+    },
+    {
+      "name": "PowerBI_Travel_Source_TourStyle_Synthetic.csv",
+      "size": 486,
+      "sha256": "208fc7192a1dd4aaae629fcc0bb3705725a802c700c62bb37fdb734d75886993"
+    },
+    {
+      "name": "PowerBI_HTML_Content2_Secure_Tile_Recipe.md",
+      "size": 4491,
+      "sha256": "fc1968363a9670577e33e3aea223c09d028ceb2f2ff6e671cbd948a1333a719b"
+    },
+    {
+      "name": "PowerBI_Hover_Spotlight_Synthetic.csv",
+      "size": 440,
+      "sha256": "472555f1a746962f07e4b4f5d1df3cfbc4f5028ecb15c95e9463ca474d8d9934"
+    },
+    {
+      "name": "PowerBI_Investment_Portfolio_Synthetic.csv",
+      "size": 429,
+      "sha256": "f12968a9b017c4f8eeb65db539b2ffc5867a3b07f4d884948b541dbae1326b0a"
+    },
+    {
+      "name": "PowerBI_Milestone_Swimlane_Synthetic.csv",
+      "size": 580,
+      "sha256": "4f15c61ec2c00ce3f92764574b8b66d981d7a22b2123570f288516e18896b8d8"
+    },
+    {
+      "name": "PowerBI_Peer_Benchmark_Synthetic.csv",
+      "size": 481,
+      "sha256": "4504e44bd00e815d68fb9476d2acb44119a34f728f9c6ac5a9b86b57c4338569"
+    },
+    {
+      "name": "PowerBI_Peer_Comparison_DAX.md",
+      "size": 3273,
+      "sha256": "c7575762141b31fccb94bff80eaaa327157030391adcd2ea45bb39de7878c926"
+    },
+    {
+      "name": "PowerBI_RCM_Aligned_Cumulative_Synthetic.csv",
+      "size": 72655,
+      "sha256": "6e45a5c1c4882b61aac6813afa4e3a148fb66f3051a02b7df7ece1dc1c7e3298"
+    },
+    {
+      "name": "PowerBI_RCM_Aligned_KPI_Summary.csv",
+      "size": 773,
+      "sha256": "e5dd0e3e8c664813e66b8a077544ee9060373a6fb4ec2a4ba227fae39d9359ec"
+    },
+    {
+      "name": "PowerBI_RCM_Claim_Sequence_Synthetic.csv",
+      "size": 19777,
+      "sha256": "954417fd1c6fcb68b59220af4a5d4dff28ba191d6e47b0a31850d7f2a8e9f002"
+    },
+    {
+      "name": "PowerBI_RCM_Collections_Forecast_Synthetic.csv",
+      "size": 3902,
+      "sha256": "4026739ff2cb2758013f26d4291fa7b29721330b8a788ffa0153530500bd59e3"
+    },
+    {
+      "name": "PowerBI_RCM_Correlation_Pairs_Synthetic.csv",
+      "size": 6096,
+      "sha256": "0b752d9159e765775d0d3844edd108a91a9fcc608498f56e2e96dde9303369d2"
+    },
+    {
+      "name": "PowerBI_RCM_Daily_KPI_Synthetic.csv",
+      "size": 83814,
+      "sha256": "2ad437fc9f069db85de054491c46da7efe3c5f4d9e3094675bd57f5f6872c9ac"
+    },
+    {
+      "name": "PowerBI_RCM_Density_Bins_Synthetic.csv",
+      "size": 11602,
+      "sha256": "ced8c74ceecb1d54f13a64e5e053b76b064c41d66233baa02280b01ea0d316ba"
+    },
+    {
+      "name": "PowerBI_RCM_Dual_Heatmap_Synthetic.csv",
+      "size": 2399,
+      "sha256": "5167de433c293277dd95a8bfa0a6eb6cc557f89e6d14d3df9358843bcf433f14"
+    },
+    {
+      "name": "PowerBI_RCM_Intersection_Claims_Synthetic.csv",
+      "size": 45200,
+      "sha256": "9c1461f0f4d76ee31e6a081f0240d7300f71117441861f7dac01f352038866fe"
+    },
+    {
+      "name": "PowerBI_RCM_KPI_Monthly_Synthetic.csv",
+      "size": 7049,
+      "sha256": "b921759ce6d93be46fd839f7acf1506c7afb96502886ec2cf4f067ef743ae5c2"
+    },
+    {
+      "name": "PowerBI_RCM_Metric_Navigator_Prototype.html",
+      "size": 10932,
+      "sha256": "dc2588724e208cf2e2b6e570e63f7611ed4c11ff3e5e0b8467c88f8b8f61b252"
+    },
+    {
+      "name": "PowerBI_RCM_Payment_Survival_Claims_Synthetic.csv",
+      "size": 73840,
+      "sha256": "9bc495947cb973a10f63e4b5f2c19c2acdb76e64a0f81fda5a4e99ec4ff617a4"
+    },
+    {
+      "name": "PowerBI_RCM_Payment_Survival_KM_Synthetic.csv",
+      "size": 7317,
+      "sha256": "57b8397e284ee83de978f5d103d3f260831b652893c5f052c6dcbf2b8f63fd78"
+    },
+    {
+      "name": "PowerBI_RCM_Reconciled_Statement_Synthetic.csv",
+      "size": 2037,
+      "sha256": "7f8182c16b4bfd1d708033c5b5fbe6f81dabfa0992bb0c10b4b4bf119b488a02"
+    },
+    {
+      "name": "PowerBI_RCM_Seasonality_Synthetic.csv",
+      "size": 1242,
+      "sha256": "52e799442bf888647ddb3c19e6e43c7523841b4675f692afa1c314775292a0e2"
+    },
+    {
+      "name": "PowerBI_RCM_UX_Compare_Prototype.html",
+      "size": 24885,
+      "sha256": "650d9754ee174756783ab3dbfbcb8edde4e81f74dfe254b29042677168e270f5"
+    },
+    {
+      "name": "PowerBI_RCM_Upset_Intersections_Synthetic.csv",
+      "size": 4323,
+      "sha256": "be9f439d78232632a23e7ea8a2394965dccdf3272c269b1498c301769f154204"
+    },
+    {
+      "name": "PowerBI_UX_Nov01_Research_and_Reproduction.md",
+      "size": 7095,
+      "sha256": "52da53408f7e2e6066e6f19c1dfa0d70e2878ab47a2ae8a7a1c88a9b80eadd13"
+    },
+    {
+      "name": "PowerBI_UX_Nov04_Density_Compare_Demo.html",
+      "size": 41354,
+      "sha256": "cb4ed8e216a51edd38725de94f7aa59498ef6c2f3c948698f2497f1f0aac7da0"
+    },
+    {
+      "name": "PowerBI_UX_Nov04_Research_and_Reproduction.md",
+      "size": 7656,
+      "sha256": "510a2074f551fe890dbc6c71de290017cc4bafd14bb503a6aa02487316b38f8b"
+    },
+    {
+      "name": "PowerBI_UX_Nov06_Comparison_Data.json",
+      "size": 38720,
+      "sha256": "bea366f42e516a5ae600308b613450b5f54ab51ef4b80b99ec138adfb91f7073"
+    },
+    {
+      "name": "PowerBI_UX_Nov06_Research_and_Reproduction.md",
+      "size": 11117,
+      "sha256": "30f12cfb0e1fd92dc15b9fb09fee8fbe20d19ab2a1730cb0665f6b6a4b1e4cca"
+    },
+    {
+      "name": "PowerBI_UX_Nov06_Visual_Compare_Demo.html",
+      "size": 44934,
+      "sha256": "74bb5c408de463b9c53b8b3d16c4d5656450a06f7784447c0677461de6760f0b"
+    },
+    {
+      "name": "PowerBI_UX_Nov06_Visual_Compare_Preview.png",
+      "size": 382854,
+      "sha256": "78bb82611892fcb14a720181344ec12711a3fc74c222a9431c171259c693149b"
+    },
+    {
+      "name": "PowerBI_UX_Nov08_Demo_Preview.png",
+      "size": 281069,
+      "sha256": "ddf748436103cae72c0ced68a090e4760ffd038a7dfe768fe95c268c77aef93a"
+    },
+    {
+      "name": "PowerBI_UX_Nov08_Research_and_Implementation.md",
+      "size": 7785,
+      "sha256": "cbdc76d7eb033ac840f420775d675b529b7896341dce2fa207cbb469b94a829b"
+    },
+    {
+      "name": "PowerBI_UX_Nov08_Visual_Compare_Demo.html",
+      "size": 25624,
+      "sha256": "ac87724811990b5e9268c667cca30ba3f8bde4731f55faa20a74614f3ec934c9"
+    },
+    {
+      "name": "PowerBI_UX_Nov11_Comparative_KPI_Demo.html",
+      "size": 107529,
+      "sha256": "07cb1deda84cf393ecb0af26cb343cfb760feedf609c8df8a1065b1726a6284f"
+    },
+    {
+      "name": "PowerBI_UX_Nov11_DAX_Measures.md",
+      "size": 7290,
+      "sha256": "6fc2912427f8569f0cd1d36a35e5e4f8dbf520e7c07abf494eb0cf13135c7c65"
+    },
+    {
+      "name": "PowerBI_UX_Nov11_Research_and_Reproduction.md",
+      "size": 5281,
+      "sha256": "8b1c890b6a53d1772d4504fde9a653a3ccbae053cf45d73497c9044d8b656efe"
+    },
+    {
+      "name": "PowerBI_UX_Nov13_Catalog_Preview.png",
+      "size": 137194,
+      "sha256": "76d84f36b22b4f099b0f238d7110e217256d64fc42fbadbb630fbce22d010bc3"
+    },
+    {
+      "name": "PowerBI_UX_Nov13_Chord_Preview.png",
+      "size": 201476,
+      "sha256": "2a69e3d080ab2bc957480cd14cc264f22ac554e238e9972198a6ebb741ad08d2"
+    },
+    {
+      "name": "PowerBI_UX_Nov13_Comparison_Demo.html",
+      "size": 32383,
+      "sha256": "41acce1408c1dede9ac747ce501720a76d2c2d571f2e6d8503cf0485b650b22b"
+    },
+    {
+      "name": "PowerBI_UX_Nov13_Correlation_Preview.png",
+      "size": 166882,
+      "sha256": "4281cce360dc16a51ce610481a34be53ff8301acea106acc7c6b79999b7c6e92"
+    },
+    {
+      "name": "PowerBI_UX_Nov13_Research_and_Reproduction.md",
+      "size": 7305,
+      "sha256": "25ec0f6c5cb0046087859a1fb915b9cf3ef9a7d7125b6b40507685dcaad1aced"
+    },
+    {
+      "name": "PowerBI_UX_Oct18_Native_Reproduction_Recipes.md",
+      "size": 9929,
+      "sha256": "bfe2cf3007e6181bddaf822aa479b612c70e30d66b9de3e381602ae1d47b59ad"
+    },
+    {
+      "name": "PowerBI_UX_Oct18_Research_Notes.md",
+      "size": 5319,
+      "sha256": "ca23653597b22e0b60e62179b60389dfe623a071ba3382475b879aa79fd3bd5b"
+    },
+    {
+      "name": "PowerBI_UX_Oct21_Research_Brief.md",
+      "size": 5379,
+      "sha256": "de5c263debe55df2472ff46dd13f4699758fee9bab789d2d78b933d410f08073"
+    },
+    {
+      "name": "PowerBI_UX_Oct23_Native_SVG_and_BoxPlot_Recipes.md",
+      "size": 7046,
+      "sha256": "ac2bb42c6eac3b311c9db47423a27c98ea687d3fd39ca61ed76c010d9640ecdc"
+    },
+    {
+      "name": "PowerBI_UX_Oct23_Research_Brief.md",
+      "size": 4461,
+      "sha256": "7ce9db241c0d3f9bdbe586fe618f7ed94f440373378e25a75a92b7e1c21150ed"
+    },
+    {
+      "name": "PowerBI_UX_Oct25_Research_Brief.md",
+      "size": 7776,
+      "sha256": "dd5692a20d2e61db4f0d318d8f39ef7d23b822b97afc7cce9ea7f3240baceff2"
+    },
+    {
+      "name": "PowerBI_UX_Oct28_Native_SVG_Rail_Recipe.md",
+      "size": 5940,
+      "sha256": "0c33ef2225565ff3cb505cf4efa26fa322736cdd3ea6ee5ca5439fe6b576e6b1"
+    },
+    {
+      "name": "PowerBI_UX_Oct28_Research_Brief.md",
+      "size": 7216,
+      "sha256": "672c590e1b4dba5520275c1c99d413b5424c64d8e7b8ff0984777841730715ee"
+    },
+    {
+      "name": "PowerBI_UX_Oct28_Synthetic_Payer_Status.csv",
+      "size": 463,
+      "sha256": "22cb279ed917505c8906bf308d9c17000df57095ed8406796f697d3dc0026c0e"
+    },
+    {
+      "name": "PowerBI_UX_Oct28_Visual_Compare_Demo.html",
+      "size": 11460,
+      "sha256": "a2c286aff89eb4bcf8b7821aa08bb5cee5fd442ee7f8010c5b0ca6f63324dc17"
+    },
+    {
+      "name": "PowerBI_UX_Oct30_Compare_Demo.html",
+      "size": 9544,
+      "sha256": "ecd5576c6c9428008c9b0e710cf9899935faf45b05473eaf28a490906219aef9"
+    },
+    {
+      "name": "PowerBI_UX_Oct30_Research_and_Implementation.md",
+      "size": 6033,
+      "sha256": "1f7ea0f79f448471cb6ce36bbdb57bc5bab725495b6c4e088a8a5957cde7f449"
+    },
+    {
+      "name": "PowerBI_UX_Toolbox_Implementation_Notes.md",
+      "size": 7493,
+      "sha256": "36f197c59a0e2a0ccb4a12f1f001c1ade32da3bac805b7b4fcc617f3c3385e07"
+    },
+    {
+      "name": "PowerBI_UX_Toolbox_Nov01_README.md",
+      "size": 832,
+      "sha256": "30c94b451ec2c4f04d1da9e6591012cdc349f7d5a45edfb12f696c9d897933ae"
+    },
+    {
+      "name": "PowerBI_UX_Toolbox_Nov04_README.md",
+      "size": 725,
+      "sha256": "810560f4010ca940573881c4b35b947a9243b009e16d08a75126d4447669836f"
+    },
+    {
+      "name": "PowerBI_UX_Toolbox_Nov06_README.md",
+      "size": 1252,
+      "sha256": "20c1a8642837771a9379f5dc9e5656c70f5373108d8af1e29be4bcc2c24da54a"
+    },
+    {
+      "name": "PowerBI_UX_Toolbox_Nov08_README.md",
+      "size": 880,
+      "sha256": "d1b910522cc2a2c3f5cfdac6961f719bb58f8e9d00841f7f4febafccadbe263d"
+    },
+    {
+      "name": "PowerBI_UX_Toolbox_Nov11_README.md",
+      "size": 1750,
+      "sha256": "863ac3789172cc4e7cd78fdfa1208f0a45f6f72abcefc1b6a9c3bd0d1a80f22c"
+    },
+    {
+      "name": "PowerBI_UX_Toolbox_Nov13_README.md",
+      "size": 661,
+      "sha256": "55a8d3bdce94cbacb9e3401d81f7289dac068b7c937001f35b5dace19332181a"
+    },
+    {
+      "name": "PowerBI_UX_Toolbox_Oct18_README.md",
+      "size": 1880,
+      "sha256": "a1a6832250b4d7b8817a49a7b1adb5e6c76dd9f7f2410e42f30774dd23c78f72"
+    },
+    {
+      "name": "PowerBI_UX_Toolbox_Oct21_README.md",
+      "size": 2144,
+      "sha256": "aae74d164c3439f908915d24265e5e69c0b9c70641780759a75c6b9528226a95"
+    },
+    {
+      "name": "PowerBI_UX_Toolbox_Oct23_README.md",
+      "size": 2316,
+      "sha256": "b0e660f8e6fbb56ab33c312f1ff9ef96c58491b6079d19fd2ac5ee5b6cc2ffc9"
+    },
+    {
+      "name": "PowerBI_UX_Toolbox_Oct25_README.md",
+      "size": 3130,
+      "sha256": "023ec637f3a769a6bd874b4d998de2072790d8e2e81b7f207f8a0896f13ddd8e"
+    },
+    {
+      "name": "PowerBI_UX_Toolbox_Oct28_README.md",
+      "size": 3543,
+      "sha256": "5f476bc93289953aa1d22053f02b53b24565937c0bbfa2d4fc2699bd312e61dc"
+    },
+    {
+      "name": "PowerBI_UX_Toolbox_Oct30_README.md",
+      "size": 866,
+      "sha256": "1f72769038d1411b98a7c3365e27d17b772c36de595f8ea66c09331d3169bb88"
+    },
+    {
+      "name": "PowerBI_Visual_UX_Catalog.html",
+      "size": 506844,
+      "sha256": "3ebb8578e2a0dc9f140af449d8267c8063697b1b0a089d704ef961fdec15d459"
+    },
+    {
+      "name": "PowerBI_Visual_UX_Catalog.json",
+      "size": 419988,
+      "sha256": "e05a1ce80e66ba8252ee656a7484a2b81bf8745c4840dc084ea4adbb4d2d5ca8"
+    },
+    {
+      "name": "PowerBI_Visual_UX_Patterns.csv",
+      "size": 117892,
+      "sha256": "2b2784f65dc4101cc0d98e449464056bce5909e3975592d573dce216025115fc"
+    },
+    {
+      "name": "build_density_demo.py",
+      "size": 8600,
+      "sha256": "d9cef6a77644eb966d91f37df78fe4e3163788d1f3dfacd4761eb756b15a4642"
+    },
+    {
+      "name": "build_nov06.py",
+      "size": 10442,
+      "sha256": "3e3559295624f854c126723902dc082737d8ecc2b716ab160209c74ab872d5f3"
+    },
+    {
+      "name": "build_nov06_demo.py",
+      "size": 19667,
+      "sha256": "f7a160edd590240580fca2b482fd4454be49b1ce7876591412f7dcd240071a78"
+    },
+    {
+      "name": "build_nov08.py",
+      "size": 24707,
+      "sha256": "6eec1c1733a80f4ce8a6b0d799adbfe66c572666a146221af326baacfce2af35"
+    },
+    {
+      "name": "build_nov11.py",
+      "size": 19675,
+      "sha256": "3a1c9521367032b5a2bdd393e136b929f35b9b66d2e4df6a52d88d82f0944ee7"
+    },
+    {
+      "name": "build_nov11_demo.py",
+      "size": 14077,
+      "sha256": "f9aea7cb7b64a260b7c98636161a618c517628e9f02b6e6cf8449d57550a658b"
+    },
+    {
+      "name": "build_nov13.py",
+      "size": 25521,
+      "sha256": "535195564d1711af3a41524a1a3e09ac10dd4c00a367ebb192b4c1dac3d33716"
+    },
+    {
+      "name": "build_nov13_demo.py",
+      "size": 15729,
+      "sha256": "f13b7d12cdd96d7358e6174ff21c2428e50fa05ab13d41f4ddd810ef1dc64ddd"
+    },
+    {
+      "name": "finish_nov08.py",
+      "size": 22883,
+      "sha256": "5f8c6ca04f8bd9816f4db27d88840c7c4017952657cc1c858606ef68ec792aea"
+    },
+    {
+      "name": "nov11_catalog_screenshot.png",
+      "size": 128984,
+      "sha256": "93f9dbff3c63060efb45429e9a6b036653b8184a4937b1e9256ceeb4569acb3a"
+    },
+    {
+      "name": "nov11_demo_screenshot.png",
+      "size": 359897,
+      "sha256": "a9b4b9271fc6353dfc2d14610bac1d239322bc8ff8e2b3d76ac0d3ef18e59b07"
+    },
+    {
+      "name": "patch_nov11.py",
+      "size": 4331,
+      "sha256": "9a5f4f8aedce849c6bd19ab76fbfae7699fcf5c67e06d49b074c425e4febc1cd"
+    },
+    {
+      "name": "render_powerbi_catalog.py",
+      "size": 58688,
+      "sha256": "828967a03e88ad5a69541ae8cce2ecea862916d66dccbfea1859b13c4eb1737e"
+    },
+    {
+      "name": "test_browser.py",
+      "size": 2090,
+      "sha256": "cc246aad81ef1057147f7e04c2478f4fefee084896cfeb5a681b48c688444a10"
+    }
+  ]
+}

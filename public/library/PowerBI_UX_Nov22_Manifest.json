@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-22",
+  "base_package": "PowerBI_UX_Toolbox_2026-11-20.zip",
+  "counts": {
+    "patterns": 105,
+    "technique_atoms": 119,
+    "creators": 58
+  },
+  "new_patterns": [
+    "PBI-UX-103",
+    "PBI-UX-104",
+    "PBI-UX-105"
+  ],
+  "new_techniques": [
+    "PBI-TIP-112",
+    "PBI-TIP-113",
+    "PBI-TIP-114",
+    "PBI-TIP-115",
+    "PBI-TIP-116",
+    "PBI-TIP-117",
+    "PBI-TIP-118",
+    "PBI-TIP-119"
+  ],
+  "new_creators": [
+    "Marjolein Opsteegh",
+    "Iwa Sanjaya / PowerBibliothek",
+    "Jonathan Moeyersons",
+    "Ruben Van de Voorde / Tabular Editor"
+  ],
+  "files_added": [
+    "PowerBI_Deneb_Nov22_Dynamic_Risk_Quadrant_Starter.json",
+    "PowerBI_Deneb_Nov22_Travel_Butterfly_Starter.json",
+    "PowerBI_Deneb_Nov22_Centered_Streamgraph_Starter.json",
+    "PowerBI_UX_Nov22_RCM_Quadrant_Synthetic.csv",
+    "PowerBI_UX_Nov22_Travel_Butterfly_Synthetic.csv",
+    "PowerBI_UX_Nov22_Travel_Streamgraph_Synthetic.csv",
+    "PowerBI_UX_Nov22_Three_Style_Compare_Demo.html",
+    "PowerBI_UX_Nov22_Native_Design_Recipes.md",
+    "PowerBI_UX_Nov22_Research_and_Priorities.md",
+    "PowerBI_UX_Nov22_Manifest.json",
+    "PowerBI_UX_Toolbox_Nov22_README.md"
+  ],
+  "testing": "Local static and Chromium smoke tests; actual Power BI rendering not tested"
+}

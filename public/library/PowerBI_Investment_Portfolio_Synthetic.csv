@@ -1,0 +1,8 @@
+id,name,cost,value,risk,growth,area
+A,Denial edit automation,2.1,3.8,0.22,False,RCM
+B,Payer contract intelligence,1.45,2.9,0.25,False,RCM
+C,Data quality / reconciliation,0.95,1.7,0.15,False,Platform
+D,New specialty onboarding,2.8,5.3,0.43,True,Growth
+E,Operational AI copilot pilot,1.3,2.5,0.47,True,Growth
+F,Self-service analytics portal,1.15,2.0,0.33,True,Growth
+G,CDC refresh modernization,1.5,2.1,0.16,False,Platform

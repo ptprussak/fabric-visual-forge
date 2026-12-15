@@ -1,0 +1,234 @@
+{
+  "$schema": "https://vega.github.io/schema/vega/v6.json",
+  "description": "Independent Vega starter for a Deneb internal hierarchical bar drill; requires a single ordered synthetic hierarchy matching NodeID/ParentID/NodeLabel/ClaimCount. Browser-based drill is local only, not Power BI page cross-filtering; Power BI behavior untested. A leaf guard prevents drilling into empty nodes but remains untested in Desktop.",
+  "width": 620,
+  "height": 280,
+  "padding": {
+    "left": 145,
+    "right": 70,
+    "top": 56,
+    "bottom": 32
+  },
+  "autosize": {
+    "type": "pad",
+    "resize": true
+  },
+  "signals": [
+    {
+      "name": "activeParent",
+      "value": "root",
+      "on": [
+        {
+          "events": "@drillBar:click",
+          "update": "indata('dataset', 'ParentID', datum.NodeID) ? datum.NodeID : activeParent"
+        },
+        {
+          "events": "@resetControl:click",
+          "update": "'root'"
+        }
+      ]
+    }
+  ],
+  "data": [
+    {
+      "name": "dataset"
+    },
+    {
+      "name": "visibleChildren",
+      "source": "dataset",
+      "transform": [
+        {
+          "type": "filter",
+          "expr": "datum.ParentID === activeParent"
+        }
+      ]
+    }
+  ],
+  "scales": [
+    {
+      "name": "x",
+      "type": "linear",
+      "domain": {
+        "data": "visibleChildren",
+        "field": "ClaimCount"
+      },
+      "range": "width",
+      "zero": true,
+      "nice": true
+    },
+    {
+      "name": "y",
+      "type": "band",
+      "domain": {
+        "data": "visibleChildren",
+        "field": "NodeLabel",
+        "sort": {
+          "op": "sum",
+          "field": "ClaimCount",
+          "order": "descending"
+        }
+      },
+      "range": "height",
+      "padding": 0.2
+    }
+  ],
+  "axes": [
+    {
+      "orient": "bottom",
+      "scale": "x",
+      "grid": true,
+      "tickCount": 5,
+      "title": "Distinct primary-denial claims"
+    },
+    {
+      "orient": "left",
+      "scale": "y",
+      "tickSize": 0,
+      "labelFontSize": 12,
+      "labelLimit": 135
+    }
+  ],
+  "marks": [
+    {
+      "type": "rect",
+      "name": "drillBar",
+      "from": {
+        "data": "visibleChildren"
+      },
+      "encode": {
+        "enter": {
+          "fill": {
+            "value": "#167f9d"
+          },
+          "cursor": {
+            "value": "pointer"
+          },
+          "tooltip": {
+            "signal": "datum.NodeLabel + \": \" + format(datum.ClaimCount, \",\")"
+          }
+        },
+        "update": {
+          "x": {
+            "scale": "x",
+            "value": 0
+          },
+          "x2": {
+            "scale": "x",
+            "field": "ClaimCount"
+          },
+          "y": {
+            "scale": "y",
+            "field": "NodeLabel"
+          },
+          "height": {
+            "scale": "y",
+            "band": 1
+          },
+          "fillOpacity": {
+            "value": 0.84
+          }
+        },
+        "hover": {
+          "fill": {
+            "value": "#d28345"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "from": {
+        "data": "visibleChildren"
+      },
+      "encode": {
+        "enter": {
+          "fontSize": {
+            "value": 12
+          },
+          "fill": {
+            "value": "#21384a"
+          },
+          "align": {
+            "value": "left"
+          },
+          "baseline": {
+            "value": "middle"
+          }
+        },
+        "update": {
+          "x": {
+            "scale": "x",
+            "field": "ClaimCount",
+            "offset": 8
+          },
+          "y": {
+            "scale": "y",
+            "field": "NodeLabel",
+            "band": 0.5
+          },
+          "text": {
+            "signal": "format(datum.ClaimCount, \",\")"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "name": "resetControl",
+      "encode": {
+        "enter": {
+          "x": {
+            "value": 0
+          },
+          "y": {
+            "value": -35
+          },
+          "text": {
+            "value": "↶  Reset to all denial reasons"
+          },
+          "fontSize": {
+            "value": 13
+          },
+          "fill": {
+            "value": "#166d91"
+          },
+          "cursor": {
+            "value": "pointer"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "encode": {
+        "update": {
+          "x": {
+            "value": 610
+          },
+          "y": {
+            "value": -35
+          },
+          "align": {
+            "value": "right"
+          },
+          "fontSize": {
+            "value": 12
+          },
+          "text": {
+            "signal": "'Parent: ' + activeParent"
+          },
+          "fill": {
+            "value": "#51667c"
+          }
+        }
+      }
+    }
+  ],
+  "usermeta": {
+    "category": "independent-starter",
+    "version": "2026-11-15",
+    "source_inspiration": "https://github.com/Giammaria/Vega-Visuals",
+    "powerbi_tested": false,
+    "notes": "This Vega v6 spec uses indata() as a leaf guard, and depends on Deneb exposing dataset and Vega click events. Reset to root; production hierarchy, keyboard and Power BI cross-filtering require test. No Power BI writeback."
+  }
+}

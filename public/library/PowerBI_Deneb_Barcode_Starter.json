@@ -1,0 +1,19 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Independent Power BI Deneb starter for claim posting-lag observations. Requires fields Payer, DaysLag and ClaimKey in the Deneb visual dataset. Prototype only; test in your Power BI tenant.",
+  "data": {"name": "dataset"},
+  "width": "container",
+  "height": {"step": 42},
+  "background": "#ffffff",
+  "encoding": {
+    "x": {"field": "DaysLag", "type": "quantitative", "title": "Payment lag (days)", "scale": {"zero": true}, "axis": {"grid": true, "tickCount": 6}},
+    "y": {"field": "Payer", "type": "nominal", "title": null, "sort": "ascending", "axis": {"labelLimit": 150}},
+    "tooltip": [
+      {"field": "Payer", "type": "nominal"},
+      {"field": "DaysLag", "type": "quantitative", "title": "Lag days", "format": ".1f"},
+      {"field": "ClaimKey", "type": "nominal", "title": "Claim identifier"}
+    ]
+  },
+  "mark": {"type": "tick", "thickness": 2, "size": 21, "opacity": 0.6, "color": "#1e748c"},
+  "config": {"view": {"stroke": null}, "axis": {"labelFontSize": 12, "titleFontSize": 12}, "style": {"cell": {"stroke": "transparent"}}}
+}

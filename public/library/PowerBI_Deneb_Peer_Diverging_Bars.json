@@ -1,0 +1,195 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Independent Vega-Lite starter for Deneb. Use a DAX measure [Denial gap pp] and a benchmark payer slicer. Synthetic preview uses Payer E at 6.40%.",
+  "data": {
+    "name": "dataset"
+  },
+  "width": "container",
+  "height": {
+    "step": 29
+  },
+  "transform": [
+    {
+      "calculate": "datum['Delta pp'] >= 0 ? 'Above peer (worse)' : 'Below peer (better)'",
+      "as": "Direction"
+    },
+    {
+      "calculate": "(datum['Delta pp'] >= 0 ? '+' : '') + format(datum['Delta pp'], '.1f') + ' pp'",
+      "as": "Gap Label"
+    }
+  ],
+  "layer": [
+    {
+      "mark": {
+        "type": "rule",
+        "stroke": "#60788d",
+        "strokeDash": [
+          3,
+          3
+        ],
+        "strokeWidth": 1.25
+      },
+      "encoding": {
+        "x": {
+          "datum": 0,
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "bar",
+        "cornerRadiusEnd": 2,
+        "height": 18
+      },
+      "encoding": {
+        "y": {
+          "field": "Payer",
+          "type": "nominal",
+          "sort": {
+            "field": "Delta pp",
+            "order": "descending"
+          },
+          "axis": {
+            "title": null,
+            "labelLimit": 160,
+            "labelFontSize": 12
+          }
+        },
+        "x": {
+          "field": "Delta pp",
+          "type": "quantitative",
+          "scale": {
+            "zero": true
+          },
+          "axis": {
+            "title": "Denial-rate difference vs selected payer (percentage points)",
+            "labelExpr": "datum.value > 0 ? '+' + datum.value : datum.value",
+            "gridColor": "#e5eaf0"
+          }
+        },
+        "color": {
+          "field": "Direction",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "Below peer (better)",
+              "Above peer (worse)"
+            ],
+            "range": [
+              "#287d7b",
+              "#c05c4e"
+            ]
+          },
+          "legend": null
+        },
+        "tooltip": [
+          {
+            "field": "Payer",
+            "type": "nominal",
+            "title": "Payer"
+          },
+          {
+            "field": "Denial Rate",
+            "type": "quantitative",
+            "format": ".1%",
+            "title": "Denial rate"
+          },
+          {
+            "field": "Claims",
+            "type": "quantitative",
+            "format": ",d",
+            "title": "Eligible claims"
+          },
+          {
+            "field": "Delta pp",
+            "type": "quantitative",
+            "format": "+.2f",
+            "title": "Difference (pp)"
+          },
+          {
+            "field": "Low Volume",
+            "type": "nominal",
+            "title": "Under 500 claims"
+          }
+        ]
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum['Delta pp'] >= 0"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 6,
+        "fontSize": 10,
+        "fontWeight": 600,
+        "color": "#24374a"
+      },
+      "encoding": {
+        "x": {
+          "field": "Delta pp",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "Payer",
+          "type": "nominal",
+          "sort": {
+            "field": "Delta pp",
+            "order": "descending"
+          }
+        },
+        "text": {
+          "field": "Gap Label"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum['Delta pp'] < 0"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "right",
+        "dx": -6,
+        "fontSize": 10,
+        "fontWeight": 600,
+        "color": "#24374a"
+      },
+      "encoding": {
+        "x": {
+          "field": "Delta pp",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "Payer",
+          "type": "nominal",
+          "sort": {
+            "field": "Delta pp",
+            "order": "descending"
+          }
+        },
+        "text": {
+          "field": "Gap Label"
+        }
+      }
+    }
+  ],
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "font": "Segoe UI",
+    "axis": {
+      "labelColor": "#37465b",
+      "titleColor": "#34465a",
+      "labelFontSize": 10,
+      "titleFontSize": 11
+    }
+  }
+}

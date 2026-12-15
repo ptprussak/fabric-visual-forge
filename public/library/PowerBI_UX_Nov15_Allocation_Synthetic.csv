@@ -1,0 +1,9 @@
+Scenario,QueueID,QueueLabel,CapacityUnits,TotalBudget,BaseProductivity,ProjectedClearedClaims
+baseline,elig,Eligibility,3,10,125,433.0
+baseline,auth,Authorization,2,10,110,311.1
+baseline,coding,Coding,3,10,90,311.8
+baseline,timely,Timely filing,2,10,65,183.8
+proposed,elig,Eligibility,4,10,125,500.0
+proposed,auth,Authorization,3,10,110,381.1
+proposed,coding,Coding,2,10,90,254.6
+proposed,timely,Timely filing,1,10,65,130.0

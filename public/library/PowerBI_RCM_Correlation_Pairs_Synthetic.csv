@@ -1,0 +1,109 @@
+Payer,MetricX,MetricY,Correlation,SampleN,IsLowerTriangle,AbsCorrelation
+Northstar Health,Denial rate,Denial rate,1.0,36,1,1.0
+Northstar Health,Denial rate,Rework rate,0.59947,36,1,0.59947
+Northstar Health,Denial rate,Payment lag,0.42541,36,1,0.42541
+Northstar Health,Denial rate,Days in AR,0.70986,36,1,0.70986
+Northstar Health,Denial rate,AR 120+,0.47799,36,1,0.47799
+Northstar Health,Denial rate,NCR,-0.78826,36,1,0.78826
+Northstar Health,Rework rate,Denial rate,0.59947,36,0,0.59947
+Northstar Health,Rework rate,Rework rate,1.0,36,1,1.0
+Northstar Health,Rework rate,Payment lag,0.20789,36,1,0.20789
+Northstar Health,Rework rate,Days in AR,0.57769,36,1,0.57769
+Northstar Health,Rework rate,AR 120+,0.33851,36,1,0.33851
+Northstar Health,Rework rate,NCR,-0.57344,36,1,0.57344
+Northstar Health,Payment lag,Denial rate,0.42541,36,0,0.42541
+Northstar Health,Payment lag,Rework rate,0.20789,36,0,0.20789
+Northstar Health,Payment lag,Payment lag,1.0,36,1,1.0
+Northstar Health,Payment lag,Days in AR,0.43244,36,1,0.43244
+Northstar Health,Payment lag,AR 120+,0.52655,36,1,0.52655
+Northstar Health,Payment lag,NCR,-0.38812,36,1,0.38812
+Northstar Health,Days in AR,Denial rate,0.70986,36,0,0.70986
+Northstar Health,Days in AR,Rework rate,0.57769,36,0,0.57769
+Northstar Health,Days in AR,Payment lag,0.43244,36,0,0.43244
+Northstar Health,Days in AR,Days in AR,1.0,36,1,1.0
+Northstar Health,Days in AR,AR 120+,0.58871,36,1,0.58871
+Northstar Health,Days in AR,NCR,-0.84082,36,1,0.84082
+Northstar Health,AR 120+,Denial rate,0.47799,36,0,0.47799
+Northstar Health,AR 120+,Rework rate,0.33851,36,0,0.33851
+Northstar Health,AR 120+,Payment lag,0.52655,36,0,0.52655
+Northstar Health,AR 120+,Days in AR,0.58871,36,0,0.58871
+Northstar Health,AR 120+,AR 120+,1.0,36,1,1.0
+Northstar Health,AR 120+,NCR,-0.51098,36,1,0.51098
+Northstar Health,NCR,Denial rate,-0.78826,36,0,0.78826
+Northstar Health,NCR,Rework rate,-0.57344,36,0,0.57344
+Northstar Health,NCR,Payment lag,-0.38812,36,0,0.38812
+Northstar Health,NCR,Days in AR,-0.84082,36,0,0.84082
+Northstar Health,NCR,AR 120+,-0.51098,36,0,0.51098
+Northstar Health,NCR,NCR,1.0,36,1,1.0
+MetroCare Plus,Denial rate,Denial rate,1.0,36,1,1.0
+MetroCare Plus,Denial rate,Rework rate,0.50483,36,1,0.50483
+MetroCare Plus,Denial rate,Payment lag,0.5009,36,1,0.5009
+MetroCare Plus,Denial rate,Days in AR,0.64883,36,1,0.64883
+MetroCare Plus,Denial rate,AR 120+,0.45578,36,1,0.45578
+MetroCare Plus,Denial rate,NCR,-0.73983,36,1,0.73983
+MetroCare Plus,Rework rate,Denial rate,0.50483,36,0,0.50483
+MetroCare Plus,Rework rate,Rework rate,1.0,36,1,1.0
+MetroCare Plus,Rework rate,Payment lag,0.44026,36,1,0.44026
+MetroCare Plus,Rework rate,Days in AR,0.4062,36,1,0.4062
+MetroCare Plus,Rework rate,AR 120+,0.18704,36,1,0.18704
+MetroCare Plus,Rework rate,NCR,-0.56338,36,1,0.56338
+MetroCare Plus,Payment lag,Denial rate,0.5009,36,0,0.5009
+MetroCare Plus,Payment lag,Rework rate,0.44026,36,0,0.44026
+MetroCare Plus,Payment lag,Payment lag,1.0,36,1,1.0
+MetroCare Plus,Payment lag,Days in AR,0.43531,36,1,0.43531
+MetroCare Plus,Payment lag,AR 120+,0.57536,36,1,0.57536
+MetroCare Plus,Payment lag,NCR,-0.35652,36,1,0.35652
+MetroCare Plus,Days in AR,Denial rate,0.64883,36,0,0.64883
+MetroCare Plus,Days in AR,Rework rate,0.4062,36,0,0.4062
+MetroCare Plus,Days in AR,Payment lag,0.43531,36,0,0.43531
+MetroCare Plus,Days in AR,Days in AR,1.0,36,1,1.0
+MetroCare Plus,Days in AR,AR 120+,0.38216,36,1,0.38216
+MetroCare Plus,Days in AR,NCR,-0.51596,36,1,0.51596
+MetroCare Plus,AR 120+,Denial rate,0.45578,36,0,0.45578
+MetroCare Plus,AR 120+,Rework rate,0.18704,36,0,0.18704
+MetroCare Plus,AR 120+,Payment lag,0.57536,36,0,0.57536
+MetroCare Plus,AR 120+,Days in AR,0.38216,36,0,0.38216
+MetroCare Plus,AR 120+,AR 120+,1.0,36,1,1.0
+MetroCare Plus,AR 120+,NCR,-0.47201,36,1,0.47201
+MetroCare Plus,NCR,Denial rate,-0.73983,36,0,0.73983
+MetroCare Plus,NCR,Rework rate,-0.56338,36,0,0.56338
+MetroCare Plus,NCR,Payment lag,-0.35652,36,0,0.35652
+MetroCare Plus,NCR,Days in AR,-0.51596,36,0,0.51596
+MetroCare Plus,NCR,AR 120+,-0.47201,36,0,0.47201
+MetroCare Plus,NCR,NCR,1.0,36,1,1.0
+Harbor Select,Denial rate,Denial rate,1.0,36,1,1.0
+Harbor Select,Denial rate,Rework rate,0.72022,36,1,0.72022
+Harbor Select,Denial rate,Payment lag,0.52129,36,1,0.52129
+Harbor Select,Denial rate,Days in AR,0.67568,36,1,0.67568
+Harbor Select,Denial rate,AR 120+,0.69628,36,1,0.69628
+Harbor Select,Denial rate,NCR,-0.7351,36,1,0.7351
+Harbor Select,Rework rate,Denial rate,0.72022,36,0,0.72022
+Harbor Select,Rework rate,Rework rate,1.0,36,1,1.0
+Harbor Select,Rework rate,Payment lag,0.49344,36,1,0.49344
+Harbor Select,Rework rate,Days in AR,0.70495,36,1,0.70495
+Harbor Select,Rework rate,AR 120+,0.8351,36,1,0.8351
+Harbor Select,Rework rate,NCR,-0.61431,36,1,0.61431
+Harbor Select,Payment lag,Denial rate,0.52129,36,0,0.52129
+Harbor Select,Payment lag,Rework rate,0.49344,36,0,0.49344
+Harbor Select,Payment lag,Payment lag,1.0,36,1,1.0
+Harbor Select,Payment lag,Days in AR,0.5526,36,1,0.5526
+Harbor Select,Payment lag,AR 120+,0.41768,36,1,0.41768
+Harbor Select,Payment lag,NCR,-0.47429,36,1,0.47429
+Harbor Select,Days in AR,Denial rate,0.67568,36,0,0.67568
+Harbor Select,Days in AR,Rework rate,0.70495,36,0,0.70495
+Harbor Select,Days in AR,Payment lag,0.5526,36,0,0.5526
+Harbor Select,Days in AR,Days in AR,1.0,36,1,1.0
+Harbor Select,Days in AR,AR 120+,0.71822,36,1,0.71822
+Harbor Select,Days in AR,NCR,-0.72739,36,1,0.72739
+Harbor Select,AR 120+,Denial rate,0.69628,36,0,0.69628
+Harbor Select,AR 120+,Rework rate,0.8351,36,0,0.8351
+Harbor Select,AR 120+,Payment lag,0.41768,36,0,0.41768
+Harbor Select,AR 120+,Days in AR,0.71822,36,0,0.71822
+Harbor Select,AR 120+,AR 120+,1.0,36,1,1.0
+Harbor Select,AR 120+,NCR,-0.65097,36,1,0.65097
+Harbor Select,NCR,Denial rate,-0.7351,36,0,0.7351
+Harbor Select,NCR,Rework rate,-0.61431,36,0,0.61431
+Harbor Select,NCR,Payment lag,-0.47429,36,0,0.47429
+Harbor Select,NCR,Days in AR,-0.72739,36,0,0.72739
+Harbor Select,NCR,AR 120+,-0.65097,36,0,0.65097
+Harbor Select,NCR,NCR,1.0,36,1,1.0

@@ -1,0 +1,140 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Independent project-milestone swimlane starter; sample csv contract is required; not Desktop-validated.",
+  "data": {
+    "name": "dataset"
+  },
+  "width": "container",
+  "height": {
+    "step": 68
+  },
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelFontSize": 11,
+      "titleFontSize": 11
+    },
+    "text": {
+      "fontSize": 10
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "rule",
+        "stroke": "#A7B8C9",
+        "strokeWidth": 2
+      },
+      "encoding": {
+        "y": {
+          "field": "ProjectName",
+          "type": "nominal",
+          "sort": "ascending",
+          "axis": {
+            "title": null,
+            "labelLimit": 210
+          }
+        },
+        "x": {
+          "aggregate": "min",
+          "field": "MilestoneDate",
+          "type": "temporal",
+          "axis": {
+            "title": "Milestone date",
+            "format": "%b %Y",
+            "labelAngle": 0
+          }
+        },
+        "x2": {
+          "aggregate": "max",
+          "field": "MilestoneDate"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "size": 155,
+        "stroke": "#FFFFFF",
+        "strokeWidth": 1.5
+      },
+      "encoding": {
+        "x": {
+          "field": "MilestoneDate",
+          "type": "temporal"
+        },
+        "y": {
+          "field": "ProjectName",
+          "type": "nominal",
+          "sort": "ascending"
+        },
+        "color": {
+          "field": "Stage",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "Design",
+              "Quality",
+              "Release"
+            ],
+            "range": [
+              "#448BA9",
+              "#D4A05F",
+              "#3A9078"
+            ]
+          },
+          "legend": {
+            "orient": "top",
+            "title": null
+          }
+        },
+        "tooltip": [
+          {
+            "field": "ProjectName",
+            "type": "nominal"
+          },
+          {
+            "field": "MilestoneName",
+            "type": "nominal"
+          },
+          {
+            "field": "MilestoneDate",
+            "type": "temporal",
+            "format": "%b %d, %Y"
+          },
+          {
+            "field": "Stage",
+            "type": "nominal"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "baseline": "bottom",
+        "dy": -12,
+        "fontSize": 10,
+        "color": "#263E50"
+      },
+      "encoding": {
+        "x": {
+          "field": "MilestoneDate",
+          "type": "temporal"
+        },
+        "y": {
+          "field": "ProjectName",
+          "type": "nominal",
+          "sort": "ascending"
+        },
+        "text": {
+          "field": "MilestoneName",
+          "type": "nominal"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.build-*/
+.env
+.env.*
+rayfin/.env
+rayfin/.deployments.json
+rayfin/.project.json
+rayfin/.temp/
+*.log
+__pycache__/

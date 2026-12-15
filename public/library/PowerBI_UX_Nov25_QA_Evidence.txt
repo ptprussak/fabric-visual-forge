@@ -1,0 +1,6 @@
+2026-11-25 local checks
+PASS: 107 distinct catalog pattern IDs, 123 distinct technique IDs, 59 creator/source records; catalog CSV 107 rows.
+PASS: all package JSON files parse; new CSV IDs unique; signed gross/net arithmetic and matched cancellation for each region and unit.
+PASS: Chromium with HTML injected (file:// navigation blocked by container policy): all-region net 120k, North net 35k, local Exception filter leaves page KPI unchanged and filters 5/10 North entries, reset returns 10; mobile demo width, catalog pattern and technique search, no JS page errors.
+Visual check: desktop screenshot inspected; all data fictional.
+NOT tested: Vega-Lite schema compilation/render in Deneb, DAX execution, Power BI Desktop/Service/Embedded, RLS or preview feature behavior. Browser uses independent SVG and is not a Power BI render.

@@ -1,0 +1,138 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Independent Deneb-centered five-point Likert chart, with precomputed signed x/x2 positions. Neutral is duplicated in two half bars for geometry; ResponseCount represents the full original neutral count on both halves and must NOT be summed across visual rows.",
+  "data": {
+    "name": "dataset"
+  },
+  "width": "container",
+  "height": 230,
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "rule",
+        "color": "#475569",
+        "strokeWidth": 1.2
+      },
+      "encoding": {
+        "x": {
+          "datum": 0,
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "bar",
+        "size": 23,
+        "stroke": "#ffffff",
+        "strokeWidth": 1
+      },
+      "encoding": {
+        "y": {
+          "field": "Question",
+          "type": "nominal",
+          "sort": {
+            "field": "QuestionSort",
+            "order": "ascending"
+          },
+          "title": null,
+          "axis": {
+            "labelLimit": 210,
+            "labelPadding": 8
+          }
+        },
+        "x": {
+          "field": "SegmentStart",
+          "type": "quantitative",
+          "title": "Sentiment balance (% answered)",
+          "scale": {
+            "domain": [
+              -100,
+              100
+            ]
+          },
+          "axis": {
+            "values": [
+              -100,
+              -50,
+              0,
+              50,
+              100
+            ],
+            "labelExpr": "abs(datum.value) + '%'"
+          }
+        },
+        "x2": {
+          "field": "SegmentEnd"
+        },
+        "color": {
+          "field": "Response",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "Strongly disagree",
+              "Disagree",
+              "Neutral",
+              "Agree",
+              "Strongly agree"
+            ],
+            "range": [
+              "#a84f59",
+              "#e59a78",
+              "#c5cbd3",
+              "#75b4b0",
+              "#227f8b"
+            ]
+          },
+          "legend": {
+            "title": "Response"
+          }
+        },
+        "tooltip": [
+          {
+            "field": "Question",
+            "type": "nominal"
+          },
+          {
+            "field": "Response",
+            "type": "nominal"
+          },
+          {
+            "field": "ResponsePercent",
+            "type": "quantitative",
+            "title": "Share (%)",
+            "format": ".1f"
+          },
+          {
+            "field": "ResponseCount",
+            "type": "quantitative",
+            "title": "Original category N"
+          },
+          {
+            "field": "RespondentsN",
+            "type": "quantitative",
+            "title": "Question N"
+          }
+        ]
+      }
+    }
+  ],
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelFont": "Segoe UI",
+      "titleFont": "Segoe UI",
+      "gridColor": "#e4ebf0"
+    },
+    "legend": {
+      "labelFont": "Segoe UI",
+      "titleFont": "Segoe UI"
+    }
+  }
+}

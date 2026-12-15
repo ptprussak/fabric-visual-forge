@@ -1,0 +1,241 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "name": "dataset"
+  },
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#334155",
+      "titleColor": "#334155",
+      "gridColor": "#e2e8f0",
+      "domainColor": "#cbd5e1"
+    },
+    "font": "Segoe UI"
+  },
+  "description": "One selected workload only. Fixed 600 x 110 plotting area; offsets are precomputed for that scale. Position perpendicular to Hours is packing only. Recalculate packing when scale/mark size changes. Filters can leave empty packing positions.",
+  "width": 600,
+  "height": 110,
+  "transform": [
+    {
+      "window": [
+        {
+          "op": "rank",
+          "as": "Rank"
+        },
+        {
+          "op": "row_number",
+          "as": "RowNo"
+        }
+      ],
+      "sort": [
+        {
+          "field": "Hours",
+          "order": "ascending"
+        }
+      ]
+    },
+    {
+      "joinaggregate": [
+        {
+          "op": "count",
+          "as": "N"
+        },
+        {
+          "op": "mean",
+          "field": "Hours",
+          "as": "Mean"
+        }
+      ]
+    },
+    {
+      "window": [
+        {
+          "op": "row_number",
+          "as": "StableRow"
+        }
+      ],
+      "sort": [
+        {
+          "field": "Hours",
+          "order": "ascending"
+        },
+        {
+          "field": "JobID",
+          "order": "ascending"
+        }
+      ]
+    }
+  ],
+  "layer": [
+    {
+      "mark": {
+        "type": "rule",
+        "strokeDash": [
+          4,
+          3
+        ],
+        "color": "#9a5b30"
+      },
+      "encoding": {
+        "x": {
+          "field": "Hours",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              60
+            ],
+            "nice": false
+          },
+          "axis": {
+            "title": "Elapsed hours",
+            "values": [
+              0,
+              10,
+              20,
+              30,
+              40,
+              50,
+              60
+            ]
+          },
+          "aggregate": "mean"
+        },
+        "tooltip": [
+          {
+            "field": "Hours",
+            "aggregate": "mean",
+            "type": "quantitative",
+            "title": "Mean hours",
+            "format": ".1f"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "size": 45,
+        "color": "#247f91",
+        "opacity": 0.9
+      },
+      "encoding": {
+        "x": {
+          "field": "Hours",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              60
+            ],
+            "nice": false
+          },
+          "axis": {
+            "title": "Elapsed hours",
+            "values": [
+              0,
+              10,
+              20,
+              30,
+              40,
+              50,
+              60
+            ]
+          }
+        },
+        "y": {
+          "field": "Offset",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              -55,
+              55
+            ],
+            "nice": false
+          },
+          "axis": null
+        },
+        "tooltip": [
+          {
+            "field": "JobID",
+            "type": "nominal"
+          },
+          {
+            "field": "Workload",
+            "type": "nominal"
+          },
+          {
+            "field": "Hours",
+            "type": "quantitative"
+          },
+          {
+            "field": "Rank",
+            "type": "quantitative",
+            "title": "Rank (ascending)"
+          }
+        ]
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.StableRow == 1 || datum.StableRow == datum.N"
+        },
+        {
+          "calculate": "datum.StableRow == 1 ? 'Min ' + datum.Hours + 'h' : 'Max ' + datum.Hours + 'h'",
+          "as": "Label"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "dy": -11,
+        "fontSize": 11,
+        "color": "#334155"
+      },
+      "encoding": {
+        "x": {
+          "field": "Hours",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              60
+            ],
+            "nice": false
+          },
+          "axis": {
+            "title": "Elapsed hours",
+            "values": [
+              0,
+              10,
+              20,
+              30,
+              40,
+              50,
+              60
+            ]
+          }
+        },
+        "y": {
+          "field": "Offset",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              -55,
+              55
+            ],
+            "nice": false
+          },
+          "axis": null
+        },
+        "text": {
+          "field": "Label"
+        }
+      }
+    }
+  ]
+}

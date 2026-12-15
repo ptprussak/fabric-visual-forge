@@ -1,0 +1,3 @@
+# November 29 incremental toolbox
+
+Extract the whole ZIP to keep all local links working. Open `PowerBI_Visual_UX_Catalog.html` for the cumulative catalog (111 patterns, 132 techniques, 62 creator/team references), then the Nov29 demo for the new A/B comparisons. `PowerBI_UX_Nov29_Recipe.md` explains field mapping, Python packing, native formatting and deployment checks. CSVs and raw Vega-Lite JSON are included; these are independent starters and not PBIX files. Retain the old ZIP separately as a versioned baseline. The latest release is a local downloadable package, not a synchronized Library folder.

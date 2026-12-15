@@ -1,0 +1,179 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "usermeta": {
+    "deneb": {
+      "build": "1.8.0",
+      "metaVersion": 1,
+      "provider": "vegaLite",
+      "providerVersion": "5"
+    },
+    "interactivity": {
+      "tooltip": true,
+      "contextMenu": true,
+      "selection": false,
+      "highlight": false
+    },
+    "information": {
+      "name": "Independent cohort correlation triangle",
+      "description": "Precomputed within-payer metric pairs, N-aware. One payer should be selected with a Power BI slicer.",
+      "author": "Independent enterprise visual UX toolbox"
+    }
+  },
+  "data": {
+    "name": "dataset"
+  },
+  "transform": [
+    {
+      "filter": "datum.IsLowerTriangle == 1 && datum.SampleN >= 24"
+    }
+  ],
+  "width": 360,
+  "height": 360,
+  "layer": [
+    {
+      "mark": {
+        "type": "rect",
+        "stroke": "white",
+        "strokeWidth": 1.5,
+        "cornerRadius": 2
+      },
+      "encoding": {
+        "x": {
+          "field": "MetricX",
+          "type": "nominal",
+          "sort": [
+            "Denial rate",
+            "Rework rate",
+            "Payment lag",
+            "Days in AR",
+            "AR 120+",
+            "NCR"
+          ],
+          "axis": {
+            "labelAngle": -40,
+            "title": null,
+            "labelLimit": 95
+          }
+        },
+        "y": {
+          "field": "MetricY",
+          "type": "nominal",
+          "sort": [
+            "Denial rate",
+            "Rework rate",
+            "Payment lag",
+            "Days in AR",
+            "AR 120+",
+            "NCR"
+          ],
+          "axis": {
+            "title": null,
+            "labelLimit": 100
+          }
+        },
+        "color": {
+          "field": "Correlation",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              -1,
+              0,
+              1
+            ],
+            "range": [
+              "#b45747",
+              "#f7f9fc",
+              "#236e8b"
+            ]
+          },
+          "legend": {
+            "title": "Pearson r"
+          }
+        },
+        "tooltip": [
+          {
+            "field": "Payer",
+            "title": "Payer"
+          },
+          {
+            "field": "MetricX",
+            "title": "Metric 1"
+          },
+          {
+            "field": "MetricY",
+            "title": "Metric 2"
+          },
+          {
+            "field": "Correlation",
+            "type": "quantitative",
+            "format": ".2f",
+            "title": "Pearson r"
+          },
+          {
+            "field": "SampleN",
+            "type": "quantitative",
+            "title": "Paired months"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "fontSize": 10,
+        "fontWeight": "bold"
+      },
+      "encoding": {
+        "x": {
+          "field": "MetricX",
+          "type": "nominal",
+          "sort": [
+            "Denial rate",
+            "Rework rate",
+            "Payment lag",
+            "Days in AR",
+            "AR 120+",
+            "NCR"
+          ]
+        },
+        "y": {
+          "field": "MetricY",
+          "type": "nominal",
+          "sort": [
+            "Denial rate",
+            "Rework rate",
+            "Payment lag",
+            "Days in AR",
+            "AR 120+",
+            "NCR"
+          ]
+        },
+        "text": {
+          "field": "Correlation",
+          "type": "quantitative",
+          "format": ".2f"
+        },
+        "color": {
+          "condition": {
+            "test": "abs(datum.Correlation) >= 0.62",
+            "value": "white"
+          },
+          "value": "#25445a"
+        }
+      }
+    }
+  ],
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "font": "Segoe UI",
+    "axis": {
+      "labelFont": "Segoe UI",
+      "labelFontSize": 11
+    },
+    "legend": {
+      "labelFont": "Segoe UI"
+    }
+  }
+}

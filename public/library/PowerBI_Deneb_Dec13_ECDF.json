@@ -1,0 +1,102 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Exact empirical CDF on a shared integer threshold grid. Completed observations only.",
+  "data": {
+    "name": "dataset"
+  },
+  "width": "container",
+  "height": 250,
+  "mark": {
+    "type": "line",
+    "interpolate": "step-after",
+    "strokeWidth": 2.5
+  },
+  "encoding": {
+    "x": {
+      "field": "Threshold",
+      "type": "quantitative",
+      "title": "Duration threshold (minutes)",
+      "scale": {
+        "zero": true
+      }
+    },
+    "y": {
+      "field": "Share",
+      "type": "quantitative",
+      "title": "Completed within threshold",
+      "scale": {
+        "domain": [
+          0,
+          1
+        ]
+      },
+      "axis": {
+        "format": ".0%"
+      }
+    },
+    "color": {
+      "field": "Cohort",
+      "type": "nominal",
+      "scale": {
+        "domain": [
+          "Baseline",
+          "Candidate"
+        ],
+        "range": [
+          "#176d83",
+          "#b15c35"
+        ]
+      },
+      "legend": {
+        "orient": "bottom"
+      }
+    },
+    "strokeDash": {
+      "field": "Cohort",
+      "type": "nominal",
+      "legend": null,
+      "scale": {
+        "domain": [
+          "Baseline",
+          "Candidate"
+        ],
+        "range": [
+          [
+            1,
+            0
+          ],
+          [
+            6,
+            3
+          ]
+        ]
+      }
+    },
+    "order": {
+      "field": "Threshold",
+      "type": "quantitative"
+    },
+    "tooltip": [
+      {
+        "field": "Cohort"
+      },
+      {
+        "field": "Threshold",
+        "type": "quantitative"
+      },
+      {
+        "field": "Within",
+        "type": "quantitative"
+      },
+      {
+        "field": "N",
+        "type": "quantitative"
+      },
+      {
+        "field": "Share",
+        "type": "quantitative",
+        "format": ".0%"
+      }
+    ]
+  }
+}

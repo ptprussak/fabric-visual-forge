@@ -1,0 +1,127 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "name": "dataset"
+  },
+  "description": "One aggregate and segment rows; precompute geometry in correct filter context. All rows same y-scale.",
+  "facet": {
+    "row": {
+      "field": "RowLabel",
+      "type": "nominal",
+      "sort": {
+        "field": "RowOrder",
+        "op": "min"
+      },
+      "header": {
+        "title": null,
+        "labelAngle": 0
+      }
+    }
+  },
+  "spec": {
+    "width": 380,
+    "height": 95,
+    "layer": [
+      {
+        "mark": {
+          "type": "bar",
+          "size": 38
+        },
+        "encoding": {
+          "x": {
+            "field": "Step",
+            "type": "ordinal",
+            "sort": [
+              "Plan",
+              "Price",
+              "Volume",
+              "Cost",
+              "Actual"
+            ],
+            "axis": {
+              "title": null,
+              "labelAngle": 0
+            }
+          },
+          "y": {
+            "field": "Start",
+            "type": "quantitative",
+            "axis": {
+              "title": "$k"
+            }
+          },
+          "y2": {
+            "field": "End"
+          },
+          "color": {
+            "field": "Kind",
+            "type": "nominal",
+            "scale": {
+              "domain": [
+                "Total",
+                "Increase",
+                "Decrease"
+              ],
+              "range": [
+                "#526b84",
+                "#168174",
+                "#b95639"
+              ]
+            }
+          },
+          "tooltip": [
+            {
+              "field": "RowLabel"
+            },
+            {
+              "field": "Step"
+            },
+            {
+              "field": "Start"
+            },
+            {
+              "field": "End"
+            },
+            {
+              "field": "Delta"
+            }
+          ]
+        }
+      },
+      {
+        "mark": {
+          "type": "text",
+          "dy": -7,
+          "fontSize": 10
+        },
+        "encoding": {
+          "x": {
+            "field": "Step",
+            "type": "ordinal",
+            "sort": [
+              "Plan",
+              "Price",
+              "Volume",
+              "Cost",
+              "Actual"
+            ]
+          },
+          "y": {
+            "field": "End",
+            "type": "quantitative"
+          },
+          "text": {
+            "field": "Delta",
+            "type": "quantitative",
+            "format": ",.0f"
+          }
+        }
+      }
+    ]
+  },
+  "resolve": {
+    "scale": {
+      "y": "shared"
+    }
+  }
+}

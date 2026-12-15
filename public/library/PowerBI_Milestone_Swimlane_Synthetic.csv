@@ -1,0 +1,10 @@
+ProjectName,MilestoneName,MilestoneDate,Stage
+Semantic model migration,Model contract signed,2026-11-03,Design
+Semantic model migration,RLS QA sign-off,2026-11-20,Quality
+Semantic model migration,Production cutover,2026-12-15,Release
+Fabric pipelines,Bronze ingestion ready,2026-11-08,Design
+Fabric pipelines,CDC acceptance,2026-11-26,Quality
+Fabric pipelines,Incremental release,2026-12-10,Release
+Report UX library,Native prototype ready,2026-11-06,Design
+Report UX library,Accessibility review,2026-12-01,Quality
+Report UX library,Template release,2026-12-20,Release

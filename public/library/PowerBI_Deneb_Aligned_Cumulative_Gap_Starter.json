@@ -1,0 +1,144 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Collections: matched-day cumulative gap",
+    "subtitle": "As-of date must be controlled by the model; one payer selected; fictional demo data"
+  },
+  "data": {
+    "name": "dataset"
+  },
+  "width": "container",
+  "height": 270,
+  "transform": [
+    {
+      "filter": "isValid(datum.CumCY) && isValid(datum.CumPY)"
+    }
+  ],
+  "layer": [
+    {
+      "mark": {
+        "type": "area",
+        "opacity": 0.2,
+        "color": "#5B9BC0",
+        "clip": true
+      },
+      "encoding": {
+        "x": {
+          "field": "DayIndex",
+          "type": "quantitative",
+          "title": "Calendar day of year"
+        },
+        "y": {
+          "field": "CumCY",
+          "type": "quantitative",
+          "title": "Cumulative collections (USD)",
+          "scale": {
+            "zero": true
+          }
+        },
+        "y2": {
+          "field": "CumPY"
+        },
+        "tooltip": [
+          {
+            "field": "DateCY",
+            "type": "nominal",
+            "title": "Current date"
+          },
+          {
+            "field": "DatePY",
+            "type": "nominal",
+            "title": "Comparison date"
+          },
+          {
+            "field": "CumCY",
+            "type": "quantitative",
+            "format": "$,.0f"
+          },
+          {
+            "field": "CumPY",
+            "type": "quantitative",
+            "format": "$,.0f"
+          },
+          {
+            "field": "Gap",
+            "type": "quantitative",
+            "format": "+$,.0f"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "line",
+        "strokeWidth": 3,
+        "color": "#146A96",
+        "clip": true
+      },
+      "encoding": {
+        "x": {
+          "field": "DayIndex",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "CumCY",
+          "type": "quantitative"
+        },
+        "tooltip": [
+          {
+            "field": "DateCY",
+            "type": "nominal"
+          },
+          {
+            "field": "CumCY",
+            "type": "quantitative",
+            "format": "$,.0f"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "line",
+        "strokeWidth": 2,
+        "strokeDash": [
+          6,
+          4
+        ],
+        "color": "#D28A45",
+        "clip": true
+      },
+      "encoding": {
+        "x": {
+          "field": "DayIndex",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "CumPY",
+          "type": "quantitative"
+        },
+        "tooltip": [
+          {
+            "field": "DatePY",
+            "type": "nominal"
+          },
+          {
+            "field": "CumPY",
+            "type": "quantitative",
+            "format": "$,.0f"
+          }
+        ]
+      }
+    }
+  ],
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelFontSize": 11,
+      "titleFontSize": 12
+    },
+    "background": "#ffffff"
+  }
+}

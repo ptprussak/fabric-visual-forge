@@ -1,0 +1,1 @@
+December 2, 2026: cumulative toolbox update from Nov 29. 113 patterns, 136 techniques, 63 source teams. New: quantile dotplot and ordinal serpentine timeline. See PowerBI_UX_Dec02_Recipe.md and offline demo. Static and browser interactions tested using Chromium set_content; Power BI runtime not tested. Original synthetic data only.
